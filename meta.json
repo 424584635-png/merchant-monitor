@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-11-30 20:32:43",
-  "dydTime": "2026-11-30 20:32:43",
-  "cdydTime": "2026-11-30 20:30:31",
-  "buildTime": "2026-11-30 20:32:45",
+  "dataTime": "2026-11-30 21:03:19",
+  "dydTime": "2026-11-30 21:03:19",
+  "cdydTime": "2026-11-30 21:00:38",
+  "buildTime": "2026-11-30 21:03:20",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-11-30 今日",
-  "rows": 21482,
-  "fullCount": 21482,
-  "matchRate": 0.4345033050926357,
+  "rows": 22146,
+  "fullCount": 22146,
+  "matchRate": 0.41831481983202384,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 21482,
-    "done": 20410,
-    "cancel": 356,
-    "overtime": 227,
-    "arrived": 49,
-    "create": 50,
-    "ongoing": 716
+    "push": 22146,
+    "done": 21176,
+    "cancel": 369,
+    "overtime": 205,
+    "arrived": 42,
+    "create": 54,
+    "ongoing": 601
   },
   "topOvertime": [
     {
-      "name": "李东海",
-      "push": 241,
-      "done": 214,
-      "cancel": 20,
-      "overtime": 7,
-      "arrived": 0,
-      "ongoing": 7
-    },
-    {
       "name": "开心邻里(普洱店)",
-      "push": 240,
-      "done": 224,
-      "cancel": 3,
-      "overtime": 3,
+      "push": 252,
+      "done": 238,
+      "cancel": 4,
+      "overtime": 6,
       "arrived": 0,
-      "ongoing": 13
+      "ongoing": 10
     },
     {
-      "name": "优购哆超市(普洱店)",
-      "push": 237,
-      "done": 225,
-      "cancel": 3,
-      "overtime": 3,
-      "arrived": 1,
-      "ongoing": 9
+      "name": "李东海",
+      "push": 245,
+      "done": 223,
+      "cancel": 20,
+      "overtime": 6,
+      "arrived": 0,
+      "ongoing": 2
+    },
+    {
+      "name": "快邻达超市(普洱店)",
+      "push": 306,
+      "done": 291,
+      "cancel": 4,
+      "overtime": 4,
+      "arrived": 3,
+      "ongoing": 11
     }
   ],
   "topCancel": [
     {
       "name": "李东海",
-      "push": 241,
-      "done": 214,
+      "push": 245,
+      "done": 223,
       "cancel": 20,
-      "overtime": 7,
-      "arrived": 0,
-      "ongoing": 7
-    },
-    {
-      "name": "京东便利店",
-      "push": 30,
-      "done": 17,
-      "cancel": 11,
-      "overtime": 0,
+      "overtime": 6,
       "arrived": 0,
       "ongoing": 2
     },
     {
+      "name": "京东便利店",
+      "push": 30,
+      "done": 19,
+      "cancel": 11,
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 0
+    },
+    {
       "name": "春江小吃／快餐(利民巷店)",
       "push": 51,
-      "done": 41,
+      "done": 43,
       "cancel": 7,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 3
+      "ongoing": 1
     }
   ],
   "topOngoing": [
     {
       "name": "快邻达超市(普洱店)",
-      "push": 294,
-      "done": 268,
+      "push": 306,
+      "done": 291,
       "cancel": 4,
-      "overtime": 2,
-      "arrived": 1,
-      "ongoing": 22
+      "overtime": 4,
+      "arrived": 3,
+      "ongoing": 11
     },
     {
-      "name": "沃尔玛(林源路店)",
-      "push": 155,
-      "done": 139,
+      "name": "米米家(悦城时光里店)",
+      "push": 146,
+      "done": 134,
       "cancel": 1,
       "overtime": 0,
-      "arrived": 3,
-      "ongoing": 15
+      "arrived": 0,
+      "ongoing": 11
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 240,
-      "done": 224,
-      "cancel": 3,
-      "overtime": 3,
+      "push": 252,
+      "done": 238,
+      "cancel": 4,
+      "overtime": 6,
       "arrived": 0,
-      "ongoing": 13
+      "ongoing": 10
     }
   ],
-  "merchantCount": 1580,
-  "withDone": 1548,
+  "merchantCount": 1594,
+  "withDone": 1565,
   "cardMeals": 0,
-  "scheduleNode": "20:30",
+  "scheduleNode": "21:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261130203245.png",
+      "file": "top8_combined_20261130210320.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261130203245.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261130210320.png"
     }
   ]
 }
