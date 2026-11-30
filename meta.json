@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-11-30 11:06:45",
-  "dydTime": "2026-11-30 11:06:45",
-  "cdydTime": "2026-11-30 11:04:22",
-  "buildTime": "2026-11-30 11:06:46",
+  "dataTime": "2026-11-30 11:32:46",
+  "dydTime": "2026-11-30 11:32:46",
+  "cdydTime": "2026-11-30 11:30:08",
+  "buildTime": "2026-11-30 11:32:46",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-11-30 今日",
-  "rows": 4372,
-  "fullCount": 4372,
-  "matchRate": 0.16674290942360476,
+  "rows": 5725,
+  "fullCount": 5725,
+  "matchRate": 0.21799126637554586,
   "lines": [
     "大网",
     "全城送",
@@ -23,28 +23,37 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 4372,
-    "done": 3386,
-    "cancel": 91,
-    "overtime": 2,
-    "arrived": 87,
-    "create": 142,
-    "ongoing": 895
+    "push": 5725,
+    "done": 4077,
+    "cancel": 110,
+    "overtime": 7,
+    "arrived": 122,
+    "create": 101,
+    "ongoing": 1538
   },
   "topOvertime": [
     {
-      "name": "隐巷里老何鸭头(悦城店)",
-      "push": 7,
-      "done": 7,
+      "name": "Tomato三明治店（大番茄三明治店）",
+      "push": 20,
+      "done": 17,
       "cancel": 0,
       "overtime": 1,
       "arrived": 0,
-      "ongoing": 0
+      "ongoing": 3
     },
     {
-      "name": "老香港炸鸡·朴东杰古法炸制(雅侎之星店)",
-      "push": 1,
-      "done": 1,
+      "name": "F+牛肉饭(普洱学院西区食堂二楼店)",
+      "push": 19,
+      "done": 5,
+      "cancel": 0,
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 14
+    },
+    {
+      "name": "星选兔超市(普洱店)",
+      "push": 11,
+      "done": 11,
       "cancel": 0,
       "overtime": 1,
       "arrived": 0,
@@ -54,12 +63,21 @@
   "topCancel": [
     {
       "name": "京东便利店",
-      "push": 20,
-      "done": 10,
+      "push": 21,
+      "done": 11,
       "cancel": 10,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 0
+    },
+    {
+      "name": "李东海",
+      "push": 56,
+      "done": 34,
+      "cancel": 9,
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 13
     },
     {
       "name": "滇宏酸醋米线(四中店)",
@@ -69,57 +87,48 @@
       "overtime": 0,
       "arrived": 0,
       "ongoing": 0
-    },
-    {
-      "name": "景洪小两口简餐",
-      "push": 4,
-      "done": 0,
-      "cancel": 4,
-      "overtime": 0,
-      "arrived": 0,
-      "ongoing": 0
     }
   ],
   "topOngoing": [
     {
       "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
-      "push": 21,
-      "done": 0,
-      "cancel": 0,
-      "overtime": 0,
-      "arrived": 0,
-      "ongoing": 21
-    },
-    {
-      "name": "版纳人家米线（普院东区食堂店）",
-      "push": 25,
+      "push": 43,
       "done": 8,
       "cancel": 0,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 17
+      "ongoing": 35
     },
     {
-      "name": "好当家营养自选餐(东区一楼基本食堂店)",
-      "push": 21,
-      "done": 5,
+      "name": "版纳人家米线（普院东区食堂店）",
+      "push": 49,
+      "done": 15,
       "cancel": 0,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 16
+      "ongoing": 34
+    },
+    {
+      "name": "好当家营养自选餐(东区一楼基本食堂店)",
+      "push": 38,
+      "done": 8,
+      "cancel": 0,
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 30
     }
   ],
-  "merchantCount": 853,
-  "withDone": 687,
-  "cardMeals": 1,
-  "scheduleNode": "10:30",
+  "merchantCount": 992,
+  "withDone": 818,
+  "cardMeals": 4,
+  "scheduleNode": "11:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261130110646.png",
+      "file": "top8_combined_20261130113246.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261130110646.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261130113246.png"
     }
   ]
 }
