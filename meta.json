@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-01 12:03:03",
-  "dydTime": "2026-12-01 12:03:03",
-  "cdydTime": "2026-12-01 12:00:14",
-  "buildTime": "2026-12-01 12:03:04",
+  "dataTime": "2026-12-01 13:33:13",
+  "dydTime": "2026-12-01 13:33:13",
+  "cdydTime": "2026-12-01 13:30:25",
+  "buildTime": "2026-12-01 13:33:14",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-01 今日",
-  "rows": 7295,
-  "fullCount": 7295,
-  "matchRate": 0.3440712816997944,
+  "rows": 10154,
+  "fullCount": 10154,
+  "matchRate": 0.26383691156194605,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 7295,
-    "done": 5561,
-    "cancel": 155,
-    "overtime": 27,
-    "arrived": 101,
-    "create": 67,
-    "ongoing": 1579
+    "push": 10154,
+    "done": 9362,
+    "cancel": 198,
+    "overtime": 65,
+    "arrived": 42,
+    "create": 90,
+    "ongoing": 594
   },
   "topOvertime": [
     {
-      "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
-      "push": 53,
-      "done": 32,
-      "cancel": 0,
-      "overtime": 2,
+      "name": "晓李炒菜·盖饭·泡饭",
+      "push": 51,
+      "done": 44,
+      "cancel": 2,
+      "overtime": 3,
       "arrived": 0,
-      "ongoing": 21
+      "ongoing": 5
     },
     {
-      "name": "米米家(悦城时光里店)",
-      "push": 42,
-      "done": 27,
+      "name": "跳脚米线",
+      "push": 38,
+      "done": 36,
       "cancel": 0,
+      "overtime": 3,
+      "arrived": 0,
+      "ongoing": 2
+    },
+    {
+      "name": "开心邻里(普洱店)",
+      "push": 116,
+      "done": 106,
+      "cancel": 5,
       "overtime": 2,
       "arrived": 1,
-      "ongoing": 15
-    },
-    {
-      "name": "优购哆超市(普洱店)",
-      "push": 96,
-      "done": 91,
-      "cancel": 2,
-      "overtime": 1,
-      "arrived": 0,
-      "ongoing": 3
+      "ongoing": 5
     }
   ],
   "topCancel": [
     {
       "name": "丁镇",
-      "push": 53,
-      "done": 35,
-      "cancel": 9,
-      "overtime": 0,
+      "push": 79,
+      "done": 59,
+      "cancel": 11,
+      "overtime": 1,
       "arrived": 1,
       "ongoing": 9
     },
     {
       "name": "京东便利店",
-      "push": 15,
+      "push": 16,
       "done": 7,
-      "cancel": 8,
+      "cancel": 9,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 0
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 93,
-      "done": 76,
+      "push": 116,
+      "done": 106,
       "cancel": 5,
-      "overtime": 0,
-      "arrived": 0,
-      "ongoing": 12
+      "overtime": 2,
+      "arrived": 1,
+      "ongoing": 5
     }
   ],
   "topOngoing": [
     {
-      "name": "云蜀快餐",
-      "push": 37,
-      "done": 2,
+      "name": "喜茶(普洱雅侎之星店)",
+      "push": 47,
+      "done": 30,
       "cancel": 1,
       "overtime": 0,
-      "arrived": 3,
-      "ongoing": 34
+      "arrived": 0,
+      "ongoing": 16
     },
     {
-      "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 154,
-      "done": 122,
+      "name": "霸王茶姬(普洱创基店)",
+      "push": 47,
+      "done": 31,
       "cancel": 2,
       "overtime": 0,
-      "arrived": 6,
-      "ongoing": 30
+      "arrived": 2,
+      "ongoing": 14
     },
     {
-      "name": "版纳人家米线（普院东区食堂店）",
-      "push": 56,
-      "done": 31,
-      "cancel": 0,
+      "name": "霸王茶姬(普洱雅侎之星鼎城国际店)",
+      "push": 54,
+      "done": 42,
+      "cancel": 2,
       "overtime": 0,
-      "arrived": 0,
-      "ongoing": 25
+      "arrived": 1,
+      "ongoing": 10
     }
   ],
-  "merchantCount": 1098,
-  "withDone": 998,
-  "cardMeals": 1,
-  "scheduleNode": "12:00",
+  "merchantCount": 1245,
+  "withDone": 1200,
+  "cardMeals": 0,
+  "scheduleNode": "13:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261201120304.png",
+      "file": "top8_combined_20261201133314.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261201120304.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261201133314.png"
     }
   ]
 }
