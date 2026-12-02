@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-02 20:33:15",
-  "dydTime": "2026-12-02 20:33:15",
-  "cdydTime": "2026-12-02 20:30:33",
-  "buildTime": "2026-12-02 20:33:16",
+  "dataTime": "2026-12-02 21:02:44",
+  "dydTime": "2026-12-02 21:02:44",
+  "cdydTime": "2026-12-02 21:00:45",
+  "buildTime": "2026-12-02 21:02:45",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-02 今日",
-  "rows": 21800,
-  "fullCount": 21800,
-  "matchRate": 0.40573394495412846,
+  "rows": 22461,
+  "fullCount": 22461,
+  "matchRate": 0.3702862739860202,
   "lines": [
     "大网",
     "全城送",
@@ -23,39 +23,39 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 21800,
-    "done": 20819,
-    "cancel": 402,
+    "push": 22461,
+    "done": 21479,
+    "cancel": 410,
     "overtime": 198,
-    "arrived": 53,
-    "create": 59,
-    "ongoing": 579
+    "arrived": 59,
+    "create": 64,
+    "ongoing": 572
   },
   "topOvertime": [
     {
-      "name": "川拾酒火爆功夫川菜(奥莱小镇店)",
-      "push": 113,
-      "done": 109,
-      "cancel": 3,
-      "overtime": 5,
+      "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
+      "push": 119,
+      "done": 118,
+      "cancel": 1,
+      "overtime": 10,
       "arrived": 0,
-      "ongoing": 1
+      "ongoing": 0
     },
     {
       "name": "版纳人家米线（普院东区食堂店）",
       "push": 110,
       "done": 109,
       "cancel": 1,
-      "overtime": 5,
+      "overtime": 7,
       "arrived": 0,
       "ongoing": 0
     },
     {
-      "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
-      "push": 119,
-      "done": 118,
-      "cancel": 1,
-      "overtime": 4,
+      "name": "川拾酒火爆功夫川菜(奥莱小镇店)",
+      "push": 113,
+      "done": 110,
+      "cancel": 3,
+      "overtime": 6,
       "arrived": 0,
       "ongoing": 0
     }
@@ -63,72 +63,72 @@
   "topCancel": [
     {
       "name": "李王",
-      "push": 217,
-      "done": 190,
-      "cancel": 22,
-      "overtime": 3,
+      "push": 230,
+      "done": 198,
+      "cancel": 23,
+      "overtime": 4,
       "arrived": 1,
-      "ongoing": 5
+      "ongoing": 9
     },
     {
       "name": "星马快送超市（普洱店）",
       "push": 12,
-      "done": 0,
+      "done": 1,
       "cancel": 11,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 1
+      "ongoing": 0
     },
     {
       "name": "快邻达超市(普洱店)",
-      "push": 335,
-      "done": 317,
+      "push": 353,
+      "done": 331,
       "cancel": 10,
-      "overtime": 1,
+      "overtime": 2,
       "arrived": 0,
-      "ongoing": 8
+      "ongoing": 12
     }
   ],
   "topOngoing": [
     {
-      "name": "开心邻里(普洱店)",
-      "push": 259,
-      "done": 237,
-      "cancel": 6,
+      "name": "快邻达超市(普洱店)",
+      "push": 353,
+      "done": 331,
+      "cancel": 10,
       "overtime": 2,
-      "arrived": 2,
-      "ongoing": 16
+      "arrived": 0,
+      "ongoing": 12
     },
     {
       "name": "优购哆超市(普洱店)",
-      "push": 192,
-      "done": 179,
+      "push": 202,
+      "done": 189,
       "cancel": 1,
-      "overtime": 1,
-      "arrived": 1,
+      "overtime": 0,
+      "arrived": 3,
       "ongoing": 12
     },
     {
-      "name": "沃尔玛(林源路店)",
-      "push": 157,
-      "done": 141,
-      "cancel": 4,
-      "overtime": 0,
-      "arrived": 4,
-      "ongoing": 12
+      "name": "开心邻里(普洱店)",
+      "push": 275,
+      "done": 257,
+      "cancel": 7,
+      "overtime": 1,
+      "arrived": 1,
+      "ongoing": 11
     }
   ],
-  "merchantCount": 1558,
-  "withDone": 1517,
+  "merchantCount": 1576,
+  "withDone": 1536,
   "cardMeals": 0,
-  "scheduleNode": "20:30",
+  "scheduleNode": "21:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261202203316.png",
+      "file": "top8_combined_20261202210245.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261202203316.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261202210245.png"
     }
   ]
 }
