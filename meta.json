@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-02 11:33:02",
-  "dydTime": "2026-12-02 11:33:02",
-  "cdydTime": "2026-12-02 11:30:09",
-  "buildTime": "2026-12-02 11:33:02",
+  "dataTime": "2026-12-02 12:02:53",
+  "dydTime": "2026-12-02 12:02:53",
+  "cdydTime": "2026-12-02 12:00:14",
+  "buildTime": "2026-12-02 12:02:53",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-02 今日",
-  "rows": 5855,
-  "fullCount": 5855,
-  "matchRate": 0.2819812126387703,
+  "rows": 7333,
+  "fullCount": 7333,
+  "matchRate": 0.27055775262511933,
   "lines": [
     "大网",
     "全城送",
@@ -23,66 +23,66 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 5855,
-    "done": 4104,
-    "cancel": 116,
-    "overtime": 14,
-    "arrived": 147,
-    "create": 131,
-    "ongoing": 1635
+    "push": 7333,
+    "done": 5616,
+    "cancel": 150,
+    "overtime": 31,
+    "arrived": 87,
+    "create": 67,
+    "ongoing": 1567
   },
   "topOvertime": [
     {
       "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
-      "push": 54,
-      "done": 17,
+      "push": 65,
+      "done": 42,
       "cancel": 0,
-      "overtime": 4,
+      "overtime": 8,
       "arrived": 0,
-      "ongoing": 37
+      "ongoing": 23
+    },
+    {
+      "name": "川拾酒火爆功夫川菜(奥莱小镇店)",
+      "push": 47,
+      "done": 22,
+      "cancel": 1,
+      "overtime": 3,
+      "arrived": 1,
+      "ongoing": 24
     },
     {
       "name": "版纳人家自选餐VS小碗菜(普院东区食堂店)",
-      "push": 22,
-      "done": 8,
+      "push": 26,
+      "done": 15,
       "cancel": 1,
       "overtime": 3,
       "arrived": 0,
-      "ongoing": 13
-    },
-    {
-      "name": "F+牛肉饭(普洱学院西区食堂二楼店)",
-      "push": 17,
-      "done": 8,
-      "cancel": 1,
-      "overtime": 1,
-      "arrived": 0,
-      "ongoing": 8
+      "ongoing": 10
     }
   ],
   "topCancel": [
     {
       "name": "李王",
-      "push": 45,
-      "done": 32,
-      "cancel": 7,
+      "push": 57,
+      "done": 38,
+      "cancel": 8,
       "overtime": 0,
-      "arrived": 1,
-      "ongoing": 6
+      "arrived": 0,
+      "ongoing": 11
     },
     {
       "name": "星马快送超市（普洱店）",
-      "push": 6,
+      "push": 7,
       "done": 0,
-      "cancel": 6,
+      "cancel": 7,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 0
     },
     {
       "name": "筱妆美妆集合店(普洱店)",
-      "push": 15,
-      "done": 11,
+      "push": 16,
+      "done": 12,
       "cancel": 4,
       "overtime": 0,
       "arrived": 0,
@@ -92,43 +92,43 @@
   "topOngoing": [
     {
       "name": "版纳人家米线（普院东区食堂店）",
-      "push": 62,
-      "done": 24,
-      "cancel": 0,
+      "push": 73,
+      "done": 38,
+      "cancel": 1,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 38
+      "ongoing": 34
     },
     {
-      "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
-      "push": 54,
-      "done": 17,
-      "cancel": 0,
-      "overtime": 4,
-      "arrived": 0,
-      "ongoing": 37
-    },
-    {
-      "name": "滇禾轻食·中式健康餐(普洱店)",
-      "push": 43,
-      "done": 13,
-      "cancel": 2,
+      "name": "云蜀快餐",
+      "push": 30,
+      "done": 4,
+      "cancel": 1,
       "overtime": 0,
-      "arrived": 10,
-      "ongoing": 28
+      "arrived": 3,
+      "ongoing": 25
+    },
+    {
+      "name": "川拾酒火爆功夫川菜(奥莱小镇店)",
+      "push": 47,
+      "done": 22,
+      "cancel": 1,
+      "overtime": 3,
+      "arrived": 1,
+      "ongoing": 24
     }
   ],
-  "merchantCount": 995,
-  "withDone": 821,
-  "cardMeals": 6,
-  "scheduleNode": "11:30",
+  "merchantCount": 1087,
+  "withDone": 977,
+  "cardMeals": 1,
+  "scheduleNode": "12:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261202113302.png",
+      "file": "top8_combined_20261202120253.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261202113302.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261202120253.png"
     }
   ]
 }
