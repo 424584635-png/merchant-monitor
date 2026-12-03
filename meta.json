@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-03 15:32:56",
-  "dydTime": "2026-12-03 15:32:56",
-  "cdydTime": "2026-12-03 15:30:22",
-  "buildTime": "2026-12-03 15:32:57",
+  "dataTime": "2026-12-03 17:33:05",
+  "dydTime": "2026-12-03 17:33:05",
+  "cdydTime": "2026-12-03 17:30:25",
+  "buildTime": "2026-12-03 17:33:07",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-03 今日",
-  "rows": 12386,
-  "fullCount": 12386,
-  "matchRate": 0.6079444534151461,
+  "rows": 15547,
+  "fullCount": 15547,
+  "matchRate": 0.557728179069917,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 12386,
-    "done": 11705,
-    "cancel": 210,
-    "overtime": 156,
-    "arrived": 47,
-    "create": 85,
-    "ongoing": 471
+    "push": 15547,
+    "done": 14092,
+    "cancel": 265,
+    "overtime": 157,
+    "arrived": 113,
+    "create": 89,
+    "ongoing": 1190
   },
   "topOvertime": [
     {
       "name": "满意小吃(普洱学院店)",
-      "push": 27,
-      "done": 26,
+      "push": 34,
+      "done": 27,
       "cancel": 1,
-      "overtime": 8,
+      "overtime": 9,
       "arrived": 0,
-      "ongoing": 0
+      "ongoing": 6
+    },
+    {
+      "name": "恩",
+      "push": 170,
+      "done": 148,
+      "cancel": 15,
+      "overtime": 4,
+      "arrived": 0,
+      "ongoing": 7
     },
     {
       "name": "版纳人家米线（普院东区食堂店）",
-      "push": 91,
+      "push": 111,
       "done": 90,
       "cancel": 1,
-      "overtime": 6,
-      "arrived": 0,
-      "ongoing": 0
-    },
-    {
-      "name": "好当家营养自选餐(东区一楼基本食堂店)",
-      "push": 52,
-      "done": 52,
-      "cancel": 0,
       "overtime": 4,
       "arrived": 0,
-      "ongoing": 0
+      "ongoing": 20
     }
   ],
   "topCancel": [
     {
       "name": "恩",
-      "push": 125,
-      "done": 106,
-      "cancel": 12,
-      "overtime": 3,
+      "push": 170,
+      "done": 148,
+      "cancel": 15,
+      "overtime": 4,
       "arrived": 0,
       "ongoing": 7
     },
     {
       "name": "京东便利店",
-      "push": 14,
-      "done": 5,
-      "cancel": 9,
+      "push": 17,
+      "done": 6,
+      "cancel": 11,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 0
     },
     {
       "name": "快邻达超市(普洱店)",
-      "push": 186,
-      "done": 169,
+      "push": 232,
+      "done": 216,
       "cancel": 4,
       "overtime": 1,
-      "arrived": 0,
-      "ongoing": 13
-    }
-  ],
-  "topOngoing": [
-    {
-      "name": "浅草风(普洱广场店)",
-      "push": 101,
-      "done": 87,
-      "cancel": 0,
-      "overtime": 0,
-      "arrived": 4,
-      "ongoing": 14
-    },
-    {
-      "name": "快邻达超市(普洱店)",
-      "push": 186,
-      "done": 169,
-      "cancel": 4,
-      "overtime": 1,
-      "arrived": 0,
-      "ongoing": 13
-    },
-    {
-      "name": "丫米亚米Yummy(二小店)",
-      "push": 32,
-      "done": 20,
-      "cancel": 0,
-      "overtime": 0,
       "arrived": 0,
       "ongoing": 12
     }
   ],
-  "merchantCount": 1333,
-  "withDone": 1287,
-  "cardMeals": 0,
-  "scheduleNode": "15:30",
+  "topOngoing": [
+    {
+      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
+      "push": 76,
+      "done": 38,
+      "cancel": 3,
+      "overtime": 3,
+      "arrived": 19,
+      "ongoing": 35
+    },
+    {
+      "name": "云蜀快餐",
+      "push": 68,
+      "done": 44,
+      "cancel": 0,
+      "overtime": 0,
+      "arrived": 11,
+      "ongoing": 24
+    },
+    {
+      "name": "版纳人家米线（普院东区食堂店）",
+      "push": 111,
+      "done": 90,
+      "cancel": 1,
+      "overtime": 4,
+      "arrived": 0,
+      "ongoing": 20
+    }
+  ],
+  "merchantCount": 1425,
+  "withDone": 1368,
+  "cardMeals": 2,
+  "scheduleNode": "17:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261203153257.png",
+      "file": "top8_combined_20261203173307.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261203153257.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261203173307.png"
     }
   ]
 }
