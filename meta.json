@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-03 11:32:50",
-  "dydTime": "2026-12-03 11:32:50",
-  "cdydTime": "2026-12-03 11:30:09",
-  "buildTime": "2026-12-03 11:32:50",
+  "dataTime": "2026-12-03 12:03:14",
+  "dydTime": "2026-12-03 12:03:14",
+  "cdydTime": "2026-12-03 12:00:15",
+  "buildTime": "2026-12-03 12:03:15",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-03 今日",
-  "rows": 5897,
-  "fullCount": 5897,
-  "matchRate": 0.31914532813294894,
+  "rows": 7360,
+  "fullCount": 7360,
+  "matchRate": 0.2936141304347826,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 5897,
-    "done": 4202,
-    "cancel": 92,
-    "overtime": 13,
-    "arrived": 126,
-    "create": 133,
-    "ongoing": 1603
+    "push": 7360,
+    "done": 5671,
+    "cancel": 120,
+    "overtime": 27,
+    "arrived": 109,
+    "create": 76,
+    "ongoing": 1569
   },
   "topOvertime": [
     {
       "name": "拾光手作·贵州牛肉蘸水菜(思茅店)",
-      "push": 19,
-      "done": 11,
+      "push": 25,
+      "done": 17,
       "cancel": 1,
       "overtime": 2,
       "arrived": 0,
       "ongoing": 7
     },
     {
-      "name": "淘宝便利店(普洱店)",
-      "push": 76,
-      "done": 72,
-      "cancel": 1,
-      "overtime": 1,
+      "name": "柴火馄饨",
+      "push": 4,
+      "done": 3,
+      "cancel": 0,
+      "overtime": 2,
       "arrived": 0,
-      "ongoing": 3
+      "ongoing": 1
     },
     {
-      "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
-      "push": 48,
-      "done": 12,
-      "cancel": 0,
+      "name": "快邻达超市(普洱店)",
+      "push": 115,
+      "done": 100,
+      "cancel": 2,
       "overtime": 1,
       "arrived": 0,
-      "ongoing": 36
+      "ongoing": 13
     }
   ],
   "topCancel": [
     {
       "name": "京东便利店",
-      "push": 12,
+      "push": 13,
       "done": 5,
-      "cancel": 7,
+      "cancel": 8,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 0
     },
     {
       "name": "恩",
-      "push": 56,
-      "done": 38,
+      "push": 62,
+      "done": 49,
       "cancel": 5,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 13
+      "ongoing": 8
     },
     {
       "name": "华莱士·全鸡汉堡(普洱悦城店)",
-      "push": 22,
+      "push": 23,
       "done": 19,
       "cancel": 3,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 0
+      "ongoing": 1
     }
   ],
   "topOngoing": [
     {
       "name": "版纳人家米线（普院东区食堂店）",
-      "push": 72,
-      "done": 21,
+      "push": 85,
+      "done": 48,
       "cancel": 1,
-      "overtime": 0,
-      "arrived": 0,
-      "ongoing": 50
-    },
-    {
-      "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
-      "push": 48,
-      "done": 12,
-      "cancel": 0,
       "overtime": 1,
       "arrived": 0,
       "ongoing": 36
     },
     {
-      "name": "好当家营养自选餐(东区一楼基本食堂店)",
-      "push": 41,
-      "done": 15,
+      "name": "云蜀快餐",
+      "push": 31,
+      "done": 0,
       "cancel": 0,
       "overtime": 0,
+      "arrived": 2,
+      "ongoing": 31
+    },
+    {
+      "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
+      "push": 59,
+      "done": 29,
+      "cancel": 0,
+      "overtime": 1,
       "arrived": 0,
-      "ongoing": 26
+      "ongoing": 30
     }
   ],
-  "merchantCount": 1002,
-  "withDone": 839,
+  "merchantCount": 1107,
+  "withDone": 1002,
   "cardMeals": 2,
-  "scheduleNode": "11:30",
+  "scheduleNode": "12:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261203113250.png",
+      "file": "top8_combined_20261203120315.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261203113250.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261203120315.png"
     }
   ]
 }
