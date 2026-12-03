@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-03 13:33:19",
-  "dydTime": "2026-12-03 13:33:19",
-  "cdydTime": "2026-12-03 13:30:23",
-  "buildTime": "2026-12-03 13:33:20",
+  "dataTime": "2026-12-03 15:32:56",
+  "dydTime": "2026-12-03 15:32:56",
+  "cdydTime": "2026-12-03 15:30:22",
+  "buildTime": "2026-12-03 15:32:57",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-03 今日",
-  "rows": 10090,
-  "fullCount": 10090,
-  "matchRate": 0.31199207135777995,
+  "rows": 12386,
+  "fullCount": 12386,
+  "matchRate": 0.6079444534151461,
   "lines": [
     "大网",
     "全城送",
@@ -23,13 +23,13 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 10090,
-    "done": 9359,
-    "cancel": 163,
-    "overtime": 118,
-    "arrived": 42,
-    "create": 101,
-    "ongoing": 568
+    "push": 12386,
+    "done": 11705,
+    "cancel": 210,
+    "overtime": 156,
+    "arrived": 47,
+    "create": 85,
+    "ongoing": 471
   },
   "topOvertime": [
     {
@@ -37,7 +37,7 @@
       "push": 27,
       "done": 26,
       "cancel": 1,
-      "overtime": 9,
+      "overtime": 8,
       "arrived": 0,
       "ongoing": 0
     },
@@ -46,89 +46,89 @@
       "push": 91,
       "done": 90,
       "cancel": 1,
-      "overtime": 7,
+      "overtime": 6,
       "arrived": 0,
       "ongoing": 0
     },
     {
-      "name": "恩",
-      "push": 91,
-      "done": 76,
-      "cancel": 9,
+      "name": "好当家营养自选餐(东区一楼基本食堂店)",
+      "push": 52,
+      "done": 52,
+      "cancel": 0,
       "overtime": 4,
-      "arrived": 1,
-      "ongoing": 6
+      "arrived": 0,
+      "ongoing": 0
     }
   ],
   "topCancel": [
     {
       "name": "恩",
-      "push": 91,
-      "done": 76,
-      "cancel": 9,
-      "overtime": 4,
-      "arrived": 1,
-      "ongoing": 6
+      "push": 125,
+      "done": 106,
+      "cancel": 12,
+      "overtime": 3,
+      "arrived": 0,
+      "ongoing": 7
     },
     {
       "name": "京东便利店",
-      "push": 13,
+      "push": 14,
       "done": 5,
-      "cancel": 8,
+      "cancel": 9,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 0
     },
     {
       "name": "快邻达超市(普洱店)",
-      "push": 147,
-      "done": 136,
-      "cancel": 3,
-      "overtime": 0,
-      "arrived": 1,
-      "ongoing": 8
+      "push": 186,
+      "done": 169,
+      "cancel": 4,
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 13
     }
   ],
   "topOngoing": [
     {
-      "name": "喜茶(普洱雅侎之星店)",
-      "push": 49,
-      "done": 32,
-      "cancel": 1,
-      "overtime": 0,
-      "arrived": 3,
-      "ongoing": 16
-    },
-    {
-      "name": "霸王茶姬(普洱雅侎之星鼎城国际店)",
-      "push": 45,
-      "done": 30,
+      "name": "浅草风(普洱广场店)",
+      "push": 101,
+      "done": 87,
       "cancel": 0,
       "overtime": 0,
-      "arrived": 1,
-      "ongoing": 15
+      "arrived": 4,
+      "ongoing": 14
     },
     {
-      "name": "浅草风(普洱广场店)",
-      "push": 62,
-      "done": 53,
+      "name": "快邻达超市(普洱店)",
+      "push": 186,
+      "done": 169,
+      "cancel": 4,
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 13
+    },
+    {
+      "name": "丫米亚米Yummy(二小店)",
+      "push": 32,
+      "done": 20,
       "cancel": 0,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 9
+      "ongoing": 12
     }
   ],
-  "merchantCount": 1236,
-  "withDone": 1188,
+  "merchantCount": 1333,
+  "withDone": 1287,
   "cardMeals": 0,
-  "scheduleNode": "13:30",
+  "scheduleNode": "15:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261203133320.png",
+      "file": "top8_combined_20261203153257.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261203133320.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261203153257.png"
     }
   ]
 }
