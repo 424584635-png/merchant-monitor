@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-03 22:02:56",
-  "dydTime": "2026-12-03 22:02:56",
-  "cdydTime": "2026-12-03 22:00:37",
-  "buildTime": "2026-12-03 22:02:58",
+  "dataTime": "2026-12-03 23:33:09",
+  "dydTime": "2026-12-03 23:33:09",
+  "cdydTime": "2026-12-03 23:30:37",
+  "buildTime": "2026-12-03 23:33:10",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-03 今日",
-  "rows": 23648,
-  "fullCount": 23648,
-  "matchRate": 0.37834066305818675,
+  "rows": 25077,
+  "fullCount": 25077,
+  "matchRate": 0.36587311081867846,
   "lines": [
     "大网",
     "全城送",
@@ -23,23 +23,23 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 23648,
-    "done": 22670,
-    "cancel": 419,
-    "overtime": 175,
-    "arrived": 45,
-    "create": 46,
-    "ongoing": 559
+    "push": 25077,
+    "done": 24272,
+    "cancel": 451,
+    "overtime": 197,
+    "arrived": 25,
+    "create": 61,
+    "ongoing": 354
   },
   "topOvertime": [
     {
       "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
-      "push": 119,
-      "done": 113,
+      "push": 121,
+      "done": 116,
       "cancel": 3,
       "overtime": 7,
       "arrived": 0,
-      "ongoing": 3
+      "ongoing": 2
     },
     {
       "name": "满意小吃(普洱学院店)",
@@ -51,10 +51,10 @@
       "ongoing": 0
     },
     {
-      "name": "川拾酒火爆功夫川菜(奥莱小镇店)",
-      "push": 108,
-      "done": 104,
-      "cancel": 4,
+      "name": "恩",
+      "push": 270,
+      "done": 238,
+      "cancel": 32,
       "overtime": 5,
       "arrived": 0,
       "ongoing": 0
@@ -63,72 +63,72 @@
   "topCancel": [
     {
       "name": "恩",
-      "push": 264,
-      "done": 231,
-      "cancel": 31,
-      "overtime": 2,
+      "push": 270,
+      "done": 238,
+      "cancel": 32,
+      "overtime": 5,
       "arrived": 0,
-      "ongoing": 2
+      "ongoing": 0
     },
     {
       "name": "京东便利店",
-      "push": 21,
+      "push": 22,
       "done": 7,
-      "cancel": 14,
+      "cancel": 15,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 0
     },
     {
-      "name": "开心邻里(普洱店)",
-      "push": 296,
-      "done": 272,
-      "cancel": 7,
-      "overtime": 2,
+      "name": "厨禾喜酱／炒饭／盖饭(普洱本地好店)",
+      "push": 203,
+      "done": 190,
+      "cancel": 8,
+      "overtime": 1,
       "arrived": 0,
-      "ongoing": 17
+      "ongoing": 5
     }
   ],
   "topOngoing": [
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 375,
-      "done": 353,
-      "cancel": 5,
+      "name": "淘宝便利店(普洱店)",
+      "push": 267,
+      "done": 253,
+      "cancel": 3,
       "overtime": 1,
       "arrived": 1,
-      "ongoing": 17
-    },
-    {
-      "name": "开心邻里(普洱店)",
-      "push": 296,
-      "done": 272,
-      "cancel": 7,
-      "overtime": 2,
-      "arrived": 0,
-      "ongoing": 17
+      "ongoing": 11
     },
     {
       "name": "只投螺碗柳州螺蛳粉",
-      "push": 190,
-      "done": 175,
+      "push": 219,
+      "done": 206,
       "cancel": 2,
-      "overtime": 3,
+      "overtime": 2,
       "arrived": 2,
-      "ongoing": 13
+      "ongoing": 11
+    },
+    {
+      "name": "开心邻里(普洱店)",
+      "push": 329,
+      "done": 313,
+      "cancel": 7,
+      "overtime": 1,
+      "arrived": 1,
+      "ongoing": 9
     }
   ],
-  "merchantCount": 1602,
-  "withDone": 1566,
+  "merchantCount": 1617,
+  "withDone": 1590,
   "cardMeals": 0,
-  "scheduleNode": "22:00",
+  "scheduleNode": "23:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261203220258.png",
+      "file": "top8_combined_20261203233310.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261203220258.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261203233310.png"
     }
   ]
 }
