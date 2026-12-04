@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-04 20:32:30",
-  "dydTime": "2026-12-04 20:32:30",
-  "cdydTime": "2026-12-04 20:30:33",
-  "buildTime": "2026-12-04 20:32:32",
+  "dataTime": "2026-12-04 21:03:05",
+  "dydTime": "2026-12-04 21:03:05",
+  "cdydTime": "2026-12-04 21:00:40",
+  "buildTime": "2026-12-04 21:03:07",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-04 今日",
-  "rows": 23048,
-  "fullCount": 23048,
-  "matchRate": 0.39061957653592505,
+  "rows": 23836,
+  "fullCount": 23836,
+  "matchRate": 0.39113106225876826,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 23048,
-    "done": 21850,
-    "cancel": 458,
-    "overtime": 219,
-    "arrived": 72,
-    "create": 66,
-    "ongoing": 740
+    "push": 23836,
+    "done": 22686,
+    "cancel": 478,
+    "overtime": 236,
+    "arrived": 76,
+    "create": 60,
+    "ongoing": 672
   },
   "topOvertime": [
     {
       "name": "李熙文",
-      "push": 296,
-      "done": 255,
-      "cancel": 30,
-      "overtime": 6,
-      "arrived": 1,
-      "ongoing": 11
-    },
-    {
-      "name": "米米家(悦城时光里店)",
-      "push": 149,
-      "done": 137,
-      "cancel": 3,
-      "overtime": 5,
+      "push": 308,
+      "done": 268,
+      "cancel": 31,
+      "overtime": 9,
       "arrived": 1,
       "ongoing": 9
     },
     {
+      "name": "只投螺碗柳州螺蛳粉",
+      "push": 187,
+      "done": 182,
+      "cancel": 0,
+      "overtime": 7,
+      "arrived": 0,
+      "ongoing": 5
+    },
+    {
       "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
-      "push": 139,
-      "done": 129,
+      "push": 142,
+      "done": 134,
       "cancel": 5,
       "overtime": 5,
       "arrived": 0,
-      "ongoing": 5
+      "ongoing": 3
     }
   ],
   "topCancel": [
     {
       "name": "李熙文",
-      "push": 296,
-      "done": 255,
-      "cancel": 30,
-      "overtime": 6,
+      "push": 308,
+      "done": 268,
+      "cancel": 31,
+      "overtime": 9,
       "arrived": 1,
-      "ongoing": 11
+      "ongoing": 9
     },
     {
       "name": "淘宝便利店(普洱店)",
-      "push": 223,
-      "done": 205,
+      "push": 233,
+      "done": 216,
       "cancel": 10,
-      "overtime": 0,
-      "arrived": 0,
-      "ongoing": 8
-    },
-    {
-      "name": "快邻达超市(普洱店)",
-      "push": 358,
-      "done": 338,
-      "cancel": 8,
       "overtime": 1,
       "arrived": 0,
-      "ongoing": 12
+      "ongoing": 7
+    },
+    {
+      "name": "开心邻里(普洱店)",
+      "push": 273,
+      "done": 254,
+      "cancel": 9,
+      "overtime": 4,
+      "arrived": 0,
+      "ongoing": 10
     }
   ],
   "topOngoing": [
     {
-      "name": "沃尔玛(林源路店)",
-      "push": 170,
-      "done": 155,
-      "cancel": 1,
-      "overtime": 0,
-      "arrived": 3,
-      "ongoing": 14
-    },
-    {
       "name": "快邻达超市(普洱店)",
-      "push": 358,
-      "done": 338,
+      "push": 375,
+      "done": 350,
       "cancel": 8,
       "overtime": 1,
       "arrived": 0,
-      "ongoing": 12
+      "ongoing": 17
     },
     {
-      "name": "李熙文",
-      "push": 296,
-      "done": 255,
-      "cancel": 30,
-      "overtime": 6,
+      "name": "优购哆超市(普洱店)",
+      "push": 180,
+      "done": 163,
+      "cancel": 4,
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 13
+    },
+    {
+      "name": "沃尔玛(林源路店)",
+      "push": 177,
+      "done": 163,
+      "cancel": 2,
+      "overtime": 0,
       "arrived": 1,
-      "ongoing": 11
+      "ongoing": 12
     }
   ],
-  "merchantCount": 1616,
-  "withDone": 1567,
+  "merchantCount": 1626,
+  "withDone": 1588,
   "cardMeals": 0,
-  "scheduleNode": "20:30",
+  "scheduleNode": "21:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261204203232.png",
+      "file": "top8_combined_20261204210307.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261204203232.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261204210307.png"
     }
   ]
 }
