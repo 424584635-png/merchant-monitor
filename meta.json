@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-05 21:03:19",
-  "dydTime": "2026-12-05 21:03:19",
-  "cdydTime": "2026-12-05 21:00:42",
-  "buildTime": "2026-12-05 21:03:21",
+  "dataTime": "2026-12-05 22:03:02",
+  "dydTime": "2026-12-05 22:03:02",
+  "cdydTime": "2026-12-05 22:00:41",
+  "buildTime": "2026-12-05 22:03:03",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-05 今日",
-  "rows": 28524,
-  "fullCount": 28524,
-  "matchRate": 0.3226756415649979,
+  "rows": 29934,
+  "fullCount": 29934,
+  "matchRate": 0.3142914411705753,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 28524,
-    "done": 27165,
-    "cancel": 634,
-    "overtime": 254,
+    "push": 29934,
+    "done": 28592,
+    "cancel": 670,
+    "overtime": 258,
     "arrived": 69,
-    "create": 61,
-    "ongoing": 725
+    "create": 59,
+    "ongoing": 672
   },
   "topOvertime": [
-    {
-      "name": "快邻达超市(普洱店)",
-      "push": 352,
-      "done": 321,
-      "cancel": 12,
-      "overtime": 7,
-      "arrived": 2,
-      "ongoing": 19
-    },
     {
       "name": "茶百道(普洱学院店)",
       "push": 83,
       "done": 78,
       "cancel": 5,
-      "overtime": 7,
+      "overtime": 8,
       "arrived": 0,
       "ongoing": 0
     },
     {
-      "name": "浅草风(普洱广场店)",
-      "push": 316,
-      "done": 299,
-      "cancel": 4,
-      "overtime": 5,
-      "arrived": 5,
-      "ongoing": 13
+      "name": "彭",
+      "push": 292,
+      "done": 267,
+      "cancel": 20,
+      "overtime": 6,
+      "arrived": 1,
+      "ongoing": 5
+    },
+    {
+      "name": "开心邻里(普洱店)",
+      "push": 302,
+      "done": 283,
+      "cancel": 7,
+      "overtime": 4,
+      "arrived": 3,
+      "ongoing": 12
     }
   ],
   "topCancel": [
     {
       "name": "古茗(普洱创基尚城店)",
-      "push": 132,
-      "done": 75,
+      "push": 133,
+      "done": 85,
       "cancel": 47,
-      "overtime": 3,
-      "arrived": 1,
-      "ongoing": 10
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 1
     },
     {
       "name": "彭",
-      "push": 275,
-      "done": 250,
-      "cancel": 19,
-      "overtime": 2,
-      "arrived": 0,
-      "ongoing": 6
+      "push": 292,
+      "done": 267,
+      "cancel": 20,
+      "overtime": 6,
+      "arrived": 1,
+      "ongoing": 5
     },
     {
-      "name": "古茗(普洱悦城时光里店)",
-      "push": 115,
-      "done": 97,
-      "cancel": 15,
+      "name": "京东便利店",
+      "push": 21,
+      "done": 5,
+      "cancel": 16,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 3
+      "ongoing": 0
     }
   ],
   "topOngoing": [
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 352,
-      "done": 321,
-      "cancel": 12,
-      "overtime": 7,
-      "arrived": 2,
-      "ongoing": 19
-    },
-    {
-      "name": "浅草风(普洱广场店)",
-      "push": 316,
-      "done": 299,
-      "cancel": 4,
-      "overtime": 5,
-      "arrived": 5,
-      "ongoing": 13
+      "name": "沃尔玛(林源路店)",
+      "push": 220,
+      "done": 197,
+      "cancel": 8,
+      "overtime": 0,
+      "arrived": 3,
+      "ongoing": 15
     },
     {
       "name": "优购哆超市(普洱店)",
-      "push": 258,
-      "done": 243,
+      "push": 277,
+      "done": 262,
       "cancel": 2,
       "overtime": 1,
       "arrived": 0,
       "ongoing": 13
+    },
+    {
+      "name": "开心邻里(普洱店)",
+      "push": 302,
+      "done": 283,
+      "cancel": 7,
+      "overtime": 4,
+      "arrived": 3,
+      "ongoing": 12
     }
   ],
-  "merchantCount": 1691,
-  "withDone": 1648,
-  "cardMeals": 1,
-  "scheduleNode": "21:00",
+  "merchantCount": 1714,
+  "withDone": 1681,
+  "cardMeals": 0,
+  "scheduleNode": "22:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261205210321.png",
+      "file": "top8_combined_20261205220303.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261205210321.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261205220303.png"
     }
   ]
 }
