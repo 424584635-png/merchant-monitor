@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-06 20:32:39",
-  "dydTime": "2026-12-06 20:32:39",
-  "cdydTime": "2026-12-06 20:30:38",
-  "buildTime": "2026-12-06 20:32:40",
+  "dataTime": "2026-12-06 21:03:02",
+  "dydTime": "2026-12-06 21:03:02",
+  "cdydTime": "2026-12-06 21:00:43",
+  "buildTime": "2026-12-06 21:03:03",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-06 今日",
-  "rows": 29986,
-  "fullCount": 29986,
-  "matchRate": 0.30971119855932766,
+  "rows": 30687,
+  "fullCount": 30687,
+  "matchRate": 0.30305992765666245,
   "lines": [
     "大网",
     "全城送",
@@ -23,61 +23,61 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 29986,
-    "done": 28595,
-    "cancel": 670,
-    "overtime": 314,
-    "arrived": 78,
-    "create": 58,
-    "ongoing": 721
+    "push": 30687,
+    "done": 29408,
+    "cancel": 693,
+    "overtime": 320,
+    "arrived": 51,
+    "create": 47,
+    "ongoing": 586
   },
   "topOvertime": [
     {
-      "name": "茶百道(普洱学院店)",
-      "push": 81,
-      "done": 78,
-      "cancel": 3,
-      "overtime": 7,
-      "arrived": 0,
-      "ongoing": 0
-    },
-    {
-      "name": "川拾酒火爆功夫川菜(奥莱小镇店)",
-      "push": 136,
-      "done": 132,
-      "cancel": 1,
-      "overtime": 6,
-      "arrived": 0,
-      "ongoing": 3
-    },
-    {
       "name": "满意小吃(普洱学院店)",
-      "push": 54,
-      "done": 49,
+      "push": 55,
+      "done": 50,
       "cancel": 2,
-      "overtime": 5,
+      "overtime": 9,
       "arrived": 1,
       "ongoing": 3
+    },
+    {
+      "name": "快邻达超市(普洱店)",
+      "push": 394,
+      "done": 374,
+      "cancel": 7,
+      "overtime": 5,
+      "arrived": 1,
+      "ongoing": 13
+    },
+    {
+      "name": "优购哆超市(普洱店)",
+      "push": 289,
+      "done": 278,
+      "cancel": 1,
+      "overtime": 5,
+      "arrived": 0,
+      "ongoing": 10
     }
   ],
   "topCancel": [
     {
       "name": "拓",
-      "push": 301,
-      "done": 257,
+      "push": 312,
+      "done": 267,
       "cancel": 38,
       "overtime": 3,
       "arrived": 0,
-      "ongoing": 6
+      "ongoing": 7
     },
     {
       "name": "古茗(普洱创基尚城店)",
-      "push": 93,
-      "done": 74,
+      "push": 95,
+      "done": 79,
       "cancel": 14,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 5
+      "ongoing": 2
     },
     {
       "name": "星马快送超市（普洱店）",
@@ -91,44 +91,44 @@
   ],
   "topOngoing": [
     {
-      "name": "优购哆超市(普洱店)",
-      "push": 277,
-      "done": 261,
-      "cancel": 1,
-      "overtime": 3,
-      "arrived": 2,
+      "name": "开心邻里(普洱店)",
+      "push": 288,
+      "done": 266,
+      "cancel": 7,
+      "overtime": 4,
+      "arrived": 0,
       "ongoing": 15
     },
     {
       "name": "快邻达超市(普洱店)",
-      "push": 374,
-      "done": 354,
+      "push": 394,
+      "done": 374,
       "cancel": 7,
-      "overtime": 0,
-      "arrived": 0,
+      "overtime": 5,
+      "arrived": 1,
       "ongoing": 13
     },
     {
-      "name": "米米家(悦城时光里店)",
-      "push": 177,
-      "done": 158,
-      "cancel": 7,
-      "overtime": 1,
-      "arrived": 2,
-      "ongoing": 12
+      "name": "优购哆超市(普洱店)",
+      "push": 289,
+      "done": 278,
+      "cancel": 1,
+      "overtime": 5,
+      "arrived": 0,
+      "ongoing": 10
     }
   ],
-  "merchantCount": 1680,
-  "withDone": 1645,
-  "cardMeals": 0,
-  "scheduleNode": "20:30",
+  "merchantCount": 1698,
+  "withDone": 1658,
+  "cardMeals": 1,
+  "scheduleNode": "21:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261206203240.png",
+      "file": "top8_combined_20261206210303.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261206203240.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261206210303.png"
     }
   ]
 }
