@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-06 15:33:22",
-  "dydTime": "2026-12-06 15:33:22",
-  "cdydTime": "2026-12-06 15:30:27",
-  "buildTime": "2026-12-06 15:33:23",
+  "dataTime": "2026-12-06 17:33:47",
+  "dydTime": "2026-12-06 17:33:47",
+  "cdydTime": "2026-12-06 17:31:03",
+  "buildTime": "2026-12-06 17:33:49",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-06 今日",
-  "rows": 18291,
-  "fullCount": 18291,
-  "matchRate": 0.47411295172489204,
+  "rows": 23037,
+  "fullCount": 23037,
+  "matchRate": 0.38915657420671096,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 18291,
-    "done": 16893,
-    "cancel": 401,
-    "overtime": 298,
-    "arrived": 78,
-    "create": 124,
-    "ongoing": 997
+    "push": 23037,
+    "done": 21105,
+    "cancel": 512,
+    "overtime": 233,
+    "arrived": 101,
+    "create": 77,
+    "ongoing": 1420
   },
   "topOvertime": [
     {
-      "name": "茶百道(普洱学院店)",
-      "push": 50,
-      "done": 45,
+      "name": "福苑老街牛肉米干(人民路老店)",
+      "push": 274,
+      "done": 271,
       "cancel": 3,
-      "overtime": 11,
-      "arrived": 2,
-      "ongoing": 2
-    },
-    {
-      "name": "老白族凉粉(二十多年老字号)",
-      "push": 147,
-      "done": 125,
-      "cancel": 2,
-      "overtime": 6,
-      "arrived": 4,
-      "ongoing": 20
-    },
-    {
-      "name": "川拾酒火爆功夫川菜(奥莱小镇店)",
-      "push": 73,
-      "done": 71,
-      "cancel": 0,
       "overtime": 5,
       "arrived": 0,
-      "ongoing": 2
+      "ongoing": 0
+    },
+    {
+      "name": "拓",
+      "push": 250,
+      "done": 198,
+      "cancel": 36,
+      "overtime": 4,
+      "arrived": 0,
+      "ongoing": 16
+    },
+    {
+      "name": "优购哆超市(普洱店)",
+      "push": 190,
+      "done": 183,
+      "cancel": 0,
+      "overtime": 4,
+      "arrived": 1,
+      "ongoing": 7
     }
   ],
   "topCancel": [
     {
       "name": "拓",
-      "push": 157,
-      "done": 132,
-      "cancel": 16,
-      "overtime": 2,
+      "push": 250,
+      "done": 198,
+      "cancel": 36,
+      "overtime": 4,
       "arrived": 0,
-      "ongoing": 9
+      "ongoing": 16
     },
     {
       "name": "古茗(普洱创基尚城店)",
-      "push": 57,
-      "done": 37,
-      "cancel": 12,
+      "push": 72,
+      "done": 56,
+      "cancel": 14,
       "overtime": 0,
-      "arrived": 2,
-      "ongoing": 8
+      "arrived": 0,
+      "ongoing": 2
     },
     {
-      "name": "全好佳超市(普洱店)",
-      "push": 139,
-      "done": 124,
-      "cancel": 9,
-      "overtime": 2,
+      "name": "茶百道·现磨咖啡(阳光悦城店)",
+      "push": 134,
+      "done": 116,
+      "cancel": 10,
+      "overtime": 1,
       "arrived": 0,
-      "ongoing": 6
+      "ongoing": 8
     }
   ],
   "topOngoing": [
     {
-      "name": "老白族凉粉(二十多年老字号)",
-      "push": 147,
-      "done": 125,
-      "cancel": 2,
-      "overtime": 6,
-      "arrived": 4,
-      "ongoing": 20
-    },
-    {
       "name": "沃尔玛(林源路店)",
-      "push": 137,
-      "done": 112,
-      "cancel": 5,
+      "push": 195,
+      "done": 165,
+      "cancel": 6,
       "overtime": 0,
-      "arrived": 0,
-      "ongoing": 20
+      "arrived": 11,
+      "ongoing": 24
     },
     {
-      "name": "喜茶(普洱雅侎之星店)",
-      "push": 180,
-      "done": 158,
-      "cancel": 4,
-      "overtime": 4,
-      "arrived": 1,
-      "ongoing": 18
+      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
+      "push": 158,
+      "done": 132,
+      "cancel": 5,
+      "overtime": 1,
+      "arrived": 6,
+      "ongoing": 21
+    },
+    {
+      "name": "川拾酒火爆功夫川菜(奥莱小镇店)",
+      "push": 100,
+      "done": 83,
+      "cancel": 0,
+      "overtime": 2,
+      "arrived": 2,
+      "ongoing": 17
     }
   ],
-  "merchantCount": 1480,
-  "withDone": 1448,
-  "cardMeals": 0,
-  "scheduleNode": "15:30",
+  "merchantCount": 1571,
+  "withDone": 1531,
+  "cardMeals": 2,
+  "scheduleNode": "17:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261206153323.png",
+      "file": "top8_combined_20261206173349.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261206153323.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261206173349.png"
     }
   ]
 }
