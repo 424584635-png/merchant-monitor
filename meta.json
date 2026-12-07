@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-07 10:32:44",
-  "dydTime": "2026-12-07 10:32:44",
-  "cdydTime": "2026-12-07 10:30:09",
-  "buildTime": "2026-12-07 10:32:44",
+  "dataTime": "2026-12-07 11:32:40",
+  "dydTime": "2026-12-07 11:32:40",
+  "cdydTime": "2026-12-07 11:30:08",
+  "buildTime": "2026-12-07 11:32:41",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-07 今日",
-  "rows": 3321,
-  "fullCount": 3321,
-  "matchRate": 0.5043661547726589,
+  "rows": 5681,
+  "fullCount": 5681,
+  "matchRate": 0.24221087836648478,
   "lines": [
     "大网",
     "全城送",
@@ -23,38 +23,38 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 3321,
-    "done": 2740,
-    "cancel": 82,
-    "overtime": 22,
-    "arrived": 31,
-    "create": 93,
-    "ongoing": 499
+    "push": 5681,
+    "done": 4111,
+    "cancel": 117,
+    "overtime": 8,
+    "arrived": 90,
+    "create": 103,
+    "ongoing": 1453
   },
   "topOvertime": [
     {
       "name": "淘宝便利店(普洱店)",
-      "push": 76,
-      "done": 70,
+      "push": 85,
+      "done": 83,
       "cancel": 0,
-      "overtime": 2,
+      "overtime": 1,
       "arrived": 0,
-      "ongoing": 6
+      "ongoing": 2
     },
     {
-      "name": "开心邻里(普洱店)",
-      "push": 51,
-      "done": 45,
-      "cancel": 1,
+      "name": "张女士",
+      "push": 59,
+      "done": 48,
+      "cancel": 6,
       "overtime": 1,
-      "arrived": 2,
+      "arrived": 0,
       "ongoing": 5
     },
     {
-      "name": "老食爽酸醋米线(倒生根店)",
-      "push": 38,
-      "done": 36,
-      "cancel": 1,
+      "name": "袁老奶米线(思澜碑店)",
+      "push": 29,
+      "done": 28,
+      "cancel": 0,
       "overtime": 1,
       "arrived": 0,
       "ongoing": 1
@@ -62,73 +62,73 @@
   ],
   "topCancel": [
     {
+      "name": "张女士",
+      "push": 59,
+      "done": 48,
+      "cancel": 6,
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 5
+    },
+    {
       "name": "京东便利店",
-      "push": 7,
+      "push": 8,
       "done": 2,
-      "cancel": 5,
+      "cancel": 6,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 0
     },
     {
-      "name": "张女士",
-      "push": 34,
-      "done": 22,
-      "cancel": 4,
-      "overtime": 0,
-      "arrived": 1,
-      "ongoing": 8
-    },
-    {
       "name": "吉友超市",
-      "push": 10,
-      "done": 6,
+      "push": 12,
+      "done": 8,
       "cancel": 3,
-      "overtime": 1,
+      "overtime": 0,
       "arrived": 0,
       "ongoing": 1
     }
   ],
   "topOngoing": [
     {
-      "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 88,
-      "done": 79,
+      "name": "版纳人家米线（普院东区食堂店）",
+      "push": 51,
+      "done": 10,
       "cancel": 0,
       "overtime": 0,
-      "arrived": 1,
-      "ongoing": 9
+      "arrived": 0,
+      "ongoing": 41
     },
     {
-      "name": "优购哆超市(普洱店)",
-      "push": 74,
-      "done": 64,
-      "cancel": 2,
+      "name": "佤老表佤香鸡",
+      "push": 52,
+      "done": 19,
+      "cancel": 1,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 8
+      "ongoing": 32
     },
     {
-      "name": "张女士",
-      "push": 34,
-      "done": 22,
-      "cancel": 4,
+      "name": "福苑老街牛肉米干(人民路老店)",
+      "push": 136,
+      "done": 110,
+      "cancel": 1,
       "overtime": 0,
-      "arrived": 1,
-      "ongoing": 8
+      "arrived": 2,
+      "ongoing": 25
     }
   ],
-  "merchantCount": 668,
-  "withDone": 539,
-  "cardMeals": 0,
-  "scheduleNode": "10:30",
+  "merchantCount": 950,
+  "withDone": 793,
+  "cardMeals": 2,
+  "scheduleNode": "11:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261207103244.png",
+      "file": "top8_combined_20261207113241.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261207103244.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261207113241.png"
     }
   ]
 }
