@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-08 17:33:22",
-  "dydTime": "2026-12-08 17:33:22",
-  "cdydTime": "2026-12-08 17:30:25",
-  "buildTime": "2026-12-08 17:33:24",
+  "dataTime": "2026-12-08 18:33:25",
+  "dydTime": "2026-12-08 18:33:25",
+  "cdydTime": "2026-12-08 18:30:29",
+  "buildTime": "2026-12-08 18:33:26",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-08 今日",
-  "rows": 15432,
-  "fullCount": 15432,
-  "matchRate": 0.5206065318818041,
+  "rows": 17862,
+  "fullCount": 17862,
+  "matchRate": 0.4963609898107715,
   "lines": [
     "大网",
     "全城送",
@@ -23,52 +23,52 @@
     "普通模式"
   ],
   "global": {
-    "push": 15432,
-    "done": 14019,
-    "cancel": 292,
-    "overtime": 126,
-    "arrived": 66,
-    "create": 89,
-    "ongoing": 1121
+    "push": 17862,
+    "done": 16412,
+    "cancel": 325,
+    "overtime": 169,
+    "arrived": 106,
+    "create": 63,
+    "ongoing": 1125
   },
   "topOvertime": [
     {
-      "name": "牛拾郎麻辣烫(普洱学院店)",
-      "push": 16,
-      "done": 15,
+      "name": "满意小吃(普洱学院店)",
+      "push": 43,
+      "done": 36,
       "cancel": 0,
-      "overtime": 4,
+      "overtime": 6,
+      "arrived": 0,
+      "ongoing": 7
+    },
+    {
+      "name": "老白族凉粉(二十多年老字号)",
+      "push": 111,
+      "done": 110,
+      "cancel": 0,
+      "overtime": 3,
       "arrived": 0,
       "ongoing": 1
     },
     {
-      "name": "老白族凉粉(二十多年老字号)",
-      "push": 108,
-      "done": 102,
-      "cancel": 0,
+      "name": "只投螺碗柳州螺蛳粉",
+      "push": 106,
+      "done": 94,
+      "cancel": 1,
       "overtime": 3,
       "arrived": 0,
-      "ongoing": 6
-    },
-    {
-      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
-      "push": 66,
-      "done": 49,
-      "cancel": 0,
-      "overtime": 3,
-      "arrived": 7,
-      "ongoing": 17
+      "ongoing": 11
     }
   ],
   "topCancel": [
     {
       "name": "嘉",
-      "push": 165,
-      "done": 141,
-      "cancel": 15,
-      "overtime": 1,
+      "push": 188,
+      "done": 160,
+      "cancel": 16,
+      "overtime": 2,
       "arrived": 0,
-      "ongoing": 9
+      "ongoing": 12
     },
     {
       "name": "京东便利店",
@@ -80,55 +80,55 @@
       "ongoing": 0
     },
     {
-      "name": "星马快送超市(普洱店)",
-      "push": 72,
-      "done": 64,
+      "name": "茶百道·现磨咖啡(阳光悦城店)",
+      "push": 104,
+      "done": 89,
       "cancel": 6,
       "overtime": 0,
-      "arrived": 0,
-      "ongoing": 2
+      "arrived": 1,
+      "ongoing": 9
     }
   ],
   "topOngoing": [
     {
-      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
-      "push": 66,
-      "done": 49,
-      "cancel": 0,
-      "overtime": 3,
-      "arrived": 7,
+      "name": "沃尔玛(林源路店)",
+      "push": 131,
+      "done": 108,
+      "cancel": 5,
+      "overtime": 1,
+      "arrived": 3,
+      "ongoing": 18
+    },
+    {
+      "name": "叙围(普洱店)",
+      "push": 160,
+      "done": 141,
+      "cancel": 2,
+      "overtime": 0,
+      "arrived": 3,
       "ongoing": 17
     },
     {
-      "name": "开心邻里(普洱店)",
-      "push": 161,
-      "done": 143,
-      "cancel": 3,
-      "overtime": 2,
-      "arrived": 0,
-      "ongoing": 15
-    },
-    {
-      "name": "厨禾喜酱／炒饭／盖饭(普洱本地好店)",
-      "push": 112,
-      "done": 95,
-      "cancel": 2,
-      "overtime": 2,
-      "arrived": 2,
-      "ongoing": 15
+      "name": "快邻达超市(普洱店)",
+      "push": 231,
+      "done": 216,
+      "cancel": 1,
+      "overtime": 1,
+      "arrived": 1,
+      "ongoing": 14
     }
   ],
-  "merchantCount": 1429,
-  "withDone": 1394,
-  "cardMeals": 1,
-  "scheduleNode": "17:30",
+  "merchantCount": 1478,
+  "withDone": 1429,
+  "cardMeals": 0,
+  "scheduleNode": "18:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261208173324.png",
+      "file": "top8_combined_20261208183326.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261208173324.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261208183326.png"
     }
   ]
 }
