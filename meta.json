@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-07 23:33:13",
-  "dydTime": "2026-12-07 23:33:13",
-  "cdydTime": "2026-12-07 23:30:36",
-  "buildTime": "2026-12-07 23:33:15",
+  "dataTime": "2026-12-08 11:32:55",
+  "dydTime": "2026-12-08 11:32:55",
+  "cdydTime": "2026-12-08 11:30:13",
+  "buildTime": "2026-12-08 11:32:55",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
-  "scope": "2026-12-07 今日",
-  "rows": 24892,
-  "fullCount": 24892,
-  "matchRate": 0.36272698055600194,
+  "scope": "2026-12-08 今日",
+  "rows": 5709,
+  "fullCount": 5709,
+  "matchRate": 0.255736556314591,
   "lines": [
     "大网",
     "全城送",
@@ -19,116 +19,116 @@
     "经济保障"
   ],
   "options": [
-    "普通模式",
-    "出餐后调度"
+    "出餐后调度",
+    "普通模式"
   ],
   "global": {
-    "push": 24892,
-    "done": 23995,
-    "cancel": 509,
-    "overtime": 212,
-    "arrived": 30,
-    "create": 71,
-    "ongoing": 388
+    "push": 5709,
+    "done": 4039,
+    "cancel": 109,
+    "overtime": 10,
+    "arrived": 124,
+    "create": 117,
+    "ongoing": 1561
   },
   "topOvertime": [
     {
-      "name": "叙围(普洱店)",
-      "push": 196,
-      "done": 196,
+      "name": "好当家营养自选餐(东区一楼基本食堂店)",
+      "push": 48,
+      "done": 25,
       "cancel": 0,
-      "overtime": 5,
+      "overtime": 1,
       "arrived": 0,
-      "ongoing": 0
+      "ongoing": 23
     },
     {
-      "name": "开心邻里(普洱店)",
-      "push": 314,
-      "done": 299,
-      "cancel": 6,
-      "overtime": 4,
-      "arrived": 2,
-      "ongoing": 9
-    },
-    {
-      "name": "厨禾喜酱／炒饭／盖饭(普洱本地好店)",
-      "push": 202,
-      "done": 187,
-      "cancel": 8,
-      "overtime": 4,
-      "arrived": 3,
+      "name": "嘉",
+      "push": 36,
+      "done": 26,
+      "cancel": 3,
+      "overtime": 1,
+      "arrived": 0,
       "ongoing": 7
+    },
+    {
+      "name": "粥员外(普洱店)",
+      "push": 36,
+      "done": 30,
+      "cancel": 1,
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 5
     }
   ],
   "topCancel": [
     {
-      "name": "张女士",
-      "push": 285,
-      "done": 261,
-      "cancel": 23,
-      "overtime": 2,
+      "name": "京东便利店",
+      "push": 9,
+      "done": 4,
+      "cancel": 4,
+      "overtime": 0,
       "arrived": 0,
       "ongoing": 1
     },
     {
-      "name": "吉友超市",
-      "push": 32,
-      "done": 22,
-      "cancel": 10,
+      "name": "开心邻里(普洱店)",
+      "push": 55,
+      "done": 49,
+      "cancel": 3,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 0
+      "ongoing": 3
     },
     {
-      "name": "京东便利店",
-      "push": 15,
-      "done": 5,
-      "cancel": 10,
+      "name": "滇禾轻食·中式健康餐(普洱店)",
+      "push": 48,
+      "done": 16,
+      "cancel": 3,
       "overtime": 0,
-      "arrived": 0,
-      "ongoing": 0
+      "arrived": 3,
+      "ongoing": 29
     }
   ],
   "topOngoing": [
     {
-      "name": "优购哆超市(普洱店)",
-      "push": 309,
-      "done": 293,
-      "cancel": 3,
-      "overtime": 2,
-      "arrived": 0,
-      "ongoing": 13
-    },
-    {
-      "name": "只投螺碗柳州螺蛳粉",
-      "push": 209,
-      "done": 197,
-      "cancel": 2,
-      "overtime": 3,
-      "arrived": 1,
-      "ongoing": 10
-    },
-    {
-      "name": "开心邻里(普洱店)",
-      "push": 314,
-      "done": 299,
-      "cancel": 6,
-      "overtime": 4,
+      "name": "版纳人家米线（普院东区食堂店）",
+      "push": 44,
+      "done": 11,
+      "cancel": 0,
+      "overtime": 0,
       "arrived": 2,
-      "ongoing": 9
+      "ongoing": 33
+    },
+    {
+      "name": "滇禾轻食·中式健康餐(普洱店)",
+      "push": 48,
+      "done": 16,
+      "cancel": 3,
+      "overtime": 0,
+      "arrived": 3,
+      "ongoing": 29
+    },
+    {
+      "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
+      "push": 45,
+      "done": 18,
+      "cancel": 0,
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 27
     }
   ],
-  "merchantCount": 1624,
-  "withDone": 1585,
-  "cardMeals": 0,
-  "scheduleNode": "23:30",
+  "merchantCount": 996,
+  "withDone": 842,
+  "cardMeals": 1,
+  "scheduleNode": "11:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261207233315.png",
+      "file": "top8_combined_20261208113255.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261207233315.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261208113255.png"
     }
   ]
 }
