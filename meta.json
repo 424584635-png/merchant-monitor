@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-10 17:32:57",
-  "dydTime": "2026-12-10 17:32:57",
-  "cdydTime": "2026-12-10 17:30:18",
-  "buildTime": "2026-12-10 17:32:58",
+  "dataTime": "2026-12-10 18:33:13",
+  "dydTime": "2026-12-10 18:33:13",
+  "cdydTime": "2026-12-10 18:30:10",
+  "buildTime": "2026-12-10 18:33:14",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-10 今日",
-  "rows": 15810,
-  "fullCount": 15810,
-  "matchRate": 0.5352308665401645,
+  "rows": 18272,
+  "fullCount": 18272,
+  "matchRate": 0.48489492119089317,
   "lines": [
     "大网",
     "全城送",
@@ -23,52 +23,52 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 15810,
-    "done": 14340,
-    "cancel": 271,
-    "overtime": 153,
-    "arrived": 84,
-    "create": 108,
-    "ongoing": 1199
+    "push": 18272,
+    "done": 16804,
+    "cancel": 311,
+    "overtime": 141,
+    "arrived": 88,
+    "create": 67,
+    "ongoing": 1157
   },
   "topOvertime": [
     {
-      "name": "满意小吃(普洱学院店)",
-      "push": 32,
-      "done": 24,
-      "cancel": 0,
-      "overtime": 6,
-      "arrived": 0,
-      "ongoing": 8
-    },
-    {
-      "name": "1",
-      "push": 154,
-      "done": 134,
-      "cancel": 13,
-      "overtime": 4,
-      "arrived": 2,
-      "ongoing": 7
-    },
-    {
       "name": "只投螺碗柳州螺蛳粉",
-      "push": 98,
-      "done": 87,
-      "cancel": 3,
-      "overtime": 3,
+      "push": 121,
+      "done": 107,
+      "cancel": 4,
+      "overtime": 4,
       "arrived": 1,
-      "ongoing": 8
+      "ongoing": 10
+    },
+    {
+      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
+      "push": 84,
+      "done": 69,
+      "cancel": 0,
+      "overtime": 4,
+      "arrived": 3,
+      "ongoing": 15
+    },
+    {
+      "name": "跳脚米线",
+      "push": 55,
+      "done": 49,
+      "cancel": 0,
+      "overtime": 4,
+      "arrived": 0,
+      "ongoing": 6
     }
   ],
   "topCancel": [
     {
       "name": "1",
-      "push": 154,
-      "done": 134,
+      "push": 174,
+      "done": 153,
       "cancel": 13,
-      "overtime": 4,
-      "arrived": 2,
-      "ongoing": 7
+      "overtime": 2,
+      "arrived": 0,
+      "ongoing": 8
     },
     {
       "name": "京东便利店",
@@ -80,55 +80,55 @@
       "ongoing": 0
     },
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 221,
-      "done": 205,
-      "cancel": 5,
-      "overtime": 0,
+      "name": "开心邻里(普洱店)",
+      "push": 173,
+      "done": 154,
+      "cancel": 6,
+      "overtime": 2,
       "arrived": 0,
-      "ongoing": 11
+      "ongoing": 13
     }
   ],
   "topOngoing": [
     {
-      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
-      "push": 68,
-      "done": 42,
+      "name": "米米家(悦城时光里店)",
+      "push": 115,
+      "done": 100,
       "cancel": 0,
-      "overtime": 0,
-      "arrived": 10,
-      "ongoing": 26
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 15
     },
     {
-      "name": "版纳人家米线（普院东区食堂店）",
-      "push": 91,
-      "done": 77,
-      "cancel": 1,
+      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
+      "push": 84,
+      "done": 69,
+      "cancel": 0,
+      "overtime": 4,
+      "arrived": 3,
+      "ongoing": 15
+    },
+    {
+      "name": "开心邻里(普洱店)",
+      "push": 173,
+      "done": 154,
+      "cancel": 6,
       "overtime": 2,
       "arrived": 0,
       "ongoing": 13
-    },
-    {
-      "name": "滇禾轻食·中式健康餐(普洱店)",
-      "push": 74,
-      "done": 62,
-      "cancel": 0,
-      "overtime": 0,
-      "arrived": 1,
-      "ongoing": 12
     }
   ],
-  "merchantCount": 1436,
-  "withDone": 1384,
+  "merchantCount": 1496,
+  "withDone": 1450,
   "cardMeals": 1,
-  "scheduleNode": "17:30",
+  "scheduleNode": "18:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261210173258.png",
+      "file": "top8_combined_20261210183314.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261210173258.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261210183314.png"
     }
   ]
 }
