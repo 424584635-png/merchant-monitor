@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-10 13:33:11",
-  "dydTime": "2026-12-10 13:33:11",
-  "cdydTime": "2026-12-10 13:30:10",
-  "buildTime": "2026-12-10 13:33:12",
+  "dataTime": "2026-12-10 15:33:21",
+  "dydTime": "2026-12-10 15:33:21",
+  "cdydTime": "2026-12-10 15:30:07",
+  "buildTime": "2026-12-10 15:33:22",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-10 今日",
-  "rows": 10140,
-  "fullCount": 10140,
-  "matchRate": 0.21715976331360948,
+  "rows": 12553,
+  "fullCount": 12553,
+  "matchRate": 0.638413128335856,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 10140,
-    "done": 9381,
-    "cancel": 168,
-    "overtime": 43,
-    "arrived": 59,
-    "create": 95,
-    "ongoing": 591
+    "push": 12553,
+    "done": 11859,
+    "cancel": 210,
+    "overtime": 162,
+    "arrived": 49,
+    "create": 97,
+    "ongoing": 484
   },
   "topOvertime": [
     {
-      "name": "轻禾小厨中式健康菜(普洱店)",
-      "push": 68,
-      "done": 65,
+      "name": "满意小吃(普洱学院店)",
+      "push": 23,
+      "done": 23,
       "cancel": 0,
-      "overtime": 2,
+      "overtime": 5,
       "arrived": 0,
-      "ongoing": 3
+      "ongoing": 0
     },
     {
-      "name": "1",
-      "push": 85,
-      "done": 75,
-      "cancel": 4,
-      "overtime": 1,
+      "name": "浅草风(普洱广场店)",
+      "push": 93,
+      "done": 88,
+      "cancel": 0,
+      "overtime": 3,
       "arrived": 0,
-      "ongoing": 6
+      "ongoing": 5
     },
     {
-      "name": "澜沧风味大明早点",
-      "push": 84,
-      "done": 82,
-      "cancel": 1,
-      "overtime": 1,
+      "name": "只投螺碗柳州螺蛳粉",
+      "push": 77,
+      "done": 71,
+      "cancel": 2,
+      "overtime": 3,
       "arrived": 0,
-      "ongoing": 1
+      "ongoing": 4
     }
   ],
   "topCancel": [
     {
+      "name": "1",
+      "push": 117,
+      "done": 99,
+      "cancel": 10,
+      "overtime": 2,
+      "arrived": 1,
+      "ongoing": 8
+    },
+    {
       "name": "京东便利店",
       "push": 9,
-      "done": 1,
+      "done": 2,
       "cancel": 7,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 1
+      "ongoing": 0
     },
     {
       "name": "快邻达超市(普洱店)",
-      "push": 145,
-      "done": 130,
+      "push": 178,
+      "done": 167,
       "cancel": 5,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 10
-    },
-    {
-      "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 189,
-      "done": 181,
-      "cancel": 4,
-      "overtime": 0,
-      "arrived": 1,
-      "ongoing": 4
+      "ongoing": 6
     }
   ],
   "topOngoing": [
     {
-      "name": "浅草风(普洱广场店)",
-      "push": 53,
-      "done": 37,
+      "name": "老白族凉粉(二十多年老字号)",
+      "push": 71,
+      "done": 59,
       "cancel": 0,
-      "overtime": 0,
-      "arrived": 4,
-      "ongoing": 16
+      "overtime": 2,
+      "arrived": 1,
+      "ongoing": 12
     },
     {
-      "name": "霸王茶姬(普洱创基店)",
-      "push": 46,
-      "done": 33,
-      "cancel": 0,
+      "name": "茶百道·现磨咖啡(阳光悦城店)",
+      "push": 68,
+      "done": 54,
+      "cancel": 2,
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 12
+    },
+    {
+      "name": "叙围(普洱店)",
+      "push": 100,
+      "done": 90,
+      "cancel": 1,
       "overtime": 1,
-      "arrived": 1,
-      "ongoing": 13
-    },
-    {
-      "name": "喜茶(普洱雅侎之星店)",
-      "push": 33,
-      "done": 22,
-      "cancel": 0,
-      "overtime": 0,
-      "arrived": 1,
-      "ongoing": 11
+      "arrived": 0,
+      "ongoing": 9
     }
   ],
-  "merchantCount": 1253,
-  "withDone": 1211,
+  "merchantCount": 1349,
+  "withDone": 1304,
   "cardMeals": 0,
-  "scheduleNode": "13:30",
+  "scheduleNode": "15:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261210133312.png",
+      "file": "top8_combined_20261210153322.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261210133312.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261210153322.png"
     }
   ]
 }
