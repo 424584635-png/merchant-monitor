@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-11 11:33:02",
-  "dydTime": "2026-12-11 11:33:02",
-  "cdydTime": "2026-12-11 11:30:04",
-  "buildTime": "2026-12-11 11:33:02",
+  "dataTime": "2026-12-11 12:02:59",
+  "dydTime": "2026-12-11 12:02:59",
+  "cdydTime": "2026-12-11 12:00:06",
+  "buildTime": "2026-12-11 12:02:59",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-11 今日",
-  "rows": 5864,
-  "fullCount": 5864,
-  "matchRate": 0.31105047748976805,
+  "rows": 7463,
+  "fullCount": 7463,
+  "matchRate": 0.262092992094332,
   "lines": [
     "大网",
     "全城送",
@@ -23,61 +23,61 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 5864,
-    "done": 4065,
-    "cancel": 152,
-    "overtime": 20,
-    "arrived": 132,
-    "create": 122,
-    "ongoing": 1647
+    "push": 7463,
+    "done": 5542,
+    "cancel": 184,
+    "overtime": 31,
+    "arrived": 136,
+    "create": 71,
+    "ongoing": 1737
   },
   "topOvertime": [
     {
       "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 113,
-      "done": 86,
-      "cancel": 3,
+      "push": 134,
+      "done": 112,
+      "cancel": 4,
       "overtime": 3,
-      "arrived": 4,
-      "ongoing": 24
+      "arrived": 1,
+      "ongoing": 18
+    },
+    {
+      "name": "版纳人家米线（普院东区食堂店）",
+      "push": 63,
+      "done": 33,
+      "cancel": 0,
+      "overtime": 3,
+      "arrived": 0,
+      "ongoing": 30
     },
     {
       "name": "快邻达超市(普洱店)",
-      "push": 90,
-      "done": 77,
-      "cancel": 1,
-      "overtime": 1,
-      "arrived": 3,
-      "ongoing": 12
-    },
-    {
-      "name": "开心邻里(普洱店)",
-      "push": 67,
-      "done": 59,
+      "push": 95,
+      "done": 89,
       "cancel": 2,
-      "overtime": 1,
+      "overtime": 2,
       "arrived": 0,
-      "ongoing": 6
+      "ongoing": 4
     }
   ],
   "topCancel": [
     {
       "name": "京东便利店",
-      "push": 9,
+      "push": 12,
       "done": 1,
-      "cancel": 8,
+      "cancel": 10,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 0
+      "ongoing": 1
     },
     {
       "name": "x",
-      "push": 50,
-      "done": 41,
-      "cancel": 5,
+      "push": 58,
+      "done": 47,
+      "cancel": 6,
       "overtime": 0,
-      "arrived": 1,
-      "ongoing": 4
+      "arrived": 0,
+      "ongoing": 5
     },
     {
       "name": "吉友超市",
@@ -92,43 +92,43 @@
   "topOngoing": [
     {
       "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
-      "push": 52,
-      "done": 14,
+      "push": 74,
+      "done": 35,
       "cancel": 0,
-      "overtime": 1,
+      "overtime": 0,
       "arrived": 0,
-      "ongoing": 38
+      "ongoing": 39
     },
     {
       "name": "版纳人家米线（普院东区食堂店）",
-      "push": 50,
-      "done": 18,
+      "push": 63,
+      "done": 33,
       "cancel": 0,
-      "overtime": 0,
+      "overtime": 3,
       "arrived": 0,
-      "ongoing": 32
+      "ongoing": 30
     },
     {
       "name": "轻禾小厨中式健康菜(普洱店)",
-      "push": 49,
-      "done": 20,
-      "cancel": 0,
+      "push": 79,
+      "done": 51,
+      "cancel": 1,
       "overtime": 0,
-      "arrived": 5,
-      "ongoing": 29
+      "arrived": 2,
+      "ongoing": 27
     }
   ],
-  "merchantCount": 1027,
-  "withDone": 837,
-  "cardMeals": 4,
-  "scheduleNode": "11:30",
+  "merchantCount": 1125,
+  "withDone": 1008,
+  "cardMeals": 3,
+  "scheduleNode": "12:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261211113302.png",
+      "file": "top8_combined_20261211120259.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261211113302.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261211120259.png"
     }
   ]
 }
