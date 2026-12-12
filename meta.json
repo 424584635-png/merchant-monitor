@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-12 10:32:50",
-  "dydTime": "2026-12-12 10:32:50",
-  "cdydTime": "2026-12-12 10:30:13",
-  "buildTime": "2026-12-12 10:32:51",
+  "dataTime": "2026-12-12 11:32:56",
+  "dydTime": "2026-12-12 11:32:56",
+  "cdydTime": "2026-12-12 11:30:08",
+  "buildTime": "2026-12-12 11:32:56",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-12 今日",
-  "rows": 4315,
-  "fullCount": 4315,
-  "matchRate": 0.4104287369640788,
+  "rows": 7081,
+  "fullCount": 7081,
+  "matchRate": 0.32495410252789153,
   "lines": [
     "大网",
     "全城送",
@@ -23,48 +23,48 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 4315,
-    "done": 3444,
-    "cancel": 122,
-    "overtime": 30,
-    "arrived": 43,
-    "create": 172,
-    "ongoing": 749
+    "push": 7081,
+    "done": 5212,
+    "cancel": 173,
+    "overtime": 21,
+    "arrived": 121,
+    "create": 106,
+    "ongoing": 1696
   },
   "topOvertime": [
     {
-      "name": "优购哆超市(普洱店)",
-      "push": 101,
-      "done": 90,
-      "cancel": 2,
-      "overtime": 2,
+      "name": "鸿锦果业",
+      "push": 15,
+      "done": 12,
+      "cancel": 1,
+      "overtime": 4,
       "arrived": 0,
-      "ongoing": 9
+      "ongoing": 2
     },
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 89,
-      "done": 74,
-      "cancel": 4,
-      "overtime": 2,
-      "arrived": 2,
-      "ongoing": 11
-    },
-    {
-      "name": "全好佳超市(普洱店)",
-      "push": 78,
-      "done": 62,
-      "cancel": 8,
+      "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
+      "push": 30,
+      "done": 10,
+      "cancel": 0,
       "overtime": 2,
       "arrived": 0,
-      "ongoing": 8
+      "ongoing": 20
+    },
+    {
+      "name": "德克士振兴店",
+      "push": 12,
+      "done": 8,
+      "cancel": 1,
+      "overtime": 2,
+      "arrived": 0,
+      "ongoing": 3
     }
   ],
   "topCancel": [
     {
       "name": "京东便利店",
-      "push": 14,
-      "done": 1,
+      "push": 15,
+      "done": 2,
       "cancel": 12,
       "overtime": 0,
       "arrived": 0,
@@ -72,63 +72,63 @@
     },
     {
       "name": "全好佳超市(普洱店)",
-      "push": 78,
-      "done": 62,
+      "push": 97,
+      "done": 79,
       "cancel": 8,
-      "overtime": 2,
-      "arrived": 0,
-      "ongoing": 8
+      "overtime": 0,
+      "arrived": 1,
+      "ongoing": 10
     },
     {
       "name": "快邻达超市(普洱店)",
-      "push": 89,
-      "done": 74,
+      "push": 125,
+      "done": 105,
       "cancel": 4,
-      "overtime": 2,
-      "arrived": 2,
-      "ongoing": 11
+      "overtime": 0,
+      "arrived": 3,
+      "ongoing": 16
     }
   ],
   "topOngoing": [
     {
       "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 131,
-      "done": 112,
+      "push": 195,
+      "done": 163,
       "cancel": 1,
       "overtime": 0,
-      "arrived": 1,
-      "ongoing": 18
+      "arrived": 4,
+      "ongoing": 31
     },
     {
-      "name": "开心邻里(普洱店)",
-      "push": 59,
-      "done": 40,
-      "cancel": 4,
-      "overtime": 1,
+      "name": "轻禾小厨中式健康菜(普洱店)",
+      "push": 41,
+      "done": 16,
+      "cancel": 0,
+      "overtime": 0,
       "arrived": 0,
-      "ongoing": 15
+      "ongoing": 25
     },
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 89,
-      "done": 74,
-      "cancel": 4,
-      "overtime": 2,
-      "arrived": 2,
-      "ongoing": 11
+      "name": "叙围(普洱店)",
+      "push": 36,
+      "done": 13,
+      "cancel": 1,
+      "overtime": 0,
+      "arrived": 3,
+      "ongoing": 22
     }
   ],
-  "merchantCount": 795,
-  "withDone": 613,
-  "cardMeals": 0,
-  "scheduleNode": "10:30",
+  "merchantCount": 1104,
+  "withDone": 912,
+  "cardMeals": 2,
+  "scheduleNode": "11:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261212103251.png",
+      "file": "top8_combined_20261212113256.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261212103251.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261212113256.png"
     }
   ]
 }
