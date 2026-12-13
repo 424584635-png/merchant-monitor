@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-13 15:32:42",
-  "dydTime": "2026-12-13 15:32:42",
-  "cdydTime": "2026-12-13 15:30:09",
-  "buildTime": "2026-12-13 15:32:44",
+  "dataTime": "2026-12-13 17:32:37",
+  "dydTime": "2026-12-13 17:32:37",
+  "cdydTime": "2026-12-13 17:30:10",
+  "buildTime": "2026-12-13 17:32:38",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-13 今日",
-  "rows": 18580,
-  "fullCount": 18580,
-  "matchRate": 0.44730893433799784,
+  "rows": 23375,
+  "fullCount": 23375,
+  "matchRate": 0.40688770053475937,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 18580,
-    "done": 17136,
-    "cancel": 389,
-    "overtime": 319,
-    "arrived": 67,
-    "create": 144,
-    "ongoing": 1055
+    "push": 23375,
+    "done": 21354,
+    "cancel": 482,
+    "overtime": 343,
+    "arrived": 79,
+    "create": 87,
+    "ongoing": 1539
   },
   "topOvertime": [
     {
       "name": "云蜀快餐",
-      "push": 56,
+      "push": 64,
       "done": 51,
       "cancel": 4,
-      "overtime": 11,
-      "arrived": 0,
-      "ongoing": 1
+      "overtime": 10,
+      "arrived": 3,
+      "ongoing": 9
     },
     {
       "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
-      "push": 79,
-      "done": 73,
+      "push": 117,
+      "done": 97,
       "cancel": 1,
-      "overtime": 7,
-      "arrived": 1,
-      "ongoing": 5
+      "overtime": 8,
+      "arrived": 3,
+      "ongoing": 19
     },
     {
-      "name": "疆粉儿·新疆炒米粉(大荒地美食城店)",
-      "push": 40,
-      "done": 34,
-      "cancel": 2,
-      "overtime": 7,
-      "arrived": 2,
-      "ongoing": 4
+      "name": "版纳人家米线（普院东区食堂店）",
+      "push": 111,
+      "done": 102,
+      "cancel": 1,
+      "overtime": 8,
+      "arrived": 0,
+      "ongoing": 8
     }
   ],
   "topCancel": [
     {
       "name": "by",
-      "push": 149,
-      "done": 119,
+      "push": 222,
+      "done": 189,
       "cancel": 15,
-      "overtime": 4,
+      "overtime": 2,
       "arrived": 1,
-      "ongoing": 15
+      "ongoing": 18
     },
     {
       "name": "粥员外(普洱店)",
-      "push": 100,
-      "done": 87,
+      "push": 108,
+      "done": 95,
       "cancel": 12,
-      "overtime": 2,
+      "overtime": 0,
       "arrived": 0,
       "ongoing": 1
     },
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 221,
-      "done": 200,
-      "cancel": 7,
-      "overtime": 1,
-      "arrived": 0,
-      "ongoing": 14
+      "name": "开心邻里(普洱店)",
+      "push": 215,
+      "done": 196,
+      "cancel": 10,
+      "overtime": 3,
+      "arrived": 1,
+      "ongoing": 9
     }
   ],
   "topOngoing": [
     {
-      "name": "老白族凉粉(二十多年老字号)",
-      "push": 161,
-      "done": 132,
-      "cancel": 1,
-      "overtime": 5,
-      "arrived": 3,
-      "ongoing": 28
+      "name": "沃尔玛(林源路店)",
+      "push": 214,
+      "done": 184,
+      "cancel": 4,
+      "overtime": 0,
+      "arrived": 7,
+      "ongoing": 26
     },
     {
-      "name": "喜茶(普洱雅侎之星店)",
-      "push": 154,
-      "done": 120,
-      "cancel": 6,
+      "name": "滇禾轻食·中式健康餐(普洱店)",
+      "push": 102,
+      "done": 80,
+      "cancel": 0,
       "overtime": 2,
       "arrived": 0,
-      "ongoing": 28
+      "ongoing": 22
     },
     {
-      "name": "沃尔玛(林源路店)",
-      "push": 151,
-      "done": 123,
+      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
+      "push": 117,
+      "done": 97,
       "cancel": 1,
-      "overtime": 0,
-      "arrived": 5,
-      "ongoing": 27
+      "overtime": 8,
+      "arrived": 3,
+      "ongoing": 19
     }
   ],
-  "merchantCount": 1487,
-  "withDone": 1432,
+  "merchantCount": 1564,
+  "withDone": 1522,
   "cardMeals": 1,
-  "scheduleNode": "15:30",
+  "scheduleNode": "17:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261213153244.png",
+      "file": "top8_combined_20261213173238.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261213153244.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261213173238.png"
     }
   ]
 }
