@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-13 17:32:37",
-  "dydTime": "2026-12-13 17:32:37",
-  "cdydTime": "2026-12-13 17:30:10",
-  "buildTime": "2026-12-13 17:32:38",
+  "dataTime": "2026-12-13 18:33:02",
+  "dydTime": "2026-12-13 18:33:02",
+  "cdydTime": "2026-12-13 18:30:13",
+  "buildTime": "2026-12-13 18:33:04",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-13 今日",
-  "rows": 23375,
-  "fullCount": 23375,
-  "matchRate": 0.40688770053475937,
+  "rows": 26248,
+  "fullCount": 26248,
+  "matchRate": 0.3514172508381591,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 23375,
-    "done": 21354,
-    "cancel": 482,
-    "overtime": 343,
-    "arrived": 79,
-    "create": 87,
-    "ongoing": 1539
+    "push": 26248,
+    "done": 24334,
+    "cancel": 529,
+    "overtime": 342,
+    "arrived": 129,
+    "create": 85,
+    "ongoing": 1385
   },
   "topOvertime": [
     {
       "name": "云蜀快餐",
-      "push": 64,
-      "done": 51,
+      "push": 85,
+      "done": 67,
       "cancel": 4,
       "overtime": 10,
-      "arrived": 3,
-      "ongoing": 9
+      "arrived": 0,
+      "ongoing": 14
     },
     {
       "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
-      "push": 117,
-      "done": 97,
+      "push": 124,
+      "done": 116,
       "cancel": 1,
-      "overtime": 8,
-      "arrived": 3,
-      "ongoing": 19
+      "overtime": 9,
+      "arrived": 7,
+      "ongoing": 7
     },
     {
-      "name": "版纳人家米线（普院东区食堂店）",
-      "push": 111,
-      "done": 102,
-      "cancel": 1,
-      "overtime": 8,
+      "name": "老白族凉粉(二十多年老字号)",
+      "push": 230,
+      "done": 219,
+      "cancel": 2,
+      "overtime": 7,
       "arrived": 0,
-      "ongoing": 8
+      "ongoing": 9
     }
   ],
   "topCancel": [
     {
       "name": "by",
-      "push": 222,
-      "done": 189,
-      "cancel": 15,
+      "push": 252,
+      "done": 220,
+      "cancel": 16,
       "overtime": 2,
-      "arrived": 1,
-      "ongoing": 18
+      "arrived": 0,
+      "ongoing": 16
     },
     {
       "name": "粥员外(普洱店)",
-      "push": 108,
-      "done": 95,
+      "push": 112,
+      "done": 99,
       "cancel": 12,
-      "overtime": 0,
+      "overtime": 1,
       "arrived": 0,
       "ongoing": 1
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 215,
-      "done": 196,
+      "push": 239,
+      "done": 219,
       "cancel": 10,
-      "overtime": 3,
-      "arrived": 1,
-      "ongoing": 9
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 10
     }
   ],
   "topOngoing": [
     {
-      "name": "沃尔玛(林源路店)",
-      "push": 214,
-      "done": 184,
-      "cancel": 4,
+      "name": "茶百道(普洱学院店)",
+      "push": 121,
+      "done": 101,
+      "cancel": 1,
       "overtime": 0,
-      "arrived": 7,
-      "ongoing": 26
+      "arrived": 4,
+      "ongoing": 19
     },
     {
-      "name": "滇禾轻食·中式健康餐(普洱店)",
-      "push": 102,
-      "done": 80,
-      "cancel": 0,
+      "name": "米米家(悦城时光里店)",
+      "push": 139,
+      "done": 121,
+      "cancel": 1,
+      "overtime": 1,
+      "arrived": 3,
+      "ongoing": 17
+    },
+    {
+      "name": "by",
+      "push": 252,
+      "done": 220,
+      "cancel": 16,
       "overtime": 2,
       "arrived": 0,
-      "ongoing": 22
-    },
-    {
-      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
-      "push": 117,
-      "done": 97,
-      "cancel": 1,
-      "overtime": 8,
-      "arrived": 3,
-      "ongoing": 19
+      "ongoing": 16
     }
   ],
-  "merchantCount": 1564,
-  "withDone": 1522,
+  "merchantCount": 1603,
+  "withDone": 1557,
   "cardMeals": 1,
-  "scheduleNode": "17:30",
+  "scheduleNode": "18:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261213173238.png",
+      "file": "top8_combined_20261213183304.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261213173238.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261213183304.png"
     }
   ]
 }
