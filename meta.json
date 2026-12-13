@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-13 10:32:51",
-  "dydTime": "2026-12-13 10:32:51",
-  "cdydTime": "2026-12-13 10:30:07",
-  "buildTime": "2026-12-13 10:32:52",
+  "dataTime": "2026-12-13 11:32:48",
+  "dydTime": "2026-12-13 11:32:48",
+  "cdydTime": "2026-12-13 11:30:06",
+  "buildTime": "2026-12-13 11:32:49",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-13 今日",
-  "rows": 4498,
-  "fullCount": 4498,
-  "matchRate": 0.4192974655402401,
+  "rows": 7815,
+  "fullCount": 7815,
+  "matchRate": 0.2635956493921945,
   "lines": [
     "大网",
     "全城送",
@@ -23,44 +23,53 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 4498,
-    "done": 3359,
-    "cancel": 120,
-    "overtime": 28,
-    "arrived": 64,
-    "create": 192,
-    "ongoing": 1019
+    "push": 7815,
+    "done": 5462,
+    "cancel": 179,
+    "overtime": 56,
+    "arrived": 171,
+    "create": 146,
+    "ongoing": 2174
   },
   "topOvertime": [
     {
-      "name": "淘宝便利店(普洱店)",
-      "push": 59,
-      "done": 47,
-      "cancel": 3,
+      "name": "南京灌汤包",
+      "push": 13,
+      "done": 13,
+      "cancel": 0,
       "overtime": 3,
-      "arrived": 1,
-      "ongoing": 9
+      "arrived": 0,
+      "ongoing": 0
     },
     {
-      "name": "袁老奶米线(思澜碑店)",
-      "push": 51,
-      "done": 48,
-      "cancel": 0,
+      "name": "开心邻里(普洱店)",
+      "push": 73,
+      "done": 65,
+      "cancel": 2,
       "overtime": 2,
       "arrived": 0,
-      "ongoing": 3
+      "ongoing": 6
     },
     {
-      "name": "华莱士·全鸡汉堡(普洱悦城店)",
-      "push": 30,
+      "name": "浅草风(普洱广场店)",
+      "push": 46,
       "done": 30,
       "cancel": 0,
       "overtime": 2,
-      "arrived": 0,
-      "ongoing": 0
+      "arrived": 5,
+      "ongoing": 16
     }
   ],
   "topCancel": [
+    {
+      "name": "粥员外(普洱店)",
+      "push": 78,
+      "done": 58,
+      "cancel": 10,
+      "overtime": 0,
+      "arrived": 2,
+      "ongoing": 10
+    },
     {
       "name": "京东便利店",
       "push": 7,
@@ -71,64 +80,55 @@
       "ongoing": 0
     },
     {
-      "name": "粥员外(普洱店)",
-      "push": 61,
-      "done": 41,
-      "cancel": 6,
-      "overtime": 0,
-      "arrived": 9,
-      "ongoing": 14
-    },
-    {
-      "name": "滇宏酸醋米线(四中店)",
-      "push": 13,
-      "done": 9,
-      "cancel": 4,
-      "overtime": 0,
-      "arrived": 0,
-      "ongoing": 0
+      "name": "福苑老街牛肉米干(人民路老店)",
+      "push": 211,
+      "done": 178,
+      "cancel": 5,
+      "overtime": 1,
+      "arrived": 1,
+      "ongoing": 28
     }
   ],
   "topOngoing": [
     {
-      "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 145,
-      "done": 121,
-      "cancel": 1,
-      "overtime": 0,
-      "arrived": 4,
-      "ongoing": 23
+      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
+      "push": 45,
+      "done": 8,
+      "cancel": 0,
+      "overtime": 1,
+      "arrived": 19,
+      "ongoing": 37
     },
     {
-      "name": "浅草风(普洱广场店)",
-      "push": 18,
-      "done": 2,
+      "name": "叙围(普洱店)",
+      "push": 49,
+      "done": 12,
+      "cancel": 2,
+      "overtime": 0,
+      "arrived": 7,
+      "ongoing": 35
+    },
+    {
+      "name": "川拾酒火爆功夫川菜(奥莱小镇店)",
+      "push": 37,
+      "done": 8,
       "cancel": 0,
       "overtime": 0,
-      "arrived": 0,
-      "ongoing": 16
-    },
-    {
-      "name": "粥员外(普洱店)",
-      "push": 61,
-      "done": 41,
-      "cancel": 6,
-      "overtime": 0,
-      "arrived": 9,
-      "ongoing": 14
+      "arrived": 8,
+      "ongoing": 29
     }
   ],
-  "merchantCount": 796,
-  "withDone": 585,
-  "cardMeals": 1,
-  "scheduleNode": "10:30",
+  "merchantCount": 1114,
+  "withDone": 904,
+  "cardMeals": 6,
+  "scheduleNode": "11:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261213103252.png",
+      "file": "top8_combined_20261213113249.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261213103252.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261213113249.png"
     }
   ]
 }
