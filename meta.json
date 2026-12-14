@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-14 10:32:46",
-  "dydTime": "2026-12-14 10:32:46",
-  "cdydTime": "2026-12-14 10:30:13",
-  "buildTime": "2026-12-14 10:32:46",
+  "dataTime": "2026-12-14 11:33:00",
+  "dydTime": "2026-12-14 11:33:00",
+  "cdydTime": "2026-12-14 11:30:11",
+  "buildTime": "2026-12-14 11:33:01",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-14 今日",
-  "rows": 3448,
-  "fullCount": 3448,
-  "matchRate": 0.4605568445475638,
+  "rows": 6147,
+  "fullCount": 6147,
+  "matchRate": 0.34097933951521064,
   "lines": [
     "大网",
     "全城送",
@@ -23,41 +23,41 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 3448,
-    "done": 2781,
-    "cancel": 85,
-    "overtime": 18,
-    "arrived": 29,
-    "create": 159,
-    "ongoing": 582
+    "push": 6147,
+    "done": 4262,
+    "cancel": 104,
+    "overtime": 11,
+    "arrived": 133,
+    "create": 148,
+    "ongoing": 1781
   },
   "topOvertime": [
     {
-      "name": "朱小小螺蛳粉(普洱店)",
-      "push": 42,
-      "done": 39,
-      "cancel": 1,
+      "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
+      "push": 40,
+      "done": 24,
+      "cancel": 0,
       "overtime": 3,
+      "arrived": 0,
+      "ongoing": 16
+    },
+    {
+      "name": "天生祥超市(一号店)",
+      "push": 22,
+      "done": 18,
+      "cancel": 2,
+      "overtime": 1,
       "arrived": 0,
       "ongoing": 2
     },
     {
-      "name": "HOOTGIRL韩式炸鸡·火鸡面(普洱店)",
-      "push": 17,
-      "done": 17,
+      "name": "袁记云饺(天生祥1号店)",
+      "push": 12,
+      "done": 7,
       "cancel": 0,
-      "overtime": 3,
-      "arrived": 0,
-      "ongoing": 0
-    },
-    {
-      "name": "淘宝便利店(普洱店)",
-      "push": 80,
-      "done": 74,
-      "cancel": 2,
       "overtime": 1,
       "arrived": 0,
-      "ongoing": 4
+      "ongoing": 5
     }
   ],
   "topCancel": [
@@ -72,63 +72,63 @@
     },
     {
       "name": "老食爽酸醋米线(倒生根店)",
-      "push": 42,
-      "done": 37,
+      "push": 48,
+      "done": 42,
       "cancel": 4,
-      "overtime": 1,
+      "overtime": 0,
       "arrived": 0,
-      "ongoing": 1
+      "ongoing": 2
     },
     {
-      "name": "书亦烧仙草(悦城时光里店)",
-      "push": 29,
-      "done": 26,
+      "name": "全好佳超市(普洱店)",
+      "push": 44,
+      "done": 38,
       "cancel": 3,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 0
+      "ongoing": 3
     }
   ],
   "topOngoing": [
     {
-      "name": "霸王茶姬(雅侎之星店)",
-      "push": 15,
-      "done": 2,
-      "cancel": 0,
-      "overtime": 0,
-      "arrived": 0,
-      "ongoing": 13
-    },
-    {
       "name": "版纳人家米线（普院东区食堂店）",
-      "push": 13,
-      "done": 1,
+      "push": 67,
+      "done": 22,
       "cancel": 0,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 12
+      "ongoing": 45
     },
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 75,
-      "done": 63,
-      "cancel": 1,
+      "name": "好当家营养自选餐(东区一楼基本食堂店)",
+      "push": 47,
+      "done": 15,
+      "cancel": 0,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 11
+      "ongoing": 32
+    },
+    {
+      "name": "福苑老街牛肉米干(人民路老店)",
+      "push": 117,
+      "done": 90,
+      "cancel": 0,
+      "overtime": 0,
+      "arrived": 4,
+      "ongoing": 27
     }
   ],
-  "merchantCount": 720,
-  "withDone": 560,
-  "cardMeals": 0,
-  "scheduleNode": "10:30",
+  "merchantCount": 1002,
+  "withDone": 825,
+  "cardMeals": 4,
+  "scheduleNode": "11:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261214103246.png",
+      "file": "top8_combined_20261214113301.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261214103246.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261214113301.png"
     }
   ]
 }
