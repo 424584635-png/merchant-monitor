@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-14 15:33:02",
-  "dydTime": "2026-12-14 15:33:02",
-  "cdydTime": "2026-12-14 15:30:12",
-  "buildTime": "2026-12-14 15:33:03",
+  "dataTime": "2026-12-14 17:33:09",
+  "dydTime": "2026-12-14 17:33:09",
+  "cdydTime": "2026-12-14 17:30:10",
+  "buildTime": "2026-12-14 17:33:10",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-14 今日",
-  "rows": 12748,
-  "fullCount": 12748,
-  "matchRate": 0.6153906495136492,
+  "rows": 16218,
+  "fullCount": 16218,
+  "matchRate": 0.5487113084227402,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 12748,
-    "done": 12026,
-    "cancel": 220,
-    "overtime": 224,
-    "arrived": 30,
-    "create": 92,
-    "ongoing": 502
+    "push": 16218,
+    "done": 14549,
+    "cancel": 287,
+    "overtime": 222,
+    "arrived": 96,
+    "create": 75,
+    "ongoing": 1382
   },
   "topOvertime": [
     {
       "name": "版纳人家米线（普院东区食堂店）",
-      "push": 83,
-      "done": 82,
-      "cancel": 0,
-      "overtime": 8,
-      "arrived": 0,
-      "ongoing": 1
-    },
-    {
-      "name": "跳脚米线",
-      "push": 41,
-      "done": 40,
-      "cancel": 0,
+      "push": 112,
+      "done": 92,
+      "cancel": 1,
       "overtime": 7,
       "arrived": 0,
-      "ongoing": 1
+      "ongoing": 19
     },
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 181,
-      "done": 167,
-      "cancel": 5,
+      "name": "手撕烤鸭（五一店）",
+      "push": 61,
+      "done": 55,
+      "cancel": 0,
       "overtime": 5,
       "arrived": 0,
-      "ongoing": 9
+      "ongoing": 6
+    },
+    {
+      "name": "陈",
+      "push": 147,
+      "done": 124,
+      "cancel": 9,
+      "overtime": 4,
+      "arrived": 0,
+      "ongoing": 14
     }
   ],
   "topCancel": [
     {
       "name": "京东便利店",
-      "push": 11,
-      "done": 3,
-      "cancel": 8,
+      "push": 14,
+      "done": 4,
+      "cancel": 10,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 0
     },
     {
       "name": "陈",
-      "push": 102,
-      "done": 91,
-      "cancel": 7,
+      "push": 147,
+      "done": 124,
+      "cancel": 9,
       "overtime": 4,
-      "arrived": 1,
-      "ongoing": 4
+      "arrived": 0,
+      "ongoing": 14
     },
     {
       "name": "快邻达超市(普洱店)",
-      "push": 181,
-      "done": 167,
-      "cancel": 5,
-      "overtime": 5,
+      "push": 222,
+      "done": 198,
+      "cancel": 7,
+      "overtime": 3,
       "arrived": 0,
-      "ongoing": 9
+      "ongoing": 17
     }
   ],
   "topOngoing": [
     {
-      "name": "老白族凉粉(二十多年老字号)",
-      "push": 79,
-      "done": 67,
+      "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
+      "push": 77,
+      "done": 54,
       "cancel": 1,
-      "overtime": 1,
+      "overtime": 2,
       "arrived": 0,
-      "ongoing": 11
+      "ongoing": 22
     },
     {
-      "name": "浅草风(普洱广场店)",
-      "push": 107,
-      "done": 97,
-      "cancel": 0,
-      "overtime": 0,
-      "arrived": 2,
-      "ongoing": 10
+      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
+      "push": 67,
+      "done": 43,
+      "cancel": 3,
+      "overtime": 4,
+      "arrived": 4,
+      "ongoing": 21
     },
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 181,
-      "done": 167,
-      "cancel": 5,
-      "overtime": 5,
+      "name": "版纳人家米线（普院东区食堂店）",
+      "push": 112,
+      "done": 92,
+      "cancel": 1,
+      "overtime": 7,
       "arrived": 0,
-      "ongoing": 9
+      "ongoing": 19
     }
   ],
-  "merchantCount": 1310,
-  "withDone": 1278,
-  "cardMeals": 0,
-  "scheduleNode": "15:30",
+  "merchantCount": 1405,
+  "withDone": 1365,
+  "cardMeals": 3,
+  "scheduleNode": "17:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261214153303.png",
+      "file": "top8_combined_20261214173310.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261214153303.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261214173310.png"
     }
   ]
 }
