@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-15 15:32:50",
-  "dydTime": "2026-12-15 15:32:50",
-  "cdydTime": "2026-12-15 15:30:11",
-  "buildTime": "2026-12-15 15:32:51",
+  "dataTime": "2026-12-15 17:32:52",
+  "dydTime": "2026-12-15 17:32:52",
+  "cdydTime": "2026-12-15 17:30:12",
+  "buildTime": "2026-12-15 17:32:53",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-15 今日",
-  "rows": 13306,
-  "fullCount": 13306,
-  "matchRate": 0.6173906508342102,
+  "rows": 16692,
+  "fullCount": 16692,
+  "matchRate": 0.5280972921159837,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 13306,
-    "done": 12508,
-    "cancel": 255,
-    "overtime": 238,
-    "arrived": 39,
-    "create": 97,
-    "ongoing": 543
+    "push": 16692,
+    "done": 15149,
+    "cancel": 317,
+    "overtime": 205,
+    "arrived": 95,
+    "create": 108,
+    "ongoing": 1226
   },
   "topOvertime": [
     {
-      "name": "版纳人家米线（普院东区食堂店）",
-      "push": 82,
-      "done": 81,
-      "cancel": 1,
-      "overtime": 9,
-      "arrived": 0,
-      "ongoing": 0
+      "name": "厨禾喜酱／炒饭／盖饭(普洱本地好店)",
+      "push": 130,
+      "done": 109,
+      "cancel": 6,
+      "overtime": 6,
+      "arrived": 1,
+      "ongoing": 15
     },
     {
       "name": "F+牛肉饭(普洱学院西区食堂二楼店)",
-      "push": 28,
-      "done": 28,
-      "cancel": 0,
-      "overtime": 8,
+      "push": 40,
+      "done": 33,
+      "cancel": 1,
+      "overtime": 6,
       "arrived": 0,
-      "ongoing": 0
+      "ongoing": 6
     },
     {
       "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
-      "push": 63,
-      "done": 62,
-      "cancel": 1,
-      "overtime": 7,
+      "push": 83,
+      "done": 68,
+      "cancel": 2,
+      "overtime": 5,
       "arrived": 0,
-      "ongoing": 0
+      "ongoing": 13
     }
   ],
   "topCancel": [
     {
       "name": "张",
-      "push": 130,
-      "done": 111,
-      "cancel": 11,
+      "push": 183,
+      "done": 155,
+      "cancel": 14,
       "overtime": 0,
-      "arrived": 0,
-      "ongoing": 8
+      "arrived": 1,
+      "ongoing": 14
     },
     {
       "name": "京东便利店",
-      "push": 9,
+      "push": 10,
       "done": 0,
-      "cancel": 9,
+      "cancel": 10,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 0
     },
     {
       "name": "快邻达超市(普洱店)",
-      "push": 174,
-      "done": 163,
+      "push": 210,
+      "done": 195,
       "cancel": 7,
       "overtime": 3,
       "arrived": 0,
-      "ongoing": 4
+      "ongoing": 8
     }
   ],
   "topOngoing": [
     {
-      "name": "开心邻里(普洱店)",
-      "push": 138,
-      "done": 122,
-      "cancel": 5,
-      "overtime": 1,
-      "arrived": 1,
-      "ongoing": 11
-    },
-    {
-      "name": "浅草风(普洱广场店)",
-      "push": 127,
-      "done": 116,
+      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
+      "push": 74,
+      "done": 40,
       "cancel": 0,
       "overtime": 1,
-      "arrived": 1,
-      "ongoing": 11
+      "arrived": 15,
+      "ongoing": 34
     },
     {
-      "name": "茶百道·现磨咖啡(阳光悦城店)",
-      "push": 71,
-      "done": 58,
-      "cancel": 3,
+      "name": "优购哆超市(普洱店)",
+      "push": 219,
+      "done": 197,
+      "cancel": 6,
       "overtime": 1,
+      "arrived": 3,
+      "ongoing": 16
+    },
+    {
+      "name": "厨禾喜酱／炒饭／盖饭(普洱本地好店)",
+      "push": 130,
+      "done": 109,
+      "cancel": 6,
+      "overtime": 6,
       "arrived": 1,
-      "ongoing": 10
+      "ongoing": 15
     }
   ],
-  "merchantCount": 1341,
-  "withDone": 1296,
-  "cardMeals": 0,
-  "scheduleNode": "15:30",
+  "merchantCount": 1440,
+  "withDone": 1381,
+  "cardMeals": 1,
+  "scheduleNode": "17:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261215153251.png",
+      "file": "top8_combined_20261215173253.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261215153251.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261215173253.png"
     }
   ]
 }
