@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-14 23:32:44",
-  "dydTime": "2026-12-14 23:32:44",
-  "cdydTime": "2026-12-14 23:30:15",
-  "buildTime": "2026-12-14 23:32:45",
+  "dataTime": "2026-12-15 10:32:37",
+  "dydTime": "2026-12-15 10:32:37",
+  "cdydTime": "2026-12-15 10:30:08",
+  "buildTime": "2026-12-15 10:32:37",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
-  "scope": "2026-12-14 今日",
-  "rows": 26094,
-  "fullCount": 26094,
-  "matchRate": 0.3426074959760865,
+  "scope": "2026-12-15 今日",
+  "rows": 3533,
+  "fullCount": 3533,
+  "matchRate": 0.48881969997169544,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 26094,
-    "done": 25110,
-    "cancel": 495,
-    "overtime": 334,
-    "arrived": 32,
-    "create": 80,
-    "ongoing": 489
+    "push": 3533,
+    "done": 2814,
+    "cancel": 100,
+    "overtime": 37,
+    "arrived": 36,
+    "create": 176,
+    "ongoing": 619
   },
   "topOvertime": [
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 407,
-      "done": 385,
-      "cancel": 9,
-      "overtime": 8,
-      "arrived": 0,
-      "ongoing": 13
-    },
-    {
-      "name": "开心邻里(普洱店)",
-      "push": 338,
-      "done": 322,
-      "cancel": 7,
-      "overtime": 7,
-      "arrived": 1,
-      "ongoing": 9
-    },
-    {
-      "name": "陈",
-      "push": 250,
-      "done": 234,
-      "cancel": 15,
-      "overtime": 6,
+      "name": "重庆小面(思茅总店)",
+      "push": 43,
+      "done": 40,
+      "cancel": 2,
+      "overtime": 3,
       "arrived": 0,
       "ongoing": 1
+    },
+    {
+      "name": "三禽过桥米线（二十多年老店）",
+      "push": 13,
+      "done": 13,
+      "cancel": 0,
+      "overtime": 3,
+      "arrived": 0,
+      "ongoing": 0
+    },
+    {
+      "name": "云县鸡肉米线(（民族街店）)",
+      "push": 20,
+      "done": 19,
+      "cancel": 1,
+      "overtime": 2,
+      "arrived": 0,
+      "ongoing": 0
     }
   ],
   "topCancel": [
     {
-      "name": "陈",
-      "push": 250,
-      "done": 234,
-      "cancel": 15,
-      "overtime": 6,
-      "arrived": 0,
-      "ongoing": 1
-    },
-    {
       "name": "京东便利店",
-      "push": 23,
-      "done": 9,
-      "cancel": 14,
+      "push": 9,
+      "done": 0,
+      "cancel": 9,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 0
     },
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 407,
-      "done": 385,
-      "cancel": 9,
-      "overtime": 8,
+      "name": "淘宝便利店(普洱店)",
+      "push": 80,
+      "done": 67,
+      "cancel": 5,
+      "overtime": 1,
       "arrived": 0,
-      "ongoing": 13
+      "ongoing": 8
+    },
+    {
+      "name": "快邻达超市(普洱店)",
+      "push": 73,
+      "done": 66,
+      "cancel": 4,
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 3
     }
   ],
   "topOngoing": [
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 407,
-      "done": 385,
-      "cancel": 9,
-      "overtime": 8,
-      "arrived": 0,
-      "ongoing": 13
-    },
-    {
-      "name": "只投螺碗柳州螺蛳粉",
-      "push": 185,
-      "done": 173,
-      "cancel": 1,
-      "overtime": 5,
-      "arrived": 0,
-      "ongoing": 11
-    },
-    {
-      "name": "开心邻里(普洱店)",
-      "push": 338,
-      "done": 322,
-      "cancel": 7,
-      "overtime": 7,
+      "name": "福苑老街牛肉米干(人民路老店)",
+      "push": 75,
+      "done": 61,
+      "cancel": 2,
+      "overtime": 0,
       "arrived": 1,
-      "ongoing": 9
+      "ongoing": 12
+    },
+    {
+      "name": "版纳人家米线（普院东区食堂店）",
+      "push": 12,
+      "done": 0,
+      "cancel": 0,
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 12
+    },
+    {
+      "name": "食库里·轻食健康餐",
+      "push": 10,
+      "done": 0,
+      "cancel": 0,
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 10
     }
   ],
-  "merchantCount": 1606,
-  "withDone": 1576,
-  "cardMeals": 1,
-  "scheduleNode": "23:30",
+  "merchantCount": 714,
+  "withDone": 535,
+  "cardMeals": 0,
+  "scheduleNode": "10:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261214233245.png",
+      "file": "top8_combined_20261215103237.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261214233245.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261215103237.png"
     }
   ]
 }
