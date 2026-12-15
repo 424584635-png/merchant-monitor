@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-15 17:32:52",
-  "dydTime": "2026-12-15 17:32:52",
-  "cdydTime": "2026-12-15 17:30:12",
-  "buildTime": "2026-12-15 17:32:53",
+  "dataTime": "2026-12-15 18:32:57",
+  "dydTime": "2026-12-15 18:32:57",
+  "cdydTime": "2026-12-15 18:30:12",
+  "buildTime": "2026-12-15 18:32:58",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-15 今日",
-  "rows": 16692,
-  "fullCount": 16692,
-  "matchRate": 0.5280972921159837,
+  "rows": 19145,
+  "fullCount": 19145,
+  "matchRate": 0.4675894489422826,
   "lines": [
     "大网",
     "全城送",
@@ -23,52 +23,52 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 16692,
-    "done": 15149,
-    "cancel": 317,
-    "overtime": 205,
-    "arrived": 95,
-    "create": 108,
-    "ongoing": 1226
+    "push": 19145,
+    "done": 17586,
+    "cancel": 353,
+    "overtime": 227,
+    "arrived": 101,
+    "create": 80,
+    "ongoing": 1206
   },
   "topOvertime": [
     {
-      "name": "厨禾喜酱／炒饭／盖饭(普洱本地好店)",
-      "push": 130,
-      "done": 109,
-      "cancel": 6,
+      "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
+      "push": 89,
+      "done": 85,
+      "cancel": 2,
       "overtime": 6,
-      "arrived": 1,
-      "ongoing": 15
+      "arrived": 0,
+      "ongoing": 2
     },
     {
       "name": "F+牛肉饭(普洱学院西区食堂二楼店)",
-      "push": 40,
-      "done": 33,
+      "push": 44,
+      "done": 41,
       "cancel": 1,
       "overtime": 6,
       "arrived": 0,
-      "ongoing": 6
+      "ongoing": 2
     },
     {
-      "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
-      "push": 83,
-      "done": 68,
-      "cancel": 2,
+      "name": "快邻达超市(普洱店)",
+      "push": 241,
+      "done": 221,
+      "cancel": 8,
       "overtime": 5,
       "arrived": 0,
-      "ongoing": 13
+      "ongoing": 12
     }
   ],
   "topCancel": [
     {
       "name": "张",
-      "push": 183,
-      "done": 155,
-      "cancel": 14,
+      "push": 215,
+      "done": 183,
+      "cancel": 16,
       "overtime": 0,
       "arrived": 1,
-      "ongoing": 14
+      "ongoing": 16
     },
     {
       "name": "京东便利店",
@@ -81,54 +81,54 @@
     },
     {
       "name": "快邻达超市(普洱店)",
-      "push": 210,
-      "done": 195,
-      "cancel": 7,
-      "overtime": 3,
+      "push": 241,
+      "done": 221,
+      "cancel": 8,
+      "overtime": 5,
       "arrived": 0,
-      "ongoing": 8
+      "ongoing": 12
     }
   ],
   "topOngoing": [
     {
-      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
-      "push": 74,
-      "done": 40,
-      "cancel": 0,
-      "overtime": 1,
-      "arrived": 15,
-      "ongoing": 34
-    },
-    {
       "name": "优购哆超市(普洱店)",
-      "push": 219,
-      "done": 197,
+      "push": 247,
+      "done": 221,
       "cancel": 6,
       "overtime": 1,
-      "arrived": 3,
-      "ongoing": 16
+      "arrived": 0,
+      "ongoing": 20
     },
     {
-      "name": "厨禾喜酱／炒饭／盖饭(普洱本地好店)",
-      "push": 130,
-      "done": 109,
-      "cancel": 6,
-      "overtime": 6,
-      "arrived": 1,
-      "ongoing": 15
+      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
+      "push": 93,
+      "done": 73,
+      "cancel": 0,
+      "overtime": 3,
+      "arrived": 8,
+      "ongoing": 20
+    },
+    {
+      "name": "叙围(普洱店)",
+      "push": 170,
+      "done": 152,
+      "cancel": 1,
+      "overtime": 0,
+      "arrived": 2,
+      "ongoing": 17
     }
   ],
-  "merchantCount": 1440,
-  "withDone": 1381,
-  "cardMeals": 1,
-  "scheduleNode": "17:30",
+  "merchantCount": 1484,
+  "withDone": 1443,
+  "cardMeals": 2,
+  "scheduleNode": "18:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261215173253.png",
+      "file": "top8_combined_20261215183258.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261215173253.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261215183258.png"
     }
   ]
 }
