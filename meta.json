@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-17 11:34:05",
-  "dydTime": "2026-12-17 11:34:05",
-  "cdydTime": "2026-12-17 11:30:15",
-  "buildTime": "2026-12-17 11:34:06",
+  "dataTime": "2026-12-17 12:03:17",
+  "dydTime": "2026-12-17 12:03:17",
+  "cdydTime": "2026-12-17 12:00:09",
+  "buildTime": "2026-12-17 12:03:17",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-17 今日",
-  "rows": 5965,
-  "fullCount": 5965,
-  "matchRate": 0.3683151718357083,
+  "rows": 7629,
+  "fullCount": 7629,
+  "matchRate": 0.3106567046795124,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 5965,
-    "done": 4310,
-    "cancel": 135,
-    "overtime": 26,
-    "arrived": 133,
-    "create": 125,
-    "ongoing": 1520
+    "push": 7629,
+    "done": 5775,
+    "cancel": 150,
+    "overtime": 20,
+    "arrived": 126,
+    "create": 66,
+    "ongoing": 1704
   },
   "topOvertime": [
     {
-      "name": "开心邻里(普洱店)",
-      "push": 68,
-      "done": 56,
+      "name": "淘宝便利店(普洱店)",
+      "push": 96,
+      "done": 86,
       "cancel": 5,
-      "overtime": 2,
-      "arrived": 2,
-      "ongoing": 7
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 5
     },
     {
-      "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 124,
-      "done": 108,
+      "name": "食库里·轻食健康餐",
+      "push": 47,
+      "done": 30,
       "cancel": 0,
       "overtime": 1,
       "arrived": 0,
-      "ongoing": 16
+      "ongoing": 17
     },
     {
-      "name": "1",
-      "push": 52,
-      "done": 40,
-      "cancel": 4,
+      "name": "轻禾小厨中式健康菜(普洱店)",
+      "push": 45,
+      "done": 29,
+      "cancel": 1,
       "overtime": 1,
-      "arrived": 1,
-      "ongoing": 8
+      "arrived": 0,
+      "ongoing": 15
     }
   ],
   "topCancel": [
     {
       "name": "淘宝便利店(普洱店)",
-      "push": 90,
-      "done": 83,
+      "push": 96,
+      "done": 86,
       "cancel": 5,
-      "overtime": 0,
+      "overtime": 1,
       "arrived": 0,
-      "ongoing": 2
+      "ongoing": 5
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 68,
-      "done": 56,
+      "push": 84,
+      "done": 62,
       "cancel": 5,
-      "overtime": 2,
-      "arrived": 2,
-      "ongoing": 7
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 17
     },
     {
       "name": "1",
-      "push": 52,
-      "done": 40,
+      "push": 63,
+      "done": 52,
       "cancel": 4,
-      "overtime": 1,
-      "arrived": 1,
-      "ongoing": 8
+      "overtime": 0,
+      "arrived": 2,
+      "ongoing": 7
     }
   ],
   "topOngoing": [
     {
-      "name": "食库里·轻食健康餐",
-      "push": 33,
-      "done": 11,
+      "name": "福苑老街牛肉米干(人民路老店)",
+      "push": 150,
+      "done": 131,
+      "cancel": 0,
+      "overtime": 0,
+      "arrived": 5,
+      "ongoing": 19
+    },
+    {
+      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
+      "push": 40,
+      "done": 21,
       "cancel": 0,
       "overtime": 0,
       "arrived": 1,
-      "ongoing": 22
+      "ongoing": 19
     },
     {
-      "name": "轻禾小厨中式健康菜(普洱店)",
-      "push": 30,
-      "done": 9,
-      "cancel": 1,
+      "name": "版纳人家米线（普院东区食堂店）",
+      "push": 51,
+      "done": 33,
+      "cancel": 0,
       "overtime": 0,
-      "arrived": 5,
-      "ongoing": 20
-    },
-    {
-      "name": "厨禾喜酱／炒饭／盖饭(普洱本地好店)",
-      "push": 29,
-      "done": 8,
-      "cancel": 1,
-      "overtime": 0,
-      "arrived": 3,
-      "ongoing": 20
+      "arrived": 0,
+      "ongoing": 18
     }
   ],
-  "merchantCount": 1033,
-  "withDone": 851,
+  "merchantCount": 1143,
+  "withDone": 1020,
   "cardMeals": 3,
-  "scheduleNode": "11:30",
+  "scheduleNode": "12:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261217113406.png",
+      "file": "top8_combined_20261217120317.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261217113406.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261217120317.png"
     }
   ]
 }
