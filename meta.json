@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-17 10:32:31",
-  "dydTime": "2026-12-17 10:32:31",
-  "cdydTime": "2026-12-17 10:30:09",
-  "buildTime": "2026-12-17 10:32:31",
+  "dataTime": "2026-12-17 11:34:05",
+  "dydTime": "2026-12-17 11:34:05",
+  "cdydTime": "2026-12-17 11:30:15",
+  "buildTime": "2026-12-17 11:34:06",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-17 今日",
-  "rows": 3570,
-  "fullCount": 3570,
-  "matchRate": 0.2901960784313726,
+  "rows": 5965,
+  "fullCount": 5965,
+  "matchRate": 0.3683151718357083,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 3570,
-    "done": 2881,
-    "cancel": 94,
-    "overtime": 12,
-    "arrived": 40,
-    "create": 164,
-    "ongoing": 595
+    "push": 5965,
+    "done": 4310,
+    "cancel": 135,
+    "overtime": 26,
+    "arrived": 133,
+    "create": 125,
+    "ongoing": 1520
   },
   "topOvertime": [
     {
       "name": "开心邻里(普洱店)",
-      "push": 59,
-      "done": 49,
+      "push": 68,
+      "done": 56,
       "cancel": 5,
       "overtime": 2,
-      "arrived": 0,
-      "ongoing": 5
+      "arrived": 2,
+      "ongoing": 7
     },
     {
       "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 84,
-      "done": 80,
+      "push": 124,
+      "done": 108,
       "cancel": 0,
       "overtime": 1,
       "arrived": 0,
-      "ongoing": 4
+      "ongoing": 16
     },
     {
-      "name": "刀马旦老成都板凳面(普洱店)",
-      "push": 32,
-      "done": 30,
-      "cancel": 0,
+      "name": "1",
+      "push": 52,
+      "done": 40,
+      "cancel": 4,
       "overtime": 1,
-      "arrived": 0,
-      "ongoing": 2
+      "arrived": 1,
+      "ongoing": 8
     }
   ],
   "topCancel": [
     {
       "name": "淘宝便利店(普洱店)",
-      "push": 79,
-      "done": 68,
+      "push": 90,
+      "done": 83,
       "cancel": 5,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 6
+      "ongoing": 2
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 59,
-      "done": 49,
+      "push": 68,
+      "done": 56,
       "cancel": 5,
       "overtime": 2,
-      "arrived": 0,
-      "ongoing": 5
+      "arrived": 2,
+      "ongoing": 7
     },
     {
       "name": "1",
-      "push": 34,
-      "done": 22,
-      "cancel": 3,
-      "overtime": 0,
-      "arrived": 0,
-      "ongoing": 9
-    }
-  ],
-  "topOngoing": [
-    {
-      "name": "快邻达超市(普洱店)",
-      "push": 66,
-      "done": 56,
-      "cancel": 1,
-      "overtime": 0,
-      "arrived": 1,
-      "ongoing": 9
-    },
-    {
-      "name": "1",
-      "push": 34,
-      "done": 22,
-      "cancel": 3,
-      "overtime": 0,
-      "arrived": 0,
-      "ongoing": 9
-    },
-    {
-      "name": "沃尔玛(林源路店)",
-      "push": 31,
-      "done": 21,
-      "cancel": 2,
-      "overtime": 0,
+      "push": 52,
+      "done": 40,
+      "cancel": 4,
+      "overtime": 1,
       "arrived": 1,
       "ongoing": 8
     }
   ],
-  "merchantCount": 759,
-  "withDone": 566,
-  "cardMeals": 0,
-  "scheduleNode": "10:30",
+  "topOngoing": [
+    {
+      "name": "食库里·轻食健康餐",
+      "push": 33,
+      "done": 11,
+      "cancel": 0,
+      "overtime": 0,
+      "arrived": 1,
+      "ongoing": 22
+    },
+    {
+      "name": "轻禾小厨中式健康菜(普洱店)",
+      "push": 30,
+      "done": 9,
+      "cancel": 1,
+      "overtime": 0,
+      "arrived": 5,
+      "ongoing": 20
+    },
+    {
+      "name": "厨禾喜酱／炒饭／盖饭(普洱本地好店)",
+      "push": 29,
+      "done": 8,
+      "cancel": 1,
+      "overtime": 0,
+      "arrived": 3,
+      "ongoing": 20
+    }
+  ],
+  "merchantCount": 1033,
+  "withDone": 851,
+  "cardMeals": 3,
+  "scheduleNode": "11:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261217103231.png",
+      "file": "top8_combined_20261217113406.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261217103231.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261217113406.png"
     }
   ]
 }
