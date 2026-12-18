@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-18 11:33:54",
-  "dydTime": "2026-12-18 11:33:54",
-  "cdydTime": "2026-12-18 11:30:22",
-  "buildTime": "2026-12-18 11:33:55",
+  "dataTime": "2026-12-18 12:03:44",
+  "dydTime": "2026-12-18 12:03:44",
+  "cdydTime": "2026-12-18 12:00:27",
+  "buildTime": "2026-12-18 12:03:44",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-18 今日",
-  "rows": 6333,
-  "fullCount": 6333,
-  "matchRate": 0.3748618348334123,
+  "rows": 8057,
+  "fullCount": 8057,
+  "matchRate": 0.37693930743452897,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 6333,
-    "done": 4489,
-    "cancel": 143,
-    "overtime": 27,
+    "push": 8057,
+    "done": 6100,
+    "cancel": 159,
+    "overtime": 46,
     "arrived": 140,
-    "create": 137,
-    "ongoing": 1701
+    "create": 59,
+    "ongoing": 1798
   },
   "topOvertime": [
     {
-      "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 134,
-      "done": 104,
+      "name": "景东风味米线（普院东区食堂二楼）",
+      "push": 36,
+      "done": 25,
       "cancel": 0,
       "overtime": 2,
-      "arrived": 5,
-      "ongoing": 30
+      "arrived": 0,
+      "ongoing": 11
     },
     {
-      "name": "淘宝便利店(普洱店)",
-      "push": 77,
-      "done": 62,
-      "cancel": 5,
+      "name": "facepork猪排咖喱蛋包饭",
+      "push": 19,
+      "done": 14,
+      "cancel": 0,
       "overtime": 2,
       "arrived": 0,
-      "ongoing": 10
+      "ongoing": 5
     },
     {
-      "name": "张飞",
-      "push": 59,
-      "done": 42,
-      "cancel": 5,
+      "name": "福苑老街牛肉米干(人民路老店)",
+      "push": 166,
+      "done": 134,
+      "cancel": 0,
       "overtime": 1,
-      "arrived": 0,
-      "ongoing": 12
+      "arrived": 10,
+      "ongoing": 32
     }
   ],
   "topCancel": [
     {
-      "name": "淘宝便利店(普洱店)",
-      "push": 77,
-      "done": 62,
-      "cancel": 5,
-      "overtime": 2,
-      "arrived": 0,
-      "ongoing": 10
-    },
-    {
       "name": "张飞",
-      "push": 59,
-      "done": 42,
-      "cancel": 5,
+      "push": 64,
+      "done": 53,
+      "cancel": 7,
       "overtime": 1,
       "arrived": 0,
-      "ongoing": 12
+      "ongoing": 4
+    },
+    {
+      "name": "淘宝便利店(普洱店)",
+      "push": 83,
+      "done": 74,
+      "cancel": 5,
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 4
     },
     {
       "name": "优购哆超市(普洱店)",
-      "push": 130,
-      "done": 117,
+      "push": 137,
+      "done": 125,
       "cancel": 4,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 9
+      "ongoing": 8
     }
   ],
   "topOngoing": [
     {
       "name": "版纳人家米线（普院东区食堂店）",
-      "push": 48,
-      "done": 14,
-      "cancel": 1,
+      "push": 65,
+      "done": 28,
+      "cancel": 2,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 33
+      "ongoing": 35
     },
     {
       "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 134,
-      "done": 104,
+      "push": 166,
+      "done": 134,
       "cancel": 0,
-      "overtime": 2,
-      "arrived": 5,
-      "ongoing": 30
+      "overtime": 1,
+      "arrived": 10,
+      "ongoing": 32
     },
     {
-      "name": "轻禾小厨中式健康菜(普洱店)",
-      "push": 38,
-      "done": 13,
-      "cancel": 0,
+      "name": "叙围(普洱店)",
+      "push": 62,
+      "done": 39,
+      "cancel": 1,
       "overtime": 0,
-      "arrived": 7,
-      "ongoing": 25
+      "arrived": 0,
+      "ongoing": 22
     }
   ],
-  "merchantCount": 1051,
-  "withDone": 854,
-  "cardMeals": 4,
-  "scheduleNode": "11:30",
+  "merchantCount": 1149,
+  "withDone": 1035,
+  "cardMeals": 2,
+  "scheduleNode": "12:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261218113355.png",
+      "file": "top8_combined_20261218120344.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261218113355.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261218120344.png"
     }
   ]
 }
