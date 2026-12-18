@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-18 18:33:21",
-  "dydTime": "2026-12-18 18:33:21",
-  "cdydTime": "2026-12-18 18:30:30",
-  "buildTime": "2026-12-18 18:33:22",
+  "dataTime": "2026-12-18 20:33:09",
+  "dydTime": "2026-12-18 20:33:09",
+  "cdydTime": "2026-12-18 20:30:35",
+  "buildTime": "2026-12-18 20:33:11",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-18 今日",
-  "rows": 20720,
-  "fullCount": 20720,
-  "matchRate": 0.41346525096525094,
+  "rows": 25137,
+  "fullCount": 25137,
+  "matchRate": 0.37307554600787685,
   "lines": [
     "大网",
     "全城送",
@@ -23,39 +23,39 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 20720,
-    "done": 18922,
-    "cancel": 403,
-    "overtime": 229,
-    "arrived": 114,
-    "create": 87,
-    "ongoing": 1395
+    "push": 25137,
+    "done": 23730,
+    "cancel": 507,
+    "overtime": 281,
+    "arrived": 57,
+    "create": 119,
+    "ongoing": 900
   },
   "topOvertime": [
     {
-      "name": "开心邻里(普洱店)",
-      "push": 215,
-      "done": 193,
-      "cancel": 8,
-      "overtime": 5,
+      "name": "张飞",
+      "push": 293,
+      "done": 250,
+      "cancel": 33,
+      "overtime": 6,
       "arrived": 0,
-      "ongoing": 14
+      "ongoing": 10
     },
     {
-      "name": "叙围(普洱店)",
-      "push": 178,
-      "done": 160,
-      "cancel": 1,
-      "overtime": 4,
-      "arrived": 3,
-      "ongoing": 17
+      "name": "开心邻里(普洱店)",
+      "push": 278,
+      "done": 244,
+      "cancel": 12,
+      "overtime": 6,
+      "arrived": 2,
+      "ongoing": 22
     },
     {
       "name": "优购哆超市(普洱店)",
-      "push": 244,
-      "done": 223,
+      "push": 292,
+      "done": 271,
       "cancel": 9,
-      "overtime": 3,
+      "overtime": 5,
       "arrived": 0,
       "ongoing": 12
     }
@@ -63,72 +63,72 @@
   "topCancel": [
     {
       "name": "张飞",
-      "push": 232,
-      "done": 193,
-      "cancel": 28,
-      "overtime": 3,
+      "push": 293,
+      "done": 250,
+      "cancel": 33,
+      "overtime": 6,
       "arrived": 0,
-      "ongoing": 11
+      "ongoing": 10
+    },
+    {
+      "name": "开心邻里(普洱店)",
+      "push": 278,
+      "done": 244,
+      "cancel": 12,
+      "overtime": 6,
+      "arrived": 2,
+      "ongoing": 22
     },
     {
       "name": "淘宝便利店(普洱店)",
-      "push": 192,
-      "done": 177,
+      "push": 231,
+      "done": 216,
       "cancel": 10,
-      "overtime": 3,
+      "overtime": 4,
       "arrived": 1,
       "ongoing": 5
-    },
-    {
-      "name": "优购哆超市(普洱店)",
-      "push": 244,
-      "done": 223,
-      "cancel": 9,
-      "overtime": 3,
-      "arrived": 0,
-      "ongoing": 12
     }
   ],
   "topOngoing": [
     {
-      "name": "叙围(普洱店)",
-      "push": 178,
-      "done": 160,
-      "cancel": 1,
-      "overtime": 4,
-      "arrived": 3,
-      "ongoing": 17
-    },
-    {
-      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
-      "push": 125,
-      "done": 107,
-      "cancel": 1,
-      "overtime": 1,
-      "arrived": 6,
-      "ongoing": 17
-    },
-    {
-      "name": "浅草风(普洱广场店)",
-      "push": 194,
-      "done": 174,
-      "cancel": 4,
-      "overtime": 2,
+      "name": "开心邻里(普洱店)",
+      "push": 278,
+      "done": 244,
+      "cancel": 12,
+      "overtime": 6,
       "arrived": 2,
+      "ongoing": 22
+    },
+    {
+      "name": "快邻达超市(普洱店)",
+      "push": 317,
+      "done": 297,
+      "cancel": 4,
+      "overtime": 3,
+      "arrived": 0,
       "ongoing": 16
+    },
+    {
+      "name": "星马快送超市(普洱店)",
+      "push": 129,
+      "done": 113,
+      "cancel": 2,
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 14
     }
   ],
-  "merchantCount": 1547,
-  "withDone": 1492,
-  "cardMeals": 1,
-  "scheduleNode": "18:30",
+  "merchantCount": 1637,
+  "withDone": 1577,
+  "cardMeals": 0,
+  "scheduleNode": "20:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261218183322.png",
+      "file": "top8_combined_20261218203311.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261218183322.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261218203311.png"
     }
   ]
 }
