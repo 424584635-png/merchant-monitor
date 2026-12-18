@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-18 13:33:56",
-  "dydTime": "2026-12-18 13:33:56",
-  "cdydTime": "2026-12-18 13:30:28",
-  "buildTime": "2026-12-18 13:33:57",
+  "dataTime": "2026-12-18 15:34:42",
+  "dydTime": "2026-12-18 15:34:42",
+  "cdydTime": "2026-12-18 15:30:40",
+  "buildTime": "2026-12-18 15:34:43",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-18 今日",
-  "rows": 11461,
-  "fullCount": 11461,
-  "matchRate": 0.4491754646191432,
+  "rows": 14259,
+  "fullCount": 14259,
+  "matchRate": 0.5663089978259345,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 11461,
-    "done": 10511,
-    "cancel": 217,
-    "overtime": 168,
-    "arrived": 51,
-    "create": 103,
-    "ongoing": 733
+    "push": 14259,
+    "done": 13363,
+    "cancel": 271,
+    "overtime": 237,
+    "arrived": 47,
+    "create": 119,
+    "ongoing": 625
   },
   "topOvertime": [
     {
       "name": "版纳人家米线（普院东区食堂店）",
-      "push": 81,
-      "done": 73,
+      "push": 82,
+      "done": 79,
       "cancel": 2,
-      "overtime": 11,
+      "overtime": 8,
       "arrived": 0,
-      "ongoing": 6
+      "ongoing": 1
     },
     {
       "name": "优购哆超市(普洱店)",
-      "push": 160,
-      "done": 147,
-      "cancel": 5,
-      "overtime": 3,
+      "push": 188,
+      "done": 175,
+      "cancel": 8,
+      "overtime": 6,
       "arrived": 0,
-      "ongoing": 8
+      "ongoing": 5
     },
     {
-      "name": "叙围(普洱店)",
-      "push": 92,
-      "done": 87,
-      "cancel": 1,
-      "overtime": 3,
-      "arrived": 0,
-      "ongoing": 4
+      "name": "味味香傣家鸡油饭（猪脚饭·简餐）",
+      "push": 54,
+      "done": 52,
+      "cancel": 0,
+      "overtime": 4,
+      "arrived": 1,
+      "ongoing": 2
     }
   ],
   "topCancel": [
     {
       "name": "张飞",
-      "push": 97,
-      "done": 76,
-      "cancel": 11,
+      "push": 149,
+      "done": 113,
+      "cancel": 20,
       "overtime": 1,
-      "arrived": 3,
-      "ongoing": 10
+      "arrived": 1,
+      "ongoing": 16
     },
     {
-      "name": "淘宝便利店(普洱店)",
-      "push": 104,
-      "done": 93,
-      "cancel": 6,
-      "overtime": 1,
+      "name": "优购哆超市(普洱店)",
+      "push": 188,
+      "done": 175,
+      "cancel": 8,
+      "overtime": 6,
       "arrived": 0,
       "ongoing": 5
     },
     {
-      "name": "优购哆超市(普洱店)",
-      "push": 160,
-      "done": 147,
-      "cancel": 5,
-      "overtime": 3,
-      "arrived": 0,
-      "ongoing": 8
+      "name": "淘宝便利店(普洱店)",
+      "push": 148,
+      "done": 134,
+      "cancel": 8,
+      "overtime": 2,
+      "arrived": 1,
+      "ongoing": 6
     }
   ],
   "topOngoing": [
     {
-      "name": "米米家(悦城时光里店)",
-      "push": 72,
-      "done": 57,
-      "cancel": 0,
+      "name": "张飞",
+      "push": 149,
+      "done": 113,
+      "cancel": 20,
       "overtime": 1,
-      "arrived": 3,
-      "ongoing": 15
+      "arrived": 1,
+      "ongoing": 16
     },
     {
       "name": "浅草风(普洱广场店)",
-      "push": 70,
-      "done": 57,
+      "push": 123,
+      "done": 108,
       "cancel": 1,
-      "overtime": 0,
+      "overtime": 2,
       "arrived": 0,
-      "ongoing": 12
+      "ongoing": 14
     },
     {
-      "name": "库迪咖啡(雅侎之星店)",
-      "push": 53,
-      "done": 41,
+      "name": "沃尔玛(林源路店)",
+      "push": 84,
+      "done": 71,
       "cancel": 0,
-      "overtime": 1,
+      "overtime": 0,
       "arrived": 0,
-      "ongoing": 12
+      "ongoing": 13
     }
   ],
-  "merchantCount": 1303,
-  "withDone": 1251,
+  "merchantCount": 1410,
+  "withDone": 1353,
   "cardMeals": 0,
-  "scheduleNode": "13:30",
+  "scheduleNode": "15:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261218133357.png",
+      "file": "top8_combined_20261218153443.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261218133357.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261218153443.png"
     }
   ]
 }
