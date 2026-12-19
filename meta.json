@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-19 11:33:19",
-  "dydTime": "2026-12-19 11:33:19",
-  "cdydTime": "2026-12-19 11:30:12",
-  "buildTime": "2026-12-19 11:33:19",
+  "dataTime": "2026-12-19 12:03:41",
+  "dydTime": "2026-12-19 12:03:41",
+  "cdydTime": "2026-12-19 12:00:17",
+  "buildTime": "2026-12-19 12:03:42",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-19 今日",
-  "rows": 7318,
-  "fullCount": 7318,
-  "matchRate": 0.3345176277671495,
+  "rows": 9263,
+  "fullCount": 9263,
+  "matchRate": 0.4758717478138832,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 7318,
-    "done": 5387,
-    "cancel": 176,
-    "overtime": 39,
-    "arrived": 124,
-    "create": 121,
-    "ongoing": 1755
+    "push": 9263,
+    "done": 7022,
+    "cancel": 211,
+    "overtime": 71,
+    "arrived": 175,
+    "create": 61,
+    "ongoing": 2030
   },
   "topOvertime": [
     {
-      "name": "开心邻里(普洱店)",
-      "push": 78,
-      "done": 69,
-      "cancel": 1,
-      "overtime": 2,
+      "name": "快邻达超市(普洱店)",
+      "push": 127,
+      "done": 114,
+      "cancel": 2,
+      "overtime": 4,
       "arrived": 0,
-      "ongoing": 8
+      "ongoing": 11
     },
     {
-      "name": "袁记云饺(天生祥1号店)",
-      "push": 27,
-      "done": 18,
-      "cancel": 2,
+      "name": "开心邻里(普洱店)",
+      "push": 88,
+      "done": 78,
+      "cancel": 1,
+      "overtime": 3,
+      "arrived": 0,
+      "ongoing": 9
+    },
+    {
+      "name": "福苑老街牛肉米干(人民路老店)",
+      "push": 207,
+      "done": 175,
+      "cancel": 3,
       "overtime": 2,
       "arrived": 1,
-      "ongoing": 7
-    },
-    {
-      "name": "正宗老街酸醋米线(普洱本地好店)",
-      "push": 10,
-      "done": 10,
-      "cancel": 0,
-      "overtime": 2,
-      "arrived": 0,
-      "ongoing": 0
+      "ongoing": 29
     }
   ],
   "topCancel": [
     {
       "name": "粥员外(普洱店)",
-      "push": 72,
-      "done": 58,
+      "push": 75,
+      "done": 63,
       "cancel": 8,
       "overtime": 1,
-      "arrived": 1,
-      "ongoing": 6
-    },
-    {
-      "name": "谢元涛",
-      "push": 54,
-      "done": 42,
-      "cancel": 8,
-      "overtime": 0,
       "arrived": 0,
       "ongoing": 4
     },
     {
-      "name": "全好佳超市(普洱店)",
-      "push": 86,
-      "done": 70,
-      "cancel": 6,
+      "name": "谢元涛",
+      "push": 61,
+      "done": 48,
+      "cancel": 8,
       "overtime": 0,
-      "arrived": 4,
-      "ongoing": 10
+      "arrived": 1,
+      "ongoing": 5
+    },
+    {
+      "name": "全好佳超市(普洱店)",
+      "push": 96,
+      "done": 78,
+      "cancel": 7,
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 11
     }
   ],
   "topOngoing": [
     {
-      "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 181,
-      "done": 147,
-      "cancel": 2,
-      "overtime": 1,
-      "arrived": 4,
-      "ongoing": 32
-    },
-    {
-      "name": "滇禾轻食·中式健康餐(普洱店)",
-      "push": 32,
-      "done": 13,
-      "cancel": 1,
-      "overtime": 0,
-      "arrived": 0,
-      "ongoing": 18
-    },
-    {
-      "name": "云蜀快餐",
-      "push": 18,
-      "done": 0,
+      "name": "版纳人家米线（普院东区食堂店）",
+      "push": 58,
+      "done": 25,
       "cancel": 0,
       "overtime": 0,
-      "arrived": 2,
-      "ongoing": 18
+      "arrived": 0,
+      "ongoing": 33
+    },
+    {
+      "name": "福苑老街牛肉米干(人民路老店)",
+      "push": 207,
+      "done": 175,
+      "cancel": 3,
+      "overtime": 2,
+      "arrived": 1,
+      "ongoing": 29
+    },
+    {
+      "name": "轻禾小厨中式健康菜(普洱店)",
+      "push": 50,
+      "done": 18,
+      "cancel": 4,
+      "overtime": 0,
+      "arrived": 11,
+      "ongoing": 28
     }
   ],
-  "merchantCount": 1087,
-  "withDone": 884,
-  "cardMeals": 1,
-  "scheduleNode": "11:30",
+  "merchantCount": 1195,
+  "withDone": 1067,
+  "cardMeals": 3,
+  "scheduleNode": "12:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261219113319.png",
+      "file": "top8_combined_20261219120342.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261219113319.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261219120342.png"
     }
   ]
 }
