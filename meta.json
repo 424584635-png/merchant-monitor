@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-20 18:33:18",
-  "dydTime": "2026-12-20 18:33:18",
-  "cdydTime": "2026-12-20 18:30:33",
-  "buildTime": "2026-12-20 18:33:19",
+  "dataTime": "2026-12-20 20:32:57",
+  "dydTime": "2026-12-20 20:32:57",
+  "cdydTime": "2026-12-20 20:30:40",
+  "buildTime": "2026-12-20 20:32:59",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-20 今日",
-  "rows": 26112,
-  "fullCount": 26112,
-  "matchRate": 0.3131510416666667,
+  "rows": 30398,
+  "fullCount": 30398,
+  "matchRate": 0.3130469109809856,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 26112,
-    "done": 23933,
-    "cancel": 519,
-    "overtime": 286,
-    "arrived": 126,
-    "create": 82,
-    "ongoing": 1660
+    "push": 30398,
+    "done": 28930,
+    "cancel": 623,
+    "overtime": 342,
+    "arrived": 69,
+    "create": 55,
+    "ongoing": 845
   },
   "topOvertime": [
     {
-      "name": "杨",
-      "push": 237,
-      "done": 202,
-      "cancel": 15,
-      "overtime": 9,
-      "arrived": 2,
-      "ongoing": 20
-    },
-    {
-      "name": "轻禾小厨中式健康菜(普洱店)",
-      "push": 126,
-      "done": 119,
-      "cancel": 0,
-      "overtime": 5,
-      "arrived": 0,
-      "ongoing": 7
-    },
-    {
-      "name": "味味香傣家鸡油饭（猪脚饭·简餐）",
-      "push": 90,
-      "done": 81,
-      "cancel": 0,
-      "overtime": 5,
-      "arrived": 1,
-      "ongoing": 9
-    }
-  ],
-  "topCancel": [
-    {
-      "name": "杨",
-      "push": 237,
-      "done": 202,
-      "cancel": 15,
-      "overtime": 9,
-      "arrived": 2,
-      "ongoing": 20
-    },
-    {
-      "name": "喜茶(普洱雅侎之星店)",
-      "push": 168,
-      "done": 145,
-      "cancel": 13,
-      "overtime": 2,
-      "arrived": 0,
-      "ongoing": 10
-    },
-    {
-      "name": "优购哆超市(普洱店)",
-      "push": 344,
-      "done": 324,
-      "cancel": 11,
-      "overtime": 3,
-      "arrived": 0,
-      "ongoing": 9
-    }
-  ],
-  "topOngoing": [
-    {
-      "name": "沃尔玛(林源路店)",
-      "push": 235,
-      "done": 204,
-      "cancel": 5,
-      "overtime": 0,
-      "arrived": 2,
-      "ongoing": 26
-    },
-    {
       "name": "开心邻里(普洱店)",
-      "push": 283,
-      "done": 251,
-      "cancel": 11,
-      "overtime": 2,
+      "push": 357,
+      "done": 320,
+      "cancel": 16,
+      "overtime": 8,
       "arrived": 1,
       "ongoing": 21
     },
     {
       "name": "杨",
-      "push": 237,
-      "done": 202,
-      "cancel": 15,
-      "overtime": 9,
-      "arrived": 2,
-      "ongoing": 20
+      "push": 283,
+      "done": 253,
+      "cancel": 21,
+      "overtime": 7,
+      "arrived": 1,
+      "ongoing": 9
+    },
+    {
+      "name": "只投螺碗柳州螺蛳粉",
+      "push": 200,
+      "done": 191,
+      "cancel": 6,
+      "overtime": 7,
+      "arrived": 0,
+      "ongoing": 3
     }
   ],
-  "merchantCount": 1609,
-  "withDone": 1566,
+  "topCancel": [
+    {
+      "name": "杨",
+      "push": 283,
+      "done": 253,
+      "cancel": 21,
+      "overtime": 7,
+      "arrived": 1,
+      "ongoing": 9
+    },
+    {
+      "name": "开心邻里(普洱店)",
+      "push": 357,
+      "done": 320,
+      "cancel": 16,
+      "overtime": 8,
+      "arrived": 1,
+      "ongoing": 21
+    },
+    {
+      "name": "喜茶(普洱雅侎之星店)",
+      "push": 191,
+      "done": 176,
+      "cancel": 13,
+      "overtime": 3,
+      "arrived": 0,
+      "ongoing": 2
+    }
+  ],
+  "topOngoing": [
+    {
+      "name": "开心邻里(普洱店)",
+      "push": 357,
+      "done": 320,
+      "cancel": 16,
+      "overtime": 8,
+      "arrived": 1,
+      "ongoing": 21
+    },
+    {
+      "name": "优购哆超市(普洱店)",
+      "push": 392,
+      "done": 364,
+      "cancel": 12,
+      "overtime": 3,
+      "arrived": 1,
+      "ongoing": 16
+    },
+    {
+      "name": "浅草风(普洱广场店)",
+      "push": 287,
+      "done": 270,
+      "cancel": 1,
+      "overtime": 6,
+      "arrived": 1,
+      "ongoing": 16
+    }
+  ],
+  "merchantCount": 1663,
+  "withDone": 1627,
   "cardMeals": 0,
-  "scheduleNode": "18:30",
+  "scheduleNode": "20:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261220183319.png",
+      "file": "top8_combined_20261220203259.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261220183319.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261220203259.png"
     }
   ]
 }
