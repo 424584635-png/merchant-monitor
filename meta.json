@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-21 22:03:32",
-  "dydTime": "2026-12-21 22:03:32",
-  "cdydTime": "2026-12-21 22:00:38",
-  "buildTime": "2026-12-21 22:03:34",
+  "dataTime": "2026-12-21 23:33:01",
+  "dydTime": "2026-12-21 23:33:01",
+  "cdydTime": "2026-12-21 23:30:37",
+  "buildTime": "2026-12-21 23:33:02",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-21 今日",
-  "rows": 25969,
-  "fullCount": 25969,
-  "matchRate": 0.3544225807693789,
+  "rows": 27471,
+  "fullCount": 27471,
+  "matchRate": 0.3410505624112701,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 25969,
-    "done": 24790,
-    "cancel": 507,
-    "overtime": 303,
-    "arrived": 34,
-    "create": 55,
-    "ongoing": 672
+    "push": 27471,
+    "done": 26520,
+    "cancel": 554,
+    "overtime": 362,
+    "arrived": 26,
+    "create": 65,
+    "ongoing": 397
   },
   "topOvertime": [
     {
       "name": "开心邻里(普洱店)",
-      "push": 356,
-      "done": 332,
-      "cancel": 8,
-      "overtime": 10,
+      "push": 409,
+      "done": 386,
+      "cancel": 11,
+      "overtime": 11,
+      "arrived": 1,
+      "ongoing": 12
+    },
+    {
+      "name": "蟹",
+      "push": 270,
+      "done": 245,
+      "cancel": 21,
+      "overtime": 6,
       "arrived": 0,
-      "ongoing": 16
+      "ongoing": 4
     },
     {
       "name": "米米家(悦城时光里店)",
-      "push": 207,
-      "done": 197,
+      "push": 232,
+      "done": 222,
       "cancel": 1,
-      "overtime": 7,
+      "overtime": 6,
       "arrived": 0,
       "ongoing": 9
-    },
-    {
-      "name": "快邻达超市(普洱店)",
-      "push": 364,
-      "done": 344,
-      "cancel": 6,
-      "overtime": 6,
-      "arrived": 2,
-      "ongoing": 14
     }
   ],
   "topCancel": [
     {
       "name": "蟹",
-      "push": 259,
-      "done": 232,
+      "push": 270,
+      "done": 245,
       "cancel": 21,
-      "overtime": 1,
+      "overtime": 6,
       "arrived": 0,
-      "ongoing": 6
+      "ongoing": 4
     },
     {
       "name": "京东便利店",
-      "push": 48,
-      "done": 34,
-      "cancel": 12,
-      "overtime": 1,
+      "push": 52,
+      "done": 38,
+      "cancel": 14,
+      "overtime": 0,
       "arrived": 0,
-      "ongoing": 2
+      "ongoing": 0
     },
     {
-      "name": "全好佳超市(普洱店)",
-      "push": 218,
-      "done": 201,
+      "name": "开心邻里(普洱店)",
+      "push": 409,
+      "done": 386,
       "cancel": 11,
-      "overtime": 1,
-      "arrived": 0,
-      "ongoing": 6
+      "overtime": 11,
+      "arrived": 1,
+      "ongoing": 12
     }
   ],
   "topOngoing": [
     {
       "name": "开心邻里(普洱店)",
-      "push": 356,
-      "done": 332,
+      "push": 409,
+      "done": 386,
+      "cancel": 11,
+      "overtime": 11,
+      "arrived": 1,
+      "ongoing": 12
+    },
+    {
+      "name": "厨禾喜酱／炒饭／盖饭(普洱本地好店)",
+      "push": 226,
+      "done": 208,
       "cancel": 8,
-      "overtime": 10,
+      "overtime": 5,
       "arrived": 0,
-      "ongoing": 16
+      "ongoing": 10
     },
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 364,
-      "done": 344,
-      "cancel": 6,
+      "name": "米米家(悦城时光里店)",
+      "push": 232,
+      "done": 222,
+      "cancel": 1,
       "overtime": 6,
-      "arrived": 2,
-      "ongoing": 14
-    },
-    {
-      "name": "沃尔玛(林源路店)",
-      "push": 240,
-      "done": 220,
-      "cancel": 6,
-      "overtime": 0,
       "arrived": 0,
-      "ongoing": 14
+      "ongoing": 9
     }
   ],
-  "merchantCount": 1635,
-  "withDone": 1587,
+  "merchantCount": 1652,
+  "withDone": 1619,
   "cardMeals": 0,
-  "scheduleNode": "22:00",
+  "scheduleNode": "23:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261221220334.png",
+      "file": "top8_combined_20261221233302.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261221220334.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261221233302.png"
     }
   ]
 }
