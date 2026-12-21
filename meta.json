@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-21 11:33:35",
-  "dydTime": "2026-12-21 11:33:35",
-  "cdydTime": "2026-12-21 11:30:11",
-  "buildTime": "2026-12-21 11:33:36",
+  "dataTime": "2026-12-21 12:03:22",
+  "dydTime": "2026-12-21 12:03:22",
+  "cdydTime": "2026-12-21 12:00:22",
+  "buildTime": "2026-12-21 12:03:22",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-21 今日",
-  "rows": 6229,
-  "fullCount": 6229,
-  "matchRate": 0.4448547118317547,
+  "rows": 7821,
+  "fullCount": 7821,
+  "matchRate": 0.38230405319012917,
   "lines": [
     "大网",
     "全城送",
@@ -23,52 +23,52 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 6229,
-    "done": 4380,
-    "cancel": 123,
-    "overtime": 22,
-    "arrived": 121,
-    "create": 127,
-    "ongoing": 1726
+    "push": 7821,
+    "done": 5878,
+    "cancel": 148,
+    "overtime": 41,
+    "arrived": 92,
+    "create": 78,
+    "ongoing": 1795
   },
   "topOvertime": [
     {
-      "name": "景东晨馨风味早点铺",
-      "push": 8,
-      "done": 7,
+      "name": "华莱士·全鸡汉堡(普洱卫校店)",
+      "push": 15,
+      "done": 13,
+      "cancel": 0,
+      "overtime": 3,
+      "arrived": 0,
+      "ongoing": 2
+    },
+    {
+      "name": "猪公子·猪脚饭(珠市街店)",
+      "push": 29,
+      "done": 24,
+      "cancel": 2,
+      "overtime": 2,
+      "arrived": 0,
+      "ongoing": 3
+    },
+    {
+      "name": "现呛卤肉(民族街店)",
+      "push": 4,
+      "done": 4,
       "cancel": 0,
       "overtime": 2,
       "arrived": 0,
-      "ongoing": 1
-    },
-    {
-      "name": "优购哆超市(普洱店)",
-      "push": 129,
-      "done": 117,
-      "cancel": 3,
-      "overtime": 1,
-      "arrived": 0,
-      "ongoing": 9
-    },
-    {
-      "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 128,
-      "done": 102,
-      "cancel": 2,
-      "overtime": 1,
-      "arrived": 3,
-      "ongoing": 24
+      "ongoing": 0
     }
   ],
   "topCancel": [
     {
       "name": "蟹",
-      "push": 41,
-      "done": 31,
-      "cancel": 4,
+      "push": 55,
+      "done": 35,
+      "cancel": 6,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 6
+      "ongoing": 14
     },
     {
       "name": "京东便利店",
@@ -81,54 +81,54 @@
     },
     {
       "name": "优购哆超市(普洱店)",
-      "push": 129,
-      "done": 117,
+      "push": 137,
+      "done": 124,
       "cancel": 3,
       "overtime": 1,
       "arrived": 0,
-      "ongoing": 9
+      "ongoing": 10
     }
   ],
   "topOngoing": [
     {
       "name": "版纳人家米线（普院东区食堂店）",
-      "push": 54,
-      "done": 28,
+      "push": 72,
+      "done": 35,
       "cancel": 0,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 26
+      "ongoing": 37
     },
     {
-      "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 128,
-      "done": 102,
-      "cancel": 2,
+      "name": "米米家(悦城时光里店)",
+      "push": 52,
+      "done": 29,
+      "cancel": 1,
+      "overtime": 0,
+      "arrived": 4,
+      "ongoing": 22
+    },
+    {
+      "name": "厨禾喜酱／炒饭／盖饭(普洱本地好店)",
+      "push": 49,
+      "done": 26,
+      "cancel": 1,
       "overtime": 1,
       "arrived": 3,
-      "ongoing": 24
-    },
-    {
-      "name": "跳脚米线",
-      "push": 28,
-      "done": 5,
-      "cancel": 0,
-      "overtime": 0,
-      "arrived": 0,
-      "ongoing": 23
+      "ongoing": 22
     }
   ],
-  "merchantCount": 1005,
-  "withDone": 819,
+  "merchantCount": 1104,
+  "withDone": 985,
   "cardMeals": 1,
-  "scheduleNode": "11:30",
+  "scheduleNode": "12:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261221113336.png",
+      "file": "top8_combined_20261221120322.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261221113336.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261221120322.png"
     }
   ]
 }
