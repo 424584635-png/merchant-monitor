@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-21 17:33:33",
-  "dydTime": "2026-12-21 17:33:33",
-  "cdydTime": "2026-12-21 17:30:26",
-  "buildTime": "2026-12-21 17:33:35",
+  "dataTime": "2026-12-21 18:33:25",
+  "dydTime": "2026-12-21 18:33:25",
+  "cdydTime": "2026-12-21 18:30:27",
+  "buildTime": "2026-12-21 18:33:26",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-21 今日",
-  "rows": 16829,
-  "fullCount": 16829,
-  "matchRate": 0.4991383920613227,
+  "rows": 19607,
+  "fullCount": 19607,
+  "matchRate": 0.42612332330290204,
   "lines": [
     "大网",
     "全城送",
@@ -23,67 +23,67 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 16829,
-    "done": 15178,
-    "cancel": 301,
-    "overtime": 227,
-    "arrived": 101,
-    "create": 82,
-    "ongoing": 1350
+    "push": 19607,
+    "done": 17905,
+    "cancel": 360,
+    "overtime": 231,
+    "arrived": 100,
+    "create": 43,
+    "ongoing": 1342
   },
   "topOvertime": [
     {
-      "name": "只投螺碗柳州螺蛳粉",
-      "push": 110,
-      "done": 92,
+      "name": "跳脚米线",
+      "push": 76,
+      "done": 70,
       "cancel": 1,
-      "overtime": 9,
+      "overtime": 7,
       "arrived": 0,
-      "ongoing": 17
+      "ongoing": 5
+    },
+    {
+      "name": "快邻达超市(普洱店)",
+      "push": 255,
+      "done": 239,
+      "cancel": 4,
+      "overtime": 4,
+      "arrived": 0,
+      "ongoing": 12
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 196,
-      "done": 180,
-      "cancel": 3,
-      "overtime": 6,
-      "arrived": 2,
-      "ongoing": 13
-    },
-    {
-      "name": "版纳人家米线（普院东区食堂店）",
-      "push": 104,
-      "done": 96,
-      "cancel": 0,
-      "overtime": 5,
+      "push": 227,
+      "done": 206,
+      "cancel": 6,
+      "overtime": 4,
       "arrived": 0,
-      "ongoing": 8
+      "ongoing": 15
     }
   ],
   "topCancel": [
     {
       "name": "蟹",
-      "push": 169,
-      "done": 146,
-      "cancel": 12,
+      "push": 197,
+      "done": 165,
+      "cancel": 15,
       "overtime": 2,
-      "arrived": 1,
-      "ongoing": 11
+      "arrived": 2,
+      "ongoing": 17
     },
     {
-      "name": "牛奶可乐(原创店卫校店)",
-      "push": 23,
-      "done": 17,
-      "cancel": 6,
-      "overtime": 0,
+      "name": "全好佳超市(普洱店)",
+      "push": 159,
+      "done": 144,
+      "cancel": 8,
+      "overtime": 3,
       "arrived": 0,
-      "ongoing": 0
+      "ongoing": 7
     },
     {
       "name": "京东便利店",
-      "push": 19,
+      "push": 20,
       "done": 13,
-      "cancel": 6,
+      "cancel": 7,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 0
@@ -92,43 +92,43 @@
   "topOngoing": [
     {
       "name": "厨禾喜酱／炒饭／盖饭(普洱本地好店)",
-      "push": 134,
-      "done": 113,
-      "cancel": 3,
-      "overtime": 4,
-      "arrived": 1,
-      "ongoing": 18
+      "push": 161,
+      "done": 135,
+      "cancel": 4,
+      "overtime": 3,
+      "arrived": 4,
+      "ongoing": 22
     },
     {
-      "name": "叙围(普洱店)",
-      "push": 150,
-      "done": 132,
-      "cancel": 1,
+      "name": "沃尔玛(林源路店)",
+      "push": 158,
+      "done": 136,
+      "cancel": 2,
       "overtime": 0,
-      "arrived": 3,
-      "ongoing": 17
+      "arrived": 1,
+      "ongoing": 20
     },
     {
-      "name": "只投螺碗柳州螺蛳粉",
-      "push": 110,
-      "done": 92,
-      "cancel": 1,
-      "overtime": 9,
-      "arrived": 0,
+      "name": "蟹",
+      "push": 197,
+      "done": 165,
+      "cancel": 15,
+      "overtime": 2,
+      "arrived": 2,
       "ongoing": 17
     }
   ],
-  "merchantCount": 1425,
-  "withDone": 1379,
+  "merchantCount": 1485,
+  "withDone": 1431,
   "cardMeals": 1,
-  "scheduleNode": "17:30",
+  "scheduleNode": "18:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261221173335.png",
+      "file": "top8_combined_20261221183326.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261221173335.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261221183326.png"
     }
   ]
 }
