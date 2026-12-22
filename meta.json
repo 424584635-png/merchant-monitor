@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-22 18:13:45",
-  "dydTime": "2026-12-22 18:13:45",
-  "cdydTime": "2026-12-22 18:10:24",
-  "buildTime": "2026-12-22 18:13:46",
+  "dataTime": "2026-12-22 18:23:25",
+  "dydTime": "2026-12-22 18:23:25",
+  "cdydTime": "2026-12-22 18:20:28",
+  "buildTime": "2026-12-22 18:23:26",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-22 今日",
-  "rows": 19434,
-  "fullCount": 19434,
-  "matchRate": 0.4384583719254914,
+  "rows": 19915,
+  "fullCount": 19915,
+  "matchRate": 0.4284207883504896,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 19434,
-    "done": 17628,
-    "cancel": 465,
-    "overtime": 186,
-    "arrived": 123,
-    "create": 112,
-    "ongoing": 1341
+    "push": 19915,
+    "done": 18063,
+    "cancel": 475,
+    "overtime": 195,
+    "arrived": 122,
+    "create": 131,
+    "ongoing": 1377
   },
   "topOvertime": [
     {
+      "name": "东北劲水饺馆(普洱思茅老街店)",
+      "push": 251,
+      "done": 203,
+      "cancel": 22,
+      "overtime": 7,
+      "arrived": 0,
+      "ongoing": 26
+    },
+    {
       "name": "关东劲水饺馆",
-      "push": 139,
+      "push": 149,
       "done": 123,
       "cancel": 7,
       "overtime": 7,
       "arrived": 0,
-      "ongoing": 9
-    },
-    {
-      "name": "东北劲水饺馆(普洱思茅老街店)",
-      "push": 242,
-      "done": 199,
-      "cancel": 22,
-      "overtime": 6,
-      "arrived": 1,
-      "ongoing": 21
+      "ongoing": 19
     },
     {
       "name": "傣吖吖现在包纸皮软饺",
-      "push": 95,
-      "done": 81,
+      "push": 97,
+      "done": 82,
       "cancel": 5,
-      "overtime": 6,
+      "overtime": 5,
       "arrived": 0,
-      "ongoing": 9
+      "ongoing": 10
     }
   ],
   "topCancel": [
     {
       "name": "熊大爷现包饺子(普洱茶源广场店)",
       "push": 143,
-      "done": 91,
+      "done": 92,
       "cancel": 42,
-      "overtime": 1,
-      "arrived": 1,
-      "ongoing": 10
+      "overtime": 0,
+      "arrived": 2,
+      "ongoing": 9
     },
     {
       "name": "向",
-      "push": 231,
-      "done": 192,
-      "cancel": 25,
+      "push": 235,
+      "done": 200,
+      "cancel": 26,
       "overtime": 1,
-      "arrived": 0,
-      "ongoing": 14
+      "arrived": 2,
+      "ongoing": 9
     },
     {
       "name": "东北劲水饺馆(普洱思茅老街店)",
-      "push": 242,
-      "done": 199,
+      "push": 251,
+      "done": 203,
       "cancel": 22,
-      "overtime": 6,
-      "arrived": 1,
-      "ongoing": 21
+      "overtime": 7,
+      "arrived": 0,
+      "ongoing": 26
     }
   ],
   "topOngoing": [
     {
-      "name": "袁记云饺(悦城时光里新店)",
-      "push": 218,
-      "done": 159,
-      "cancel": 17,
-      "overtime": 2,
-      "arrived": 0,
-      "ongoing": 42
-    },
-    {
       "name": "袁记云饺(天生祥1号店)",
-      "push": 108,
-      "done": 68,
+      "push": 120,
+      "done": 73,
       "cancel": 3,
-      "overtime": 0,
-      "arrived": 5,
-      "ongoing": 37
+      "overtime": 1,
+      "arrived": 3,
+      "ongoing": 44
     },
     {
-      "name": "沃尔玛(林源路店)",
-      "push": 171,
-      "done": 139,
-      "cancel": 4,
+      "name": "袁记云饺(悦城时光里新店)",
+      "push": 220,
+      "done": 165,
+      "cancel": 17,
       "overtime": 0,
-      "arrived": 3,
-      "ongoing": 28
+      "arrived": 0,
+      "ongoing": 38
+    },
+    {
+      "name": "陈姐水饺",
+      "push": 165,
+      "done": 124,
+      "cancel": 12,
+      "overtime": 2,
+      "arrived": 6,
+      "ongoing": 29
     }
   ],
-  "merchantCount": 1502,
-  "withDone": 1463,
-  "cardMeals": 3,
+  "merchantCount": 1505,
+  "withDone": 1473,
+  "cardMeals": 2,
   "scheduleNode": "17:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261222181346.png",
+      "file": "top8_combined_20261222182326.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261222181346.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261222182326.png"
     }
   ]
 }
