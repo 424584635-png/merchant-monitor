@@ -2,12 +2,12 @@
   "dataTime": "2026-12-22 19:53:17",
   "dydTime": "2026-12-22 19:53:17",
   "cdydTime": "2026-12-22 19:50:34",
-  "buildTime": "2026-12-22 19:53:19",
+  "buildTime": "2026-12-22 19:59:29",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-22 今日",
-  "rows": 23579,
-  "fullCount": 23579,
-  "matchRate": 0.3863607447304805,
+  "rows": 23405,
+  "fullCount": 23405,
+  "matchRate": 0.38662678914761806,
   "lines": [
     "大网",
     "全城送",
@@ -23,9 +23,9 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 23579,
+    "push": 23405,
     "done": 21978,
-    "cancel": 594,
+    "cancel": 420,
     "overtime": 224,
     "arrived": 93,
     "create": 78,
@@ -43,9 +43,9 @@
     },
     {
       "name": "叙围(普洱店)",
-      "push": 170,
+      "push": 169,
       "done": 158,
-      "cancel": 2,
+      "cancel": 1,
       "overtime": 6,
       "arrived": 1,
       "ongoing": 10
@@ -62,31 +62,31 @@
   ],
   "topCancel": [
     {
-      "name": "熊大爷现包饺子(普洱茶源广场店)",
-      "push": 145,
-      "done": 101,
-      "cancel": 44,
-      "overtime": 2,
+      "name": "向",
+      "push": 263,
+      "done": 230,
+      "cancel": 22,
+      "overtime": 0,
+      "arrived": 1,
+      "ongoing": 11
+    },
+    {
+      "name": "京东便利店",
+      "push": 44,
+      "done": 22,
+      "cancel": 22,
+      "overtime": 0,
       "arrived": 0,
       "ongoing": 0
     },
     {
-      "name": "袁记云饺(天生祥1号店)",
-      "push": 159,
-      "done": 117,
-      "cancel": 33,
+      "name": "袁记云饺(悦城时光里新店)",
+      "push": 248,
+      "done": 207,
+      "cancel": 19,
       "overtime": 3,
-      "arrived": 4,
-      "ongoing": 9
-    },
-    {
-      "name": "向",
-      "push": 270,
-      "done": 230,
-      "cancel": 29,
-      "overtime": 0,
       "arrived": 1,
-      "ongoing": 11
+      "ongoing": 22
     }
   ],
   "topOngoing": [
@@ -110,9 +110,9 @@
     },
     {
       "name": "东北劲水饺馆(普洱思茅老街店)",
-      "push": 330,
+      "push": 318,
       "done": 287,
-      "cancel": 23,
+      "cancel": 11,
       "overtime": 1,
       "arrived": 5,
       "ongoing": 20
@@ -126,9 +126,9 @@
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261222195319.png",
+      "file": "top8_combined_20261222195929.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261222195319.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261222195929.png"
     }
   ]
 }
