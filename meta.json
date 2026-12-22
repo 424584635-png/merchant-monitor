@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-22 17:53:48",
-  "dydTime": "2026-12-22 17:53:48",
-  "cdydTime": "2026-12-22 17:50:29",
-  "buildTime": "2026-12-22 17:55:46",
+  "dataTime": "2026-12-22 18:03:57",
+  "dydTime": "2026-12-22 18:03:57",
+  "cdydTime": "2026-12-22 18:00:23",
+  "buildTime": "2026-12-22 18:03:58",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-22 今日",
-  "rows": 18526,
-  "fullCount": 18526,
-  "matchRate": 0.4768433552844651,
+  "rows": 18972,
+  "fullCount": 18972,
+  "matchRate": 0.4440754796542273,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 18526,
-    "done": 16664,
-    "cancel": 443,
-    "overtime": 213,
-    "arrived": 130,
-    "create": 139,
-    "ongoing": 1419
+    "push": 18972,
+    "done": 17105,
+    "cancel": 456,
+    "overtime": 193,
+    "arrived": 119,
+    "create": 130,
+    "ongoing": 1411
   },
   "topOvertime": [
     {
-      "name": "关东劲水饺馆",
-      "push": 133,
-      "done": 114,
-      "cancel": 7,
+      "name": "傣吖吖现在包纸皮软饺",
+      "push": 93,
+      "done": 71,
+      "cancel": 5,
       "overtime": 7,
       "arrived": 0,
-      "ongoing": 12
-    },
-    {
-      "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
-      "push": 79,
-      "done": 74,
-      "cancel": 0,
-      "overtime": 5,
-      "arrived": 0,
-      "ongoing": 5
+      "ongoing": 17
     },
     {
       "name": "东北劲水饺馆(普洱思茅老街店)",
-      "push": 234,
-      "done": 181,
+      "push": 238,
+      "done": 191,
       "cancel": 22,
-      "overtime": 4,
-      "arrived": 0,
-      "ongoing": 31
+      "overtime": 5,
+      "arrived": 2,
+      "ongoing": 25
+    },
+    {
+      "name": "开心邻里(普洱店)",
+      "push": 219,
+      "done": 199,
+      "cancel": 10,
+      "overtime": 5,
+      "arrived": 1,
+      "ongoing": 10
     }
   ],
   "topCancel": [
     {
       "name": "熊大爷现包饺子(普洱茶源广场店)",
-      "push": 133,
+      "push": 137,
       "done": 90,
       "cancel": 42,
-      "overtime": 0,
-      "arrived": 1,
-      "ongoing": 1
-    },
-    {
-      "name": "东北劲水饺馆(普洱思茅老街店)",
-      "push": 234,
-      "done": 181,
-      "cancel": 22,
-      "overtime": 4,
+      "overtime": 1,
       "arrived": 0,
-      "ongoing": 31
+      "ongoing": 5
     },
     {
       "name": "向",
-      "push": 221,
-      "done": 179,
-      "cancel": 21,
-      "overtime": 1,
+      "push": 224,
+      "done": 186,
+      "cancel": 23,
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 15
+    },
+    {
+      "name": "东北劲水饺馆(普洱思茅老街店)",
+      "push": 238,
+      "done": 191,
+      "cancel": 22,
+      "overtime": 5,
       "arrived": 2,
-      "ongoing": 21
+      "ongoing": 25
     }
   ],
   "topOngoing": [
     {
       "name": "袁记云饺(悦城时光里新店)",
-      "push": 209,
-      "done": 153,
-      "cancel": 14,
+      "push": 218,
+      "done": 157,
+      "cancel": 16,
       "overtime": 1,
-      "arrived": 0,
-      "ongoing": 42
+      "arrived": 1,
+      "ongoing": 45
     },
     {
       "name": "袁记云饺(天生祥1号店)",
-      "push": 95,
-      "done": 56,
+      "push": 99,
+      "done": 63,
       "cancel": 3,
       "overtime": 0,
-      "arrived": 2,
-      "ongoing": 36
+      "arrived": 0,
+      "ongoing": 33
     },
     {
-      "name": "东北劲水饺馆(普洱思茅老街店)",
-      "push": 234,
-      "done": 181,
-      "cancel": 22,
-      "overtime": 4,
-      "arrived": 0,
-      "ongoing": 31
+      "name": "沃尔玛(林源路店)",
+      "push": 165,
+      "done": 132,
+      "cancel": 4,
+      "overtime": 1,
+      "arrived": 3,
+      "ongoing": 29
     }
   ],
-  "merchantCount": 1491,
-  "withDone": 1449,
+  "merchantCount": 1496,
+  "withDone": 1456,
   "cardMeals": 2,
   "scheduleNode": "17:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261222175546.png",
+      "file": "top8_combined_20261222180358.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261222175546.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261222180358.png"
     }
   ]
 }
