@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-22 19:14:26",
-  "dydTime": "2026-12-22 19:14:26",
-  "cdydTime": "2026-12-22 19:10:31",
-  "buildTime": "2026-12-22 19:14:28",
+  "dataTime": "2026-12-22 19:24:45",
+  "dydTime": "2026-12-22 19:24:45",
+  "cdydTime": "2026-12-22 19:20:31",
+  "buildTime": "2026-12-22 19:24:47",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-22 今日",
-  "rows": 22143,
-  "fullCount": 22143,
-  "matchRate": 0.4177844013909588,
+  "rows": 22563,
+  "fullCount": 22563,
+  "matchRate": 0.36825776714089437,
   "lines": [
     "大网",
     "全城送",
@@ -23,41 +23,41 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 22143,
-    "done": 20336,
-    "cancel": 536,
-    "overtime": 215,
-    "arrived": 132,
-    "create": 94,
-    "ongoing": 1271
+    "push": 22563,
+    "done": 20784,
+    "cancel": 556,
+    "overtime": 205,
+    "arrived": 144,
+    "create": 91,
+    "ongoing": 1223
   },
   "topOvertime": [
     {
-      "name": "东北劲水饺馆(普洱思茅老街店)",
-      "push": 306,
-      "done": 243,
-      "cancel": 22,
-      "overtime": 10,
-      "arrived": 8,
-      "ongoing": 41
-    },
-    {
       "name": "关东劲水饺馆",
-      "push": 164,
-      "done": 133,
+      "push": 166,
+      "done": 148,
       "cancel": 7,
-      "overtime": 7,
+      "overtime": 9,
       "arrived": 0,
-      "ongoing": 24
+      "ongoing": 11
     },
     {
-      "name": "傣吖吖现在包纸皮软饺",
-      "push": 104,
-      "done": 94,
-      "cancel": 5,
+      "name": "东北劲水饺馆(普洱思茅老街店)",
+      "push": 314,
+      "done": 259,
+      "cancel": 22,
+      "overtime": 6,
+      "arrived": 6,
+      "ongoing": 33
+    },
+    {
+      "name": "袁记云饺(悦城时光里新店)",
+      "push": 234,
+      "done": 200,
+      "cancel": 18,
       "overtime": 4,
-      "arrived": 0,
-      "ongoing": 5
+      "arrived": 1,
+      "ongoing": 16
     }
   ],
   "topCancel": [
@@ -66,69 +66,69 @@
       "push": 145,
       "done": 100,
       "cancel": 44,
-      "overtime": 0,
+      "overtime": 1,
       "arrived": 0,
       "ongoing": 1
     },
     {
       "name": "向",
-      "push": 253,
-      "done": 220,
+      "push": 260,
+      "done": 223,
       "cancel": 27,
-      "overtime": 2,
-      "arrived": 1,
-      "ongoing": 6
+      "overtime": 0,
+      "arrived": 2,
+      "ongoing": 10
     },
     {
-      "name": "东北劲水饺馆(普洱思茅老街店)",
-      "push": 306,
-      "done": 243,
-      "cancel": 22,
-      "overtime": 10,
-      "arrived": 8,
-      "ongoing": 41
+      "name": "袁记云饺(天生祥1号店)",
+      "push": 151,
+      "done": 94,
+      "cancel": 25,
+      "overtime": 1,
+      "arrived": 18,
+      "ongoing": 32
     }
   ],
   "topOngoing": [
     {
       "name": "东北劲水饺馆(普洱思茅老街店)",
-      "push": 306,
-      "done": 243,
+      "push": 314,
+      "done": 259,
       "cancel": 22,
-      "overtime": 10,
-      "arrived": 8,
-      "ongoing": 41
+      "overtime": 6,
+      "arrived": 6,
+      "ongoing": 33
     },
     {
       "name": "袁记云饺(天生祥1号店)",
-      "push": 141,
-      "done": 92,
-      "cancel": 15,
-      "overtime": 2,
-      "arrived": 27,
-      "ongoing": 34
+      "push": 151,
+      "done": 94,
+      "cancel": 25,
+      "overtime": 1,
+      "arrived": 18,
+      "ongoing": 32
     },
     {
-      "name": "关东劲水饺馆",
-      "push": 164,
-      "done": 133,
-      "cancel": 7,
-      "overtime": 7,
-      "arrived": 0,
-      "ongoing": 24
+      "name": "沃尔玛(林源路店)",
+      "push": 198,
+      "done": 171,
+      "cancel": 5,
+      "overtime": 0,
+      "arrived": 2,
+      "ongoing": 22
     }
   ],
-  "merchantCount": 1547,
-  "withDone": 1506,
+  "merchantCount": 1554,
+  "withDone": 1513,
   "cardMeals": 4,
   "scheduleNode": "18:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261222191428.png",
+      "file": "top8_combined_20261222192447.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261222191428.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261222192447.png"
     }
   ]
 }
