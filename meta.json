@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-22 18:43:41",
-  "dydTime": "2026-12-22 18:43:41",
-  "cdydTime": "2026-12-22 18:40:30",
-  "buildTime": "2026-12-22 18:43:42",
+  "dataTime": "2026-12-22 18:53:39",
+  "dydTime": "2026-12-22 18:53:39",
+  "cdydTime": "2026-12-22 18:50:30",
+  "buildTime": "2026-12-22 18:53:41",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-22 今日",
-  "rows": 20838,
-  "fullCount": 20838,
-  "matchRate": 0.42969574815241385,
+  "rows": 21280,
+  "fullCount": 21280,
+  "matchRate": 0.4172462406015038,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 20838,
-    "done": 18987,
-    "cancel": 503,
-    "overtime": 214,
-    "arrived": 136,
-    "create": 125,
-    "ongoing": 1348
+    "push": 21280,
+    "done": 19437,
+    "cancel": 515,
+    "overtime": 202,
+    "arrived": 127,
+    "create": 118,
+    "ongoing": 1328
   },
   "topOvertime": [
     {
       "name": "东北劲水饺馆(普洱思茅老街店)",
-      "push": 272,
-      "done": 222,
+      "push": 283,
+      "done": 228,
       "cancel": 22,
-      "overtime": 6,
-      "arrived": 0,
-      "ongoing": 28
+      "overtime": 8,
+      "arrived": 1,
+      "ongoing": 33
     },
     {
       "name": "关东劲水饺馆",
       "push": 158,
-      "done": 126,
+      "done": 127,
       "cancel": 7,
-      "overtime": 5,
+      "overtime": 6,
       "arrived": 0,
-      "ongoing": 25
+      "ongoing": 24
     },
     {
-      "name": "优购哆超市(普洱店)",
-      "push": 289,
-      "done": 268,
-      "cancel": 7,
-      "overtime": 4,
-      "arrived": 1,
-      "ongoing": 14
+      "name": "傣吖吖现在包纸皮软饺",
+      "push": 101,
+      "done": 87,
+      "cancel": 5,
+      "overtime": 6,
+      "arrived": 0,
+      "ongoing": 9
     }
   ],
   "topCancel": [
     {
       "name": "熊大爷现包饺子(普洱茶源广场店)",
       "push": 144,
-      "done": 97,
+      "done": 100,
       "cancel": 43,
-      "overtime": 0,
-      "arrived": 2,
-      "ongoing": 4
+      "overtime": 1,
+      "arrived": 1,
+      "ongoing": 1
     },
     {
       "name": "向",
-      "push": 244,
-      "done": 210,
+      "push": 249,
+      "done": 211,
       "cancel": 27,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 7
+      "ongoing": 11
     },
     {
       "name": "东北劲水饺馆(普洱思茅老街店)",
-      "push": 272,
-      "done": 222,
+      "push": 283,
+      "done": 228,
       "cancel": 22,
-      "overtime": 6,
-      "arrived": 0,
-      "ongoing": 28
+      "overtime": 8,
+      "arrived": 1,
+      "ongoing": 33
     }
   ],
   "topOngoing": [
     {
       "name": "袁记云饺(天生祥1号店)",
-      "push": 135,
-      "done": 84,
-      "cancel": 7,
-      "overtime": 2,
-      "arrived": 4,
-      "ongoing": 44
+      "push": 137,
+      "done": 87,
+      "cancel": 9,
+      "overtime": 1,
+      "arrived": 5,
+      "ongoing": 41
     },
     {
       "name": "东北劲水饺馆(普洱思茅老街店)",
-      "push": 272,
-      "done": 222,
+      "push": 283,
+      "done": 228,
       "cancel": 22,
-      "overtime": 6,
-      "arrived": 0,
-      "ongoing": 28
+      "overtime": 8,
+      "arrived": 1,
+      "ongoing": 33
     },
     {
-      "name": "袁记云饺(悦城时光里新店)",
-      "push": 223,
-      "done": 179,
-      "cancel": 18,
-      "overtime": 1,
-      "arrived": 2,
-      "ongoing": 26
+      "name": "关东劲水饺馆",
+      "push": 158,
+      "done": 127,
+      "cancel": 7,
+      "overtime": 6,
+      "arrived": 0,
+      "ongoing": 24
     }
   ],
-  "merchantCount": 1522,
-  "withDone": 1483,
-  "cardMeals": 1,
+  "merchantCount": 1529,
+  "withDone": 1485,
+  "cardMeals": 2,
   "scheduleNode": "18:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261222184342.png",
+      "file": "top8_combined_20261222185341.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261222184342.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261222185341.png"
     }
   ]
 }
