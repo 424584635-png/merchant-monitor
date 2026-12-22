@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-22 17:40:33",
-  "dydTime": "2026-12-22 17:33:48",
+  "dataTime": "2026-12-22 17:43:40",
+  "dydTime": "2026-12-22 17:43:40",
   "cdydTime": "2026-12-22 17:40:33",
-  "buildTime": "2026-12-22 17:42:50",
+  "buildTime": "2026-12-22 17:43:42",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-22 今日",
-  "rows": 17570,
-  "fullCount": 17570,
-  "matchRate": 0.48184405236198063,
+  "rows": 18032,
+  "fullCount": 18032,
+  "matchRate": 0.4759871339840284,
   "lines": [
     "大网",
     "全城送",
@@ -23,67 +23,67 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 17570,
-    "done": 15823,
-    "cancel": 424,
-    "overtime": 213,
-    "arrived": 102,
-    "create": 144,
-    "ongoing": 1323
+    "push": 18032,
+    "done": 16222,
+    "cancel": 433,
+    "overtime": 209,
+    "arrived": 82,
+    "create": 142,
+    "ongoing": 1377
   },
   "topOvertime": [
     {
-      "name": "关东劲水饺馆",
-      "push": 125,
-      "done": 106,
-      "cancel": 7,
-      "overtime": 10,
+      "name": "傣吖吖现在包纸皮软饺",
+      "push": 87,
+      "done": 67,
+      "cancel": 5,
+      "overtime": 13,
       "arrived": 0,
-      "ongoing": 12
+      "ongoing": 15
     },
     {
-      "name": "傣吖吖现在包纸皮软饺",
-      "push": 83,
-      "done": 59,
-      "cancel": 5,
-      "overtime": 9,
+      "name": "关东劲水饺馆",
+      "push": 128,
+      "done": 106,
+      "cancel": 7,
+      "overtime": 8,
       "arrived": 0,
-      "ongoing": 19
+      "ongoing": 15
     },
     {
       "name": "东北劲水饺馆(普洱思茅老街店)",
-      "push": 215,
-      "done": 167,
-      "cancel": 21,
-      "overtime": 6,
+      "push": 226,
+      "done": 172,
+      "cancel": 22,
+      "overtime": 4,
       "arrived": 1,
-      "ongoing": 27
+      "ongoing": 32
     }
   ],
   "topCancel": [
     {
       "name": "熊大爷现包饺子(普洱茶源广场店)",
       "push": 133,
-      "done": 79,
-      "cancel": 41,
-      "overtime": 1,
-      "arrived": 11,
-      "ongoing": 13
+      "done": 80,
+      "cancel": 42,
+      "overtime": 2,
+      "arrived": 3,
+      "ongoing": 11
     },
     {
       "name": "东北劲水饺馆(普洱思茅老街店)",
-      "push": 215,
-      "done": 167,
-      "cancel": 21,
-      "overtime": 6,
+      "push": 226,
+      "done": 172,
+      "cancel": 22,
+      "overtime": 4,
       "arrived": 1,
-      "ongoing": 27
+      "ongoing": 32
     },
     {
       "name": "向",
-      "push": 205,
-      "done": 161,
-      "cancel": 20,
+      "push": 213,
+      "done": 168,
+      "cancel": 21,
       "overtime": 0,
       "arrived": 1,
       "ongoing": 24
@@ -92,43 +92,43 @@
   "topOngoing": [
     {
       "name": "袁记云饺(悦城时光里新店)",
-      "push": 186,
-      "done": 145,
+      "push": 199,
+      "done": 151,
       "cancel": 13,
-      "overtime": 1,
+      "overtime": 0,
       "arrived": 0,
-      "ongoing": 28
-    },
-    {
-      "name": "东北劲水饺馆(普洱思茅老街店)",
-      "push": 215,
-      "done": 167,
-      "cancel": 21,
-      "overtime": 6,
-      "arrived": 1,
-      "ongoing": 27
+      "ongoing": 35
     },
     {
       "name": "袁记云饺(天生祥1号店)",
-      "push": 78,
-      "done": 49,
+      "push": 88,
+      "done": 51,
       "cancel": 3,
       "overtime": 0,
+      "arrived": 0,
+      "ongoing": 34
+    },
+    {
+      "name": "东北劲水饺馆(普洱思茅老街店)",
+      "push": 226,
+      "done": 172,
+      "cancel": 22,
+      "overtime": 4,
       "arrived": 1,
-      "ongoing": 26
+      "ongoing": 32
     }
   ],
-  "merchantCount": 1472,
-  "withDone": 1435,
-  "cardMeals": 3,
+  "merchantCount": 1479,
+  "withDone": 1442,
+  "cardMeals": 1,
   "scheduleNode": "17:30",
   "images": [
     {
       "key": "combined",
-      "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261222174250.png",
+      "title": "大网 Top8 商户明细（到店+生成运单）",
+      "file": "top8_combined_20261222174342.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261222174250.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261222174342.png"
     }
   ]
 }
