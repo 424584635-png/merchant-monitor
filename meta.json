@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-22 22:04:10",
-  "dydTime": "2026-12-22 22:04:10",
-  "cdydTime": "2026-12-22 22:00:39",
-  "buildTime": "2026-12-22 22:04:12",
+  "dataTime": "2026-12-22 22:13:56",
+  "dydTime": "2026-12-22 22:13:56",
+  "cdydTime": "2026-12-22 22:10:37",
+  "buildTime": "2026-12-22 22:13:58",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-22 今日",
-  "rows": 26952,
-  "fullCount": 26952,
-  "matchRate": 0.34353665776194714,
+  "rows": 27163,
+  "fullCount": 27163,
+  "matchRate": 0.34270883186687773,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 26952,
-    "done": 25745,
-    "cancel": 497,
-    "overtime": 278,
-    "arrived": 61,
-    "create": 57,
-    "ongoing": 710
+    "push": 27163,
+    "done": 25971,
+    "cancel": 501,
+    "overtime": 275,
+    "arrived": 58,
+    "create": 52,
+    "ongoing": 691
   },
   "topOvertime": [
+    {
+      "name": "东北劲水饺馆(普洱思茅老街店)",
+      "push": 398,
+      "done": 364,
+      "cancel": 12,
+      "overtime": 11,
+      "arrived": 2,
+      "ongoing": 22
+    },
     {
       "name": "关东劲水饺馆",
       "push": 166,
       "done": 158,
       "cancel": 7,
-      "overtime": 10,
+      "overtime": 6,
       "arrived": 0,
       "ongoing": 1
     },
     {
-      "name": "傣吖吖现在包纸皮软饺",
-      "push": 119,
-      "done": 113,
-      "cancel": 6,
-      "overtime": 6,
-      "arrived": 0,
-      "ongoing": 0
-    },
-    {
-      "name": "向",
-      "push": 303,
-      "done": 274,
-      "cancel": 24,
+      "name": "快邻达超市(普洱店)",
+      "push": 355,
+      "done": 338,
+      "cancel": 2,
       "overtime": 5,
-      "arrived": 0,
-      "ongoing": 5
+      "arrived": 2,
+      "ongoing": 15
     }
   ],
   "topCancel": [
     {
       "name": "向",
-      "push": 303,
-      "done": 274,
-      "cancel": 24,
-      "overtime": 5,
+      "push": 304,
+      "done": 276,
+      "cancel": 25,
+      "overtime": 3,
       "arrived": 0,
-      "ongoing": 5
+      "ongoing": 3
     },
     {
       "name": "袁记云饺(悦城时光里新店)",
       "push": 255,
       "done": 233,
       "cancel": 22,
-      "overtime": 0,
+      "overtime": 1,
       "arrived": 0,
       "ongoing": 0
     },
     {
       "name": "京东便利店",
       "push": 48,
-      "done": 25,
+      "done": 26,
       "cancel": 22,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 1
+      "ongoing": 0
     }
   ],
   "topOngoing": [
     {
       "name": "东北劲水饺馆(普洱思茅老街店)",
-      "push": 395,
-      "done": 355,
+      "push": 398,
+      "done": 364,
       "cancel": 12,
-      "overtime": 4,
-      "arrived": 0,
-      "ongoing": 28
-    },
-    {
-      "name": "优购哆超市(普洱店)",
-      "push": 396,
-      "done": 371,
-      "cancel": 11,
-      "overtime": 3,
+      "overtime": 11,
       "arrived": 2,
-      "ongoing": 14
+      "ongoing": 22
     },
     {
-      "name": "开心邻里(普洱店)",
-      "push": 332,
-      "done": 306,
-      "cancel": 12,
-      "overtime": 4,
+      "name": "传统汤圆馆(普洱本地好店)",
+      "push": 159,
+      "done": 142,
+      "cancel": 1,
+      "overtime": 3,
       "arrived": 1,
-      "ongoing": 14
+      "ongoing": 16
+    },
+    {
+      "name": "快邻达超市(普洱店)",
+      "push": 355,
+      "done": 338,
+      "cancel": 2,
+      "overtime": 5,
+      "arrived": 2,
+      "ongoing": 15
     }
   ],
-  "merchantCount": 1648,
-  "withDone": 1614,
+  "merchantCount": 1651,
+  "withDone": 1616,
   "cardMeals": 0,
   "scheduleNode": "22:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261222220412.png",
+      "file": "top8_combined_20261222221358.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261222220412.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261222221358.png"
     }
   ]
 }
