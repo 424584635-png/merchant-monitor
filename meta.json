@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-22 11:33:47",
-  "dydTime": "2026-12-22 11:33:47",
-  "cdydTime": "2026-12-22 11:30:10",
-  "buildTime": "2026-12-22 11:33:48",
+  "dataTime": "2026-12-22 12:03:43",
+  "dydTime": "2026-12-22 12:03:43",
+  "cdydTime": "2026-12-22 12:00:21",
+  "buildTime": "2026-12-22 12:03:44",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-22 今日",
-  "rows": 6430,
-  "fullCount": 6430,
-  "matchRate": 0.5183514774494556,
+  "rows": 8141,
+  "fullCount": 8141,
+  "matchRate": 0.4087949883306719,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 6430,
-    "done": 4436,
-    "cancel": 142,
-    "overtime": 35,
-    "arrived": 145,
-    "create": 190,
-    "ongoing": 1852
+    "push": 8141,
+    "done": 5979,
+    "cancel": 198,
+    "overtime": 43,
+    "arrived": 158,
+    "create": 99,
+    "ongoing": 1964
   },
   "topOvertime": [
     {
+      "name": "天津包子(普洱学院东区食堂二楼店)",
+      "push": 35,
+      "done": 22,
+      "cancel": 0,
+      "overtime": 3,
+      "arrived": 0,
+      "ongoing": 13
+    },
+    {
+      "name": "开心邻里(普洱店)",
+      "push": 101,
+      "done": 87,
+      "cancel": 5,
+      "overtime": 2,
+      "arrived": 0,
+      "ongoing": 9
+    },
+    {
       "name": "米米家(悦城时光里店)",
-      "push": 27,
-      "done": 11,
+      "push": 41,
+      "done": 24,
       "cancel": 0,
       "overtime": 2,
       "arrived": 3,
-      "ongoing": 16
-    },
-    {
-      "name": "福苑老街牛肉米干(自营总站店)",
-      "push": 16,
-      "done": 15,
-      "cancel": 0,
-      "overtime": 2,
-      "arrived": 0,
-      "ongoing": 1
-    },
-    {
-      "name": "思茅老街酸醋米线（善岸普洱人家店）",
-      "push": 9,
-      "done": 9,
-      "cancel": 0,
-      "overtime": 2,
-      "arrived": 0,
-      "ongoing": 0
+      "ongoing": 17
     }
   ],
   "topCancel": [
     {
+      "name": "熊大爷现包饺子(普洱茶源广场店)",
+      "push": 74,
+      "done": 26,
+      "cancel": 25,
+      "overtime": 0,
+      "arrived": 10,
+      "ongoing": 23
+    },
+    {
       "name": "京东便利店",
-      "push": 23,
+      "push": 24,
       "done": 11,
-      "cancel": 12,
+      "cancel": 13,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 0
     },
     {
-      "name": "向",
-      "push": 51,
-      "done": 35,
-      "cancel": 6,
-      "overtime": 1,
-      "arrived": 0,
-      "ongoing": 10
-    },
-    {
-      "name": "开心邻里(普洱店)",
-      "push": 92,
-      "done": 76,
-      "cancel": 5,
-      "overtime": 1,
-      "arrived": 0,
-      "ongoing": 11
+      "name": "袁记云饺(悦城时光里新店)",
+      "push": 105,
+      "done": 52,
+      "cancel": 7,
+      "overtime": 0,
+      "arrived": 2,
+      "ongoing": 46
     }
   ],
   "topOngoing": [
     {
       "name": "袁记云饺(悦城时光里新店)",
-      "push": 86,
-      "done": 33,
-      "cancel": 5,
+      "push": 105,
+      "done": 52,
+      "cancel": 7,
       "overtime": 0,
-      "arrived": 0,
-      "ongoing": 48
-    },
-    {
-      "name": "东北劲水饺馆(普洱思茅老街店)",
-      "push": 83,
-      "done": 53,
-      "cancel": 0,
-      "overtime": 1,
-      "arrived": 1,
-      "ongoing": 30
+      "arrived": 2,
+      "ongoing": 46
     },
     {
       "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
-      "push": 43,
-      "done": 13,
+      "push": 55,
+      "done": 21,
       "cancel": 0,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 30
+      "ongoing": 34
+    },
+    {
+      "name": "版纳人家米线（普院东区食堂店）",
+      "push": 63,
+      "done": 30,
+      "cancel": 0,
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 33
     }
   ],
-  "merchantCount": 1049,
-  "withDone": 847,
-  "cardMeals": 4,
-  "scheduleNode": "11:30",
+  "merchantCount": 1149,
+  "withDone": 1025,
+  "cardMeals": 6,
+  "scheduleNode": "12:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（到店+生成运单）",
-      "file": "top8_combined_20261222113348.png",
+      "file": "top8_combined_20261222120344.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261222113348.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261222120344.png"
     }
   ]
 }
