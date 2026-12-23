@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-23 21:03:55",
-  "dydTime": "2026-12-23 21:03:55",
-  "cdydTime": "2026-12-23 21:00:48",
-  "buildTime": "2026-12-23 21:03:57",
+  "dataTime": "2026-12-23 22:03:52",
+  "dydTime": "2026-12-23 22:03:52",
+  "cdydTime": "2026-12-23 22:00:42",
+  "buildTime": "2026-12-23 22:03:54",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-23 今日",
-  "rows": 24047,
-  "fullCount": 24047,
-  "matchRate": 0.38033850376346323,
+  "rows": 25399,
+  "fullCount": 25399,
+  "matchRate": 0.3870231111461081,
   "lines": [
     "大网",
     "全城送",
@@ -23,52 +23,52 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 24047,
-    "done": 23060,
-    "cancel": 375,
-    "overtime": 261,
-    "arrived": 67,
+    "push": 25399,
+    "done": 24369,
+    "cancel": 400,
+    "overtime": 267,
+    "arrived": 44,
     "create": 47,
-    "ongoing": 612
+    "ongoing": 630
   },
   "topOvertime": [
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 341,
-      "done": 323,
-      "cancel": 4,
+      "name": "优购哆超市(普洱店)",
+      "push": 336,
+      "done": 326,
+      "cancel": 3,
       "overtime": 6,
       "arrived": 1,
-      "ongoing": 14
+      "ongoing": 7
     },
     {
-      "name": "米米家(悦城时光里店)",
-      "push": 186,
-      "done": 178,
-      "cancel": 2,
+      "name": "快邻达超市(普洱店)",
+      "push": 365,
+      "done": 350,
+      "cancel": 4,
       "overtime": 5,
       "arrived": 0,
-      "ongoing": 6
+      "ongoing": 11
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 260,
-      "done": 239,
+      "push": 298,
+      "done": 270,
       "cancel": 7,
       "overtime": 4,
-      "arrived": 1,
-      "ongoing": 14
+      "arrived": 0,
+      "ongoing": 21
     }
   ],
   "topCancel": [
     {
       "name": "x",
-      "push": 224,
-      "done": 199,
-      "cancel": 15,
+      "push": 243,
+      "done": 222,
+      "cancel": 16,
       "overtime": 1,
       "arrived": 0,
-      "ongoing": 10
+      "ongoing": 5
     },
     {
       "name": "京东便利店",
@@ -81,54 +81,54 @@
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 260,
-      "done": 239,
+      "push": 298,
+      "done": 270,
       "cancel": 7,
       "overtime": 4,
-      "arrived": 1,
-      "ongoing": 14
+      "arrived": 0,
+      "ongoing": 21
     }
   ],
   "topOngoing": [
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 341,
-      "done": 323,
-      "cancel": 4,
-      "overtime": 6,
-      "arrived": 1,
-      "ongoing": 14
-    },
-    {
       "name": "开心邻里(普洱店)",
-      "push": 260,
-      "done": 239,
+      "push": 298,
+      "done": 270,
       "cancel": 7,
       "overtime": 4,
-      "arrived": 1,
-      "ongoing": 14
+      "arrived": 0,
+      "ongoing": 21
     },
     {
-      "name": "厨禾喜酱／炒饭／盖饭(普洱本地好店)",
-      "push": 181,
-      "done": 166,
-      "cancel": 1,
-      "overtime": 2,
-      "arrived": 3,
-      "ongoing": 14
+      "name": "米米家(悦城时光里店)",
+      "push": 211,
+      "done": 196,
+      "cancel": 2,
+      "overtime": 4,
+      "arrived": 0,
+      "ongoing": 13
+    },
+    {
+      "name": "只投螺碗柳州螺蛳粉",
+      "push": 192,
+      "done": 177,
+      "cancel": 2,
+      "overtime": 3,
+      "arrived": 0,
+      "ongoing": 13
     }
   ],
-  "merchantCount": 1586,
-  "withDone": 1553,
+  "merchantCount": 1617,
+  "withDone": 1578,
   "cardMeals": 0,
-  "scheduleNode": "21:00",
+  "scheduleNode": "22:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261223210357.png",
+      "file": "top8_combined_20261223220354.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261223210357.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261223220354.png"
     }
   ]
 }
