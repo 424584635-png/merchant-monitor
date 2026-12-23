@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-23 11:33:49",
-  "dydTime": "2026-12-23 11:33:49",
-  "cdydTime": "2026-12-23 11:30:10",
-  "buildTime": "2026-12-23 11:33:50",
+  "dataTime": "2026-12-23 12:03:37",
+  "dydTime": "2026-12-23 12:03:37",
+  "cdydTime": "2026-12-23 12:00:15",
+  "buildTime": "2026-12-23 12:03:37",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-23 今日",
-  "rows": 6026,
-  "fullCount": 6026,
-  "matchRate": 0.43859940258878194,
+  "rows": 7658,
+  "fullCount": 7658,
+  "matchRate": 0.41538260642465397,
   "lines": [
     "大网",
     "全城送",
@@ -23,52 +23,61 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 6026,
-    "done": 4232,
-    "cancel": 110,
-    "overtime": 19,
-    "arrived": 129,
-    "create": 120,
-    "ongoing": 1684
+    "push": 7658,
+    "done": 5741,
+    "cancel": 122,
+    "overtime": 27,
+    "arrived": 109,
+    "create": 71,
+    "ongoing": 1795
   },
   "topOvertime": [
     {
-      "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 131,
-      "done": 110,
-      "cancel": 2,
-      "overtime": 1,
-      "arrived": 3,
-      "ongoing": 19
-    },
-    {
-      "name": "优购哆超市(普洱店)",
-      "push": 130,
-      "done": 118,
-      "cancel": 2,
-      "overtime": 1,
-      "arrived": 2,
-      "ongoing": 10
-    },
-    {
-      "name": "轻禾小厨中式健康菜(普洱店)",
-      "push": 36,
-      "done": 12,
+      "name": "F+牛肉饭(普洱学院西区食堂二楼店)",
+      "push": 23,
+      "done": 15,
       "cancel": 0,
+      "overtime": 4,
+      "arrived": 0,
+      "ongoing": 8
+    },
+    {
+      "name": "福苑老街牛肉米干(人民路老店)",
+      "push": 159,
+      "done": 137,
+      "cancel": 2,
       "overtime": 1,
-      "arrived": 8,
-      "ongoing": 24
+      "arrived": 0,
+      "ongoing": 20
+    },
+    {
+      "name": "袁老奶米线(思澜碑店)",
+      "push": 58,
+      "done": 54,
+      "cancel": 2,
+      "overtime": 1,
+      "arrived": 1,
+      "ongoing": 2
     }
   ],
   "topCancel": [
     {
       "name": "京东便利店",
-      "push": 12,
+      "push": 13,
       "done": 6,
       "cancel": 6,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 0
+      "ongoing": 1
+    },
+    {
+      "name": "滇禾轻食·中式健康餐(普洱店)",
+      "push": 37,
+      "done": 26,
+      "cancel": 4,
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 7
     },
     {
       "name": "霸王茶姬(普洱雅侎之星鼎城国际店)",
@@ -78,57 +87,48 @@
       "overtime": 0,
       "arrived": 0,
       "ongoing": 1
-    },
-    {
-      "name": "淘宝便利店(普洱店)",
-      "push": 79,
-      "done": 70,
-      "cancel": 3,
-      "overtime": 0,
-      "arrived": 0,
-      "ongoing": 6
     }
   ],
   "topOngoing": [
     {
-      "name": "叙围(普洱店)",
-      "push": 42,
-      "done": 13,
-      "cancel": 0,
-      "overtime": 0,
-      "arrived": 1,
-      "ongoing": 29
-    },
-    {
-      "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
-      "push": 39,
-      "done": 11,
-      "cancel": 0,
+      "name": "版纳人家米线（普院东区食堂店）",
+      "push": 57,
+      "done": 19,
+      "cancel": 2,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 28
+      "ongoing": 36
     },
     {
       "name": "云蜀快餐",
-      "push": 27,
-      "done": 0,
+      "push": 37,
+      "done": 7,
       "cancel": 0,
       "overtime": 0,
-      "arrived": 14,
-      "ongoing": 27
+      "arrived": 2,
+      "ongoing": 30
+    },
+    {
+      "name": "轻禾小厨中式健康菜(普洱店)",
+      "push": 55,
+      "done": 32,
+      "cancel": 0,
+      "overtime": 1,
+      "arrived": 2,
+      "ongoing": 23
     }
   ],
-  "merchantCount": 1021,
-  "withDone": 849,
-  "cardMeals": 4,
-  "scheduleNode": "11:30",
+  "merchantCount": 1125,
+  "withDone": 1001,
+  "cardMeals": 2,
+  "scheduleNode": "12:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261223113350.png",
+      "file": "top8_combined_20261223120337.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261223113350.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261223120337.png"
     }
   ]
 }
