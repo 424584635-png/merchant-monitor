@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-23 15:33:02",
-  "dydTime": "2026-12-23 15:33:02",
-  "cdydTime": "2026-12-23 15:30:20",
-  "buildTime": "2026-12-23 15:33:03",
+  "dataTime": "2026-12-23 17:33:27",
+  "dydTime": "2026-12-23 17:33:27",
+  "cdydTime": "2026-12-23 17:30:22",
+  "buildTime": "2026-12-23 17:33:28",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-23 今日",
-  "rows": 13200,
-  "fullCount": 13200,
-  "matchRate": 0.6072727272727273,
+  "rows": 16702,
+  "fullCount": 16702,
+  "matchRate": 0.49754520416716563,
   "lines": [
     "大网",
     "全城送",
@@ -23,44 +23,53 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 13200,
-    "done": 12451,
-    "cancel": 196,
-    "overtime": 181,
-    "arrived": 30,
-    "create": 91,
-    "ongoing": 553
+    "push": 16702,
+    "done": 15213,
+    "cancel": 258,
+    "overtime": 167,
+    "arrived": 83,
+    "create": 94,
+    "ongoing": 1231
   },
   "topOvertime": [
     {
-      "name": "满意小吃(普洱学院店)",
-      "push": 35,
-      "done": 34,
-      "cancel": 1,
-      "overtime": 6,
-      "arrived": 0,
-      "ongoing": 0
-    },
-    {
-      "name": "版纳人家米线（普院东区食堂店）",
-      "push": 73,
-      "done": 71,
-      "cancel": 2,
-      "overtime": 4,
-      "arrived": 0,
-      "ongoing": 0
+      "name": "优购哆超市(普洱店)",
+      "push": 251,
+      "done": 238,
+      "cancel": 3,
+      "overtime": 7,
+      "arrived": 2,
+      "ongoing": 10
     },
     {
       "name": "F+牛肉饭(普洱学院西区食堂二楼店)",
-      "push": 31,
-      "done": 30,
-      "cancel": 0,
+      "push": 41,
+      "done": 34,
+      "cancel": 1,
       "overtime": 4,
       "arrived": 0,
-      "ongoing": 1
+      "ongoing": 6
+    },
+    {
+      "name": "快邻达超市(普洱店)",
+      "push": 238,
+      "done": 221,
+      "cancel": 3,
+      "overtime": 2,
+      "arrived": 0,
+      "ongoing": 14
     }
   ],
   "topCancel": [
+    {
+      "name": "x",
+      "push": 152,
+      "done": 127,
+      "cancel": 9,
+      "overtime": 0,
+      "arrived": 1,
+      "ongoing": 16
+    },
     {
       "name": "京东便利店",
       "push": 15,
@@ -72,63 +81,54 @@
     },
     {
       "name": "全好佳超市(普洱店)",
-      "push": 139,
-      "done": 127,
+      "push": 171,
+      "done": 159,
       "cancel": 6,
-      "overtime": 3,
-      "arrived": 0,
+      "overtime": 2,
+      "arrived": 1,
       "ongoing": 6
-    },
-    {
-      "name": "淘宝便利店(普洱店)",
-      "push": 129,
-      "done": 124,
-      "cancel": 4,
-      "overtime": 1,
-      "arrived": 0,
-      "ongoing": 1
     }
   ],
   "topOngoing": [
     {
-      "name": "老白族凉粉(二十多年老字号)",
-      "push": 68,
-      "done": 51,
-      "cancel": 0,
-      "overtime": 1,
-      "arrived": 0,
-      "ongoing": 17
+      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
+      "push": 78,
+      "done": 50,
+      "cancel": 2,
+      "overtime": 0,
+      "arrived": 4,
+      "ongoing": 26
     },
     {
-      "name": "开心邻里(普洱店)",
-      "push": 119,
-      "done": 105,
-      "cancel": 2,
+      "name": "x",
+      "push": 152,
+      "done": 127,
+      "cancel": 9,
+      "overtime": 0,
+      "arrived": 1,
+      "ongoing": 16
+    },
+    {
+      "name": "叙围(普洱店)",
+      "push": 148,
+      "done": 131,
+      "cancel": 1,
       "overtime": 2,
       "arrived": 0,
-      "ongoing": 12
-    },
-    {
-      "name": "优购哆超市(普洱店)",
-      "push": 210,
-      "done": 196,
-      "cancel": 3,
-      "overtime": 3,
-      "arrived": 0,
-      "ongoing": 11
+      "ongoing": 16
     }
   ],
-  "merchantCount": 1358,
-  "withDone": 1321,
+  "merchantCount": 1438,
+  "withDone": 1399,
   "cardMeals": 0,
-  "scheduleNode": "15:30",
+  "scheduleNode": "17:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261223153303.png",
+      "file": "top8_combined_20261223173328.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261223153303.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261223173328.png"
     }
   ]
 }
