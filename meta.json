@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-24 11:33:25",
-  "dydTime": "2026-12-24 11:33:25",
-  "cdydTime": "2026-12-24 11:30:09",
-  "buildTime": "2026-12-24 11:33:25",
+  "dataTime": "2026-12-24 12:03:39",
+  "dydTime": "2026-12-24 12:03:39",
+  "cdydTime": "2026-12-24 12:00:14",
+  "buildTime": "2026-12-24 12:03:40",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-24 今日",
-  "rows": 6249,
-  "fullCount": 6249,
-  "matchRate": 0.4448711793887022,
+  "rows": 7958,
+  "fullCount": 7958,
+  "matchRate": 0.4406886152299573,
   "lines": [
     "大网",
     "全城送",
@@ -23,41 +23,41 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 6249,
-    "done": 4317,
-    "cancel": 119,
-    "overtime": 28,
-    "arrived": 131,
-    "create": 151,
-    "ongoing": 1813
+    "push": 7958,
+    "done": 5795,
+    "cancel": 139,
+    "overtime": 46,
+    "arrived": 108,
+    "create": 89,
+    "ongoing": 2024
   },
   "topOvertime": [
     {
-      "name": "全好佳超市(普洱店)",
-      "push": 68,
-      "done": 62,
+      "name": "拾光手作·贵州牛肉蘸水菜(思茅店)",
+      "push": 20,
+      "done": 12,
       "cancel": 0,
       "overtime": 2,
-      "arrived": 3,
+      "arrived": 0,
+      "ongoing": 8
+    },
+    {
+      "name": "快邻达超市(普洱店)",
+      "push": 96,
+      "done": 83,
+      "cancel": 3,
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 10
+    },
+    {
+      "name": "开心邻里(普洱店)",
+      "push": 76,
+      "done": 69,
+      "cancel": 1,
+      "overtime": 1,
+      "arrived": 0,
       "ongoing": 6
-    },
-    {
-      "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 127,
-      "done": 102,
-      "cancel": 1,
-      "overtime": 1,
-      "arrived": 0,
-      "ongoing": 24
-    },
-    {
-      "name": "优购哆超市(普洱店)",
-      "push": 106,
-      "done": 100,
-      "cancel": 1,
-      "overtime": 1,
-      "arrived": 0,
-      "ongoing": 5
     }
   ],
   "topCancel": [
@@ -71,64 +71,64 @@
       "ongoing": 0
     },
     {
-      "name": "蟹",
-      "push": 45,
-      "done": 36,
+      "name": "快邻达超市(普洱店)",
+      "push": 96,
+      "done": 83,
+      "cancel": 3,
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 10
+    },
+    {
+      "name": "东北劲水饺馆(普洱思茅老街店)",
+      "push": 53,
+      "done": 44,
       "cancel": 3,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 6
-    },
-    {
-      "name": "拾惠客24H超市(普洱市普洱大道店)",
-      "push": 28,
-      "done": 22,
-      "cancel": 3,
-      "overtime": 0,
-      "arrived": 0,
-      "ongoing": 3
     }
   ],
   "topOngoing": [
     {
       "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
-      "push": 44,
-      "done": 16,
+      "push": 61,
+      "done": 26,
       "cancel": 1,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 27
+      "ongoing": 34
     },
     {
       "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
-      "push": 37,
-      "done": 11,
+      "push": 52,
+      "done": 20,
       "cancel": 0,
       "overtime": 0,
-      "arrived": 13,
-      "ongoing": 26
+      "arrived": 5,
+      "ongoing": 32
     },
     {
       "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 127,
-      "done": 102,
+      "push": 153,
+      "done": 122,
       "cancel": 1,
-      "overtime": 1,
-      "arrived": 0,
-      "ongoing": 24
+      "overtime": 0,
+      "arrived": 1,
+      "ongoing": 30
     }
   ],
-  "merchantCount": 1042,
-  "withDone": 855,
-  "cardMeals": 3,
-  "scheduleNode": "11:30",
+  "merchantCount": 1133,
+  "withDone": 1017,
+  "cardMeals": 2,
+  "scheduleNode": "12:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261224113325.png",
+      "file": "top8_combined_20261224120340.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261224113325.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261224120340.png"
     }
   ]
 }
