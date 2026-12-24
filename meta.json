@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-24 17:33:39",
-  "dydTime": "2026-12-24 17:33:39",
-  "cdydTime": "2026-12-24 17:30:15",
-  "buildTime": "2026-12-24 17:33:40",
+  "dataTime": "2026-12-24 18:33:18",
+  "dydTime": "2026-12-24 18:33:18",
+  "cdydTime": "2026-12-24 18:30:09",
+  "buildTime": "2026-12-24 18:33:19",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-24 今日",
-  "rows": 17310,
-  "fullCount": 17310,
-  "matchRate": 0.48717504332755635,
+  "rows": 19953,
+  "fullCount": 19953,
+  "matchRate": 0.43833007567784293,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 17310,
-    "done": 15650,
-    "cancel": 300,
-    "overtime": 204,
-    "arrived": 78,
-    "create": 126,
-    "ongoing": 1360
+    "push": 19953,
+    "done": 18251,
+    "cancel": 339,
+    "overtime": 209,
+    "arrived": 99,
+    "create": 102,
+    "ongoing": 1363
   },
   "topOvertime": [
     {
-      "name": "开心邻里(普洱店)",
-      "push": 191,
-      "done": 172,
-      "cancel": 6,
+      "name": "蟹",
+      "push": 221,
+      "done": 195,
+      "cancel": 9,
       "overtime": 4,
-      "arrived": 0,
-      "ongoing": 13
+      "arrived": 1,
+      "ongoing": 17
     },
     {
-      "name": "厨禾喜酱／炒饭／盖饭(普洱本地好店)",
-      "push": 132,
-      "done": 120,
-      "cancel": 2,
+      "name": "开心邻里(普洱店)",
+      "push": 213,
+      "done": 197,
+      "cancel": 6,
       "overtime": 4,
       "arrived": 0,
       "ongoing": 10
     },
     {
-      "name": "全好佳超市(普洱店)",
-      "push": 150,
+      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
+      "push": 164,
       "done": 141,
-      "cancel": 3,
-      "overtime": 3,
-      "arrived": 0,
-      "ongoing": 6
+      "cancel": 4,
+      "overtime": 4,
+      "arrived": 6,
+      "ongoing": 19
     }
   ],
   "topCancel": [
     {
       "name": "小姐姐的花店(玫瑰花束.告白鲜花,生日礼物)",
-      "push": 15,
+      "push": 18,
       "done": 4,
-      "cancel": 10,
+      "cancel": 12,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 1
+      "ongoing": 2
     },
     {
-      "name": "蟹",
-      "push": 187,
-      "done": 160,
-      "cancel": 9,
-      "overtime": 2,
-      "arrived": 0,
-      "ongoing": 18
-    },
-    {
-      "name": "京东便利店",
-      "push": 13,
-      "done": 5,
-      "cancel": 8,
+      "name": "千枝鲜鲜花店",
+      "push": 14,
+      "done": 2,
+      "cancel": 12,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 0
+    },
+    {
+      "name": "蟹",
+      "push": 221,
+      "done": 195,
+      "cancel": 9,
+      "overtime": 4,
+      "arrived": 1,
+      "ongoing": 17
     }
   ],
   "topOngoing": [
     {
-      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
-      "push": 139,
-      "done": 100,
-      "cancel": 4,
-      "overtime": 2,
-      "arrived": 10,
-      "ongoing": 35
-    },
-    {
-      "name": "蟹",
-      "push": 187,
-      "done": 160,
-      "cancel": 9,
-      "overtime": 2,
-      "arrived": 0,
-      "ongoing": 18
+      "name": "叙围(普洱店)",
+      "push": 156,
+      "done": 132,
+      "cancel": 0,
+      "overtime": 4,
+      "arrived": 4,
+      "ongoing": 24
     },
     {
       "name": "只投螺碗柳州螺蛳粉",
-      "push": 130,
-      "done": 114,
+      "push": 155,
+      "done": 133,
       "cancel": 1,
       "overtime": 3,
       "arrived": 0,
-      "ongoing": 15
+      "ongoing": 21
+    },
+    {
+      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
+      "push": 164,
+      "done": 141,
+      "cancel": 4,
+      "overtime": 4,
+      "arrived": 6,
+      "ongoing": 19
     }
   ],
-  "merchantCount": 1463,
-  "withDone": 1419,
+  "merchantCount": 1507,
+  "withDone": 1471,
   "cardMeals": 1,
-  "scheduleNode": "17:30",
+  "scheduleNode": "18:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261224173340.png",
+      "file": "top8_combined_20261224183319.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261224173340.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261224183319.png"
     }
   ]
 }
