@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-24 15:32:47",
-  "dydTime": "2026-12-24 15:32:47",
-  "cdydTime": "2026-12-24 15:30:06",
-  "buildTime": "2026-12-24 15:32:48",
+  "dataTime": "2026-12-24 17:33:39",
+  "dydTime": "2026-12-24 17:33:39",
+  "cdydTime": "2026-12-24 17:30:15",
+  "buildTime": "2026-12-24 17:33:40",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-24 今日",
-  "rows": 13649,
-  "fullCount": 13649,
-  "matchRate": 0.5908125137372702,
+  "rows": 17310,
+  "fullCount": 17310,
+  "matchRate": 0.48717504332755635,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 13649,
-    "done": 12796,
-    "cancel": 235,
-    "overtime": 231,
-    "arrived": 33,
-    "create": 141,
-    "ongoing": 618
+    "push": 17310,
+    "done": 15650,
+    "cancel": 300,
+    "overtime": 204,
+    "arrived": 78,
+    "create": 126,
+    "ongoing": 1360
   },
   "topOvertime": [
     {
-      "name": "星马快送超市(普洱店)",
-      "push": 64,
-      "done": 57,
-      "cancel": 2,
-      "overtime": 6,
-      "arrived": 0,
-      "ongoing": 5
-    },
-    {
-      "name": "满意小吃(普洱学院店)",
-      "push": 28,
-      "done": 28,
-      "cancel": 0,
-      "overtime": 5,
-      "arrived": 0,
-      "ongoing": 0
-    },
-    {
-      "name": "优购哆超市(普洱店)",
-      "push": 176,
-      "done": 165,
-      "cancel": 3,
-      "overtime": 4,
-      "arrived": 3,
-      "ongoing": 8
-    }
-  ],
-  "topCancel": [
-    {
-      "name": "京东便利店",
-      "push": 12,
-      "done": 5,
-      "cancel": 7,
-      "overtime": 0,
-      "arrived": 0,
-      "ongoing": 0
-    },
-    {
-      "name": "小姐姐的花店(玫瑰花束.告白鲜花,生日礼物)",
-      "push": 12,
-      "done": 3,
-      "cancel": 7,
-      "overtime": 0,
-      "arrived": 0,
-      "ongoing": 2
-    },
-    {
-      "name": "蟹",
-      "push": 132,
-      "done": 114,
+      "name": "开心邻里(普洱店)",
+      "push": 191,
+      "done": 172,
       "cancel": 6,
-      "overtime": 2,
-      "arrived": 2,
-      "ongoing": 12
-    }
-  ],
-  "topOngoing": [
-    {
-      "name": "茶百道·现磨咖啡(阳光悦城店)",
-      "push": 83,
-      "done": 70,
-      "cancel": 0,
-      "overtime": 1,
+      "overtime": 4,
       "arrived": 0,
       "ongoing": 13
     },
     {
-      "name": "蟹",
+      "name": "厨禾喜酱／炒饭／盖饭(普洱本地好店)",
       "push": 132,
-      "done": 114,
-      "cancel": 6,
-      "overtime": 2,
-      "arrived": 2,
-      "ongoing": 12
+      "done": 120,
+      "cancel": 2,
+      "overtime": 4,
+      "arrived": 0,
+      "ongoing": 10
     },
     {
-      "name": "浅草风(普洱广场店)",
-      "push": 101,
-      "done": 91,
-      "cancel": 0,
+      "name": "全好佳超市(普洱店)",
+      "push": 150,
+      "done": 141,
+      "cancel": 3,
       "overtime": 3,
-      "arrived": 1,
-      "ongoing": 10
+      "arrived": 0,
+      "ongoing": 6
     }
   ],
-  "merchantCount": 1376,
-  "withDone": 1339,
-  "cardMeals": 0,
-  "scheduleNode": "15:30",
+  "topCancel": [
+    {
+      "name": "小姐姐的花店(玫瑰花束.告白鲜花,生日礼物)",
+      "push": 15,
+      "done": 4,
+      "cancel": 10,
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 1
+    },
+    {
+      "name": "蟹",
+      "push": 187,
+      "done": 160,
+      "cancel": 9,
+      "overtime": 2,
+      "arrived": 0,
+      "ongoing": 18
+    },
+    {
+      "name": "京东便利店",
+      "push": 13,
+      "done": 5,
+      "cancel": 8,
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 0
+    }
+  ],
+  "topOngoing": [
+    {
+      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
+      "push": 139,
+      "done": 100,
+      "cancel": 4,
+      "overtime": 2,
+      "arrived": 10,
+      "ongoing": 35
+    },
+    {
+      "name": "蟹",
+      "push": 187,
+      "done": 160,
+      "cancel": 9,
+      "overtime": 2,
+      "arrived": 0,
+      "ongoing": 18
+    },
+    {
+      "name": "只投螺碗柳州螺蛳粉",
+      "push": 130,
+      "done": 114,
+      "cancel": 1,
+      "overtime": 3,
+      "arrived": 0,
+      "ongoing": 15
+    }
+  ],
+  "merchantCount": 1463,
+  "withDone": 1419,
+  "cardMeals": 1,
+  "scheduleNode": "17:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261224153248.png",
+      "file": "top8_combined_20261224173340.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261224153248.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261224173340.png"
     }
   ]
 }
