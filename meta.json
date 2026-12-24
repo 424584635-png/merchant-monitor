@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-24 10:33:23",
-  "dydTime": "2026-12-24 10:33:23",
-  "cdydTime": "2026-12-24 10:30:08",
-  "buildTime": "2026-12-24 10:33:23",
+  "dataTime": "2026-12-24 11:33:25",
+  "dydTime": "2026-12-24 11:33:25",
+  "cdydTime": "2026-12-24 11:30:09",
+  "buildTime": "2026-12-24 11:33:25",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-24 今日",
-  "rows": 3567,
-  "fullCount": 3567,
-  "matchRate": 0.32576394729464536,
+  "rows": 6249,
+  "fullCount": 6249,
+  "matchRate": 0.4448711793887022,
   "lines": [
     "大网",
     "全城送",
@@ -23,41 +23,41 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 3567,
-    "done": 2885,
-    "cancel": 77,
-    "overtime": 9,
-    "arrived": 35,
-    "create": 183,
-    "ongoing": 605
+    "push": 6249,
+    "done": 4317,
+    "cancel": 119,
+    "overtime": 28,
+    "arrived": 131,
+    "create": 151,
+    "ongoing": 1813
   },
   "topOvertime": [
     {
       "name": "全好佳超市(普洱店)",
-      "push": 56,
-      "done": 53,
+      "push": 68,
+      "done": 62,
       "cancel": 0,
-      "overtime": 1,
-      "arrived": 1,
-      "ongoing": 3
+      "overtime": 2,
+      "arrived": 3,
+      "ongoing": 6
     },
     {
-      "name": "桃树平掌coffee（美式拿铁三明治）",
-      "push": 39,
-      "done": 34,
-      "cancel": 0,
-      "overtime": 1,
-      "arrived": 0,
-      "ongoing": 5
-    },
-    {
-      "name": "惠邻百佳超市(普洱店)",
-      "push": 28,
-      "done": 26,
+      "name": "福苑老街牛肉米干(人民路老店)",
+      "push": 127,
+      "done": 102,
       "cancel": 1,
       "overtime": 1,
       "arrived": 0,
-      "ongoing": 1
+      "ongoing": 24
+    },
+    {
+      "name": "优购哆超市(普洱店)",
+      "push": 106,
+      "done": 100,
+      "cancel": 1,
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 5
     }
   ],
   "topCancel": [
@@ -71,64 +71,64 @@
       "ongoing": 0
     },
     {
-      "name": "全有便利店（鼎城国际店）",
-      "push": 6,
-      "done": 3,
+      "name": "蟹",
+      "push": 45,
+      "done": 36,
       "cancel": 3,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 0
+      "ongoing": 6
     },
     {
-      "name": "小姐姐的花店(玫瑰花束.告白鲜花,生日礼物)",
-      "push": 4,
-      "done": 0,
+      "name": "拾惠客24H超市(普洱市普洱大道店)",
+      "push": 28,
+      "done": 22,
       "cancel": 3,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 1
+      "ongoing": 3
     }
   ],
   "topOngoing": [
     {
+      "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
+      "push": 44,
+      "done": 16,
+      "cancel": 1,
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 27
+    },
+    {
+      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
+      "push": 37,
+      "done": 11,
+      "cancel": 0,
+      "overtime": 0,
+      "arrived": 13,
+      "ongoing": 26
+    },
+    {
       "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 85,
-      "done": 75,
-      "cancel": 0,
-      "overtime": 0,
+      "push": 127,
+      "done": 102,
+      "cancel": 1,
+      "overtime": 1,
       "arrived": 0,
-      "ongoing": 10
-    },
-    {
-      "name": "开心邻里(普洱店)",
-      "push": 49,
-      "done": 39,
-      "cancel": 0,
-      "overtime": 0,
-      "arrived": 4,
-      "ongoing": 10
-    },
-    {
-      "name": "版纳人家米线（普院东区食堂店）",
-      "push": 10,
-      "done": 0,
-      "cancel": 0,
-      "overtime": 0,
-      "arrived": 0,
-      "ongoing": 10
+      "ongoing": 24
     }
   ],
-  "merchantCount": 743,
-  "withDone": 560,
-  "cardMeals": 0,
-  "scheduleNode": "10:30",
+  "merchantCount": 1042,
+  "withDone": 855,
+  "cardMeals": 3,
+  "scheduleNode": "11:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261224103323.png",
+      "file": "top8_combined_20261224113325.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261224103323.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261224113325.png"
     }
   ]
 }
