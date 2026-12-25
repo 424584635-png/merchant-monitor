@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-25 10:34:47",
-  "dydTime": "2026-12-25 10:34:47",
-  "cdydTime": "2026-12-25 10:31:05",
-  "buildTime": "2026-12-25 10:34:47",
+  "dataTime": "2026-12-25 11:33:07",
+  "dydTime": "2026-12-25 11:33:07",
+  "cdydTime": "2026-12-25 11:30:06",
+  "buildTime": "2026-12-25 11:33:07",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-25 今日",
-  "rows": 3524,
-  "fullCount": 3524,
-  "matchRate": 0.30675368898978433,
+  "rows": 6223,
+  "fullCount": 6223,
+  "matchRate": 0.37682789651293586,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 3524,
-    "done": 2888,
-    "cancel": 97,
-    "overtime": 9,
-    "arrived": 45,
-    "create": 139,
-    "ongoing": 539
+    "push": 6223,
+    "done": 4336,
+    "cancel": 141,
+    "overtime": 18,
+    "arrived": 124,
+    "create": 157,
+    "ongoing": 1746
   },
   "topOvertime": [
     {
       "name": "开心邻里(普洱店)",
-      "push": 64,
-      "done": 56,
-      "cancel": 4,
+      "push": 87,
+      "done": 72,
+      "cancel": 7,
       "overtime": 1,
       "arrived": 2,
-      "ongoing": 4
+      "ongoing": 8
     },
     {
-      "name": "全好佳超市(普洱店)",
-      "push": 31,
-      "done": 29,
-      "cancel": 2,
-      "overtime": 1,
-      "arrived": 0,
-      "ongoing": 0
-    },
-    {
-      "name": "朱小小螺蛳粉(普洱店)",
-      "push": 27,
-      "done": 26,
+      "name": "重庆小面(思茅总店)",
+      "push": 43,
+      "done": 40,
       "cancel": 0,
       "overtime": 1,
       "arrived": 0,
-      "ongoing": 1
+      "ongoing": 3
+    },
+    {
+      "name": "全好佳超市(普洱店)",
+      "push": 36,
+      "done": 32,
+      "cancel": 2,
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 2
     }
   ],
   "topCancel": [
     {
       "name": "开心邻里(普洱店)",
-      "push": 64,
-      "done": 56,
-      "cancel": 4,
+      "push": 87,
+      "done": 72,
+      "cancel": 7,
       "overtime": 1,
       "arrived": 2,
-      "ongoing": 4
+      "ongoing": 8
     },
     {
       "name": "未匹配(47640658)",
-      "push": 9,
-      "done": 5,
-      "cancel": 4,
+      "push": 12,
+      "done": 7,
+      "cancel": 5,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 0
     },
     {
-      "name": "星马快送超市(普洱店)",
-      "push": 31,
-      "done": 25,
+      "name": "快邻达超市(普洱店)",
+      "push": 84,
+      "done": 75,
       "cancel": 3,
       "overtime": 0,
-      "arrived": 0,
-      "ongoing": 3
+      "arrived": 1,
+      "ongoing": 6
     }
   ],
   "topOngoing": [
     {
-      "name": "滇禾轻食·中式健康餐(普洱店)",
-      "push": 10,
-      "done": 0,
-      "cancel": 0,
+      "name": "普洱学院二食堂（清真）",
+      "push": 37,
+      "done": 4,
+      "cancel": 1,
       "overtime": 0,
-      "arrived": 5,
-      "ongoing": 10
+      "arrived": 0,
+      "ongoing": 32
     },
     {
-      "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 89,
-      "done": 81,
-      "cancel": 0,
-      "overtime": 0,
-      "arrived": 1,
-      "ongoing": 8
-    },
-    {
-      "name": "叙围(普洱店)",
-      "push": 11,
-      "done": 3,
+      "name": "康师傅现炒中式快餐(普洱学院西区食堂二楼店)",
+      "push": 33,
+      "done": 8,
       "cancel": 0,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 8
+      "ongoing": 25
+    },
+    {
+      "name": "福苑老街牛肉米干(人民路老店)",
+      "push": 134,
+      "done": 112,
+      "cancel": 0,
+      "overtime": 0,
+      "arrived": 2,
+      "ongoing": 22
     }
   ],
-  "merchantCount": 739,
-  "withDone": 575,
-  "cardMeals": 1,
-  "scheduleNode": "10:30",
+  "merchantCount": 1034,
+  "withDone": 849,
+  "cardMeals": 3,
+  "scheduleNode": "11:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261225103447.png",
+      "file": "top8_combined_20261225113307.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261225103447.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261225113307.png"
     }
   ]
 }
