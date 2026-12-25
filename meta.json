@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-24 23:32:39",
-  "dydTime": "2026-12-24 23:32:39",
-  "cdydTime": "2026-12-24 23:30:10",
-  "buildTime": "2026-12-24 23:32:40",
+  "dataTime": "2026-12-25 10:34:47",
+  "dydTime": "2026-12-25 10:34:47",
+  "cdydTime": "2026-12-25 10:31:05",
+  "buildTime": "2026-12-25 10:34:47",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
-  "scope": "2026-12-24 今日",
-  "rows": 28134,
-  "fullCount": 28134,
-  "matchRate": 0.34246818795763134,
+  "scope": "2026-12-25 今日",
+  "rows": 3524,
+  "fullCount": 3524,
+  "matchRate": 0.30675368898978433,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 28134,
-    "done": 27086,
-    "cancel": 529,
-    "overtime": 310,
-    "arrived": 38,
-    "create": 57,
-    "ongoing": 519
+    "push": 3524,
+    "done": 2888,
+    "cancel": 97,
+    "overtime": 9,
+    "arrived": 45,
+    "create": 139,
+    "ongoing": 539
   },
   "topOvertime": [
     {
-      "name": "优购哆超市(普洱店)",
-      "push": 347,
-      "done": 334,
-      "cancel": 6,
-      "overtime": 8,
-      "arrived": 0,
-      "ongoing": 7
-    },
-    {
-      "name": "快邻达超市(普洱店)",
-      "push": 392,
-      "done": 376,
-      "cancel": 7,
-      "overtime": 7,
-      "arrived": 0,
-      "ongoing": 9
-    },
-    {
-      "name": "蟹",
-      "push": 307,
-      "done": 292,
-      "cancel": 11,
-      "overtime": 7,
-      "arrived": 0,
+      "name": "开心邻里(普洱店)",
+      "push": 64,
+      "done": 56,
+      "cancel": 4,
+      "overtime": 1,
+      "arrived": 2,
       "ongoing": 4
+    },
+    {
+      "name": "全好佳超市(普洱店)",
+      "push": 31,
+      "done": 29,
+      "cancel": 2,
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 0
+    },
+    {
+      "name": "朱小小螺蛳粉(普洱店)",
+      "push": 27,
+      "done": 26,
+      "cancel": 0,
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 1
     }
   ],
   "topCancel": [
     {
-      "name": "京东便利店",
-      "push": 29,
-      "done": 13,
-      "cancel": 16,
-      "overtime": 2,
-      "arrived": 0,
-      "ongoing": 0
+      "name": "开心邻里(普洱店)",
+      "push": 64,
+      "done": 56,
+      "cancel": 4,
+      "overtime": 1,
+      "arrived": 2,
+      "ongoing": 4
     },
     {
-      "name": "千枝鲜鲜花店",
-      "push": 24,
-      "done": 10,
-      "cancel": 14,
+      "name": "未匹配(47640658)",
+      "push": 9,
+      "done": 5,
+      "cancel": 4,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 0
     },
     {
-      "name": "小姐姐的花店(玫瑰花束.告白鲜花,生日礼物)",
-      "push": 20,
-      "done": 8,
-      "cancel": 12,
+      "name": "星马快送超市(普洱店)",
+      "push": 31,
+      "done": 25,
+      "cancel": 3,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 0
+      "ongoing": 3
     }
   ],
   "topOngoing": [
     {
-      "name": "茶百道·现磨咖啡(阳光悦城店)",
-      "push": 215,
-      "done": 201,
-      "cancel": 1,
-      "overtime": 2,
+      "name": "滇禾轻食·中式健康餐(普洱店)",
+      "push": 10,
+      "done": 0,
+      "cancel": 0,
+      "overtime": 0,
       "arrived": 5,
-      "ongoing": 13
-    },
-    {
-      "name": "米米家(悦城时光里店)",
-      "push": 208,
-      "done": 192,
-      "cancel": 4,
-      "overtime": 4,
-      "arrived": 0,
-      "ongoing": 12
-    },
-    {
-      "name": "只投螺碗柳州螺蛳粉",
-      "push": 256,
-      "done": 243,
-      "cancel": 3,
-      "overtime": 2,
-      "arrived": 0,
       "ongoing": 10
+    },
+    {
+      "name": "福苑老街牛肉米干(人民路老店)",
+      "push": 89,
+      "done": 81,
+      "cancel": 0,
+      "overtime": 0,
+      "arrived": 1,
+      "ongoing": 8
+    },
+    {
+      "name": "叙围(普洱店)",
+      "push": 11,
+      "done": 3,
+      "cancel": 0,
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 8
     }
   ],
-  "merchantCount": 1671,
-  "withDone": 1634,
+  "merchantCount": 739,
+  "withDone": 575,
   "cardMeals": 1,
-  "scheduleNode": "23:30",
+  "scheduleNode": "10:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261224233240.png",
+      "file": "top8_combined_20261225103447.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261224233240.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261225103447.png"
     }
   ]
 }
