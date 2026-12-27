@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-27 12:03:17",
-  "dydTime": "2026-12-27 12:03:17",
-  "cdydTime": "2026-12-27 12:00:11",
-  "buildTime": "2026-12-27 12:03:17",
+  "dataTime": "2026-12-27 13:32:59",
+  "dydTime": "2026-12-27 13:32:59",
+  "cdydTime": "2026-12-27 13:30:11",
+  "buildTime": "2026-12-27 13:33:00",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-27 今日",
-  "rows": 9611,
-  "fullCount": 9611,
-  "matchRate": 0.3996462386848403,
+  "rows": 14298,
+  "fullCount": 14298,
+  "matchRate": 0.5600783326339348,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 9611,
-    "done": 7078,
-    "cancel": 164,
-    "overtime": 84,
-    "arrived": 161,
-    "create": 105,
-    "ongoing": 2369
+    "push": 14298,
+    "done": 12604,
+    "cancel": 247,
+    "overtime": 295,
+    "arrived": 77,
+    "create": 120,
+    "ongoing": 1447
   },
   "topOvertime": [
     {
-      "name": "桃树平掌coffee（美式拿铁三明治）",
-      "push": 51,
-      "done": 44,
-      "cancel": 0,
-      "overtime": 3,
+      "name": "版纳人家米线（普院东区食堂店）",
+      "push": 90,
+      "done": 86,
+      "cancel": 1,
+      "overtime": 8,
       "arrived": 0,
-      "ongoing": 7
+      "ongoing": 3
     },
     {
-      "name": "淘宝便利店(普洱店)",
-      "push": 78,
-      "done": 73,
-      "cancel": 0,
-      "overtime": 2,
+      "name": "福苑老街牛肉米干(人民路老店)",
+      "push": 332,
+      "done": 313,
+      "cancel": 1,
+      "overtime": 5,
       "arrived": 0,
-      "ongoing": 5
+      "ongoing": 18
     },
     {
-      "name": "朱小小螺蛳粉(普洱店)",
-      "push": 73,
-      "done": 59,
-      "cancel": 0,
-      "overtime": 2,
-      "arrived": 0,
-      "ongoing": 14
+      "name": "邓超",
+      "push": 77,
+      "done": 58,
+      "cancel": 7,
+      "overtime": 4,
+      "arrived": 2,
+      "ongoing": 12
     }
   ],
   "topCancel": [
     {
-      "name": "小山坡小锅米线盖饭(大荒地店)",
-      "push": 14,
-      "done": 7,
-      "cancel": 5,
-      "overtime": 0,
+      "name": "开心邻里(普洱店)",
+      "push": 132,
+      "done": 110,
+      "cancel": 7,
+      "overtime": 1,
       "arrived": 0,
-      "ongoing": 2
-    },
-    {
-      "name": "京东便利店",
-      "push": 10,
-      "done": 5,
-      "cancel": 5,
-      "overtime": 0,
-      "arrived": 0,
-      "ongoing": 0
+      "ongoing": 15
     },
     {
       "name": "邓超",
-      "push": 46,
-      "done": 39,
-      "cancel": 3,
-      "overtime": 2,
+      "push": 77,
+      "done": 58,
+      "cancel": 7,
+      "overtime": 4,
+      "arrived": 2,
+      "ongoing": 12
+    },
+    {
+      "name": "小山坡小锅米线盖饭(大荒地店)",
+      "push": 22,
+      "done": 15,
+      "cancel": 6,
+      "overtime": 0,
       "arrived": 0,
-      "ongoing": 4
+      "ongoing": 1
     }
   ],
   "topOngoing": [
     {
-      "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 247,
-      "done": 202,
+      "name": "叙围(普洱店)",
+      "push": 127,
+      "done": 101,
       "cancel": 1,
-      "overtime": 0,
-      "arrived": 2,
-      "ongoing": 44
-    },
-    {
-      "name": "版纳人家米线（普院东区食堂店）",
-      "push": 63,
-      "done": 28,
-      "cancel": 0,
-      "overtime": 2,
+      "overtime": 1,
       "arrived": 0,
-      "ongoing": 35
+      "ongoing": 25
     },
     {
-      "name": "厨禾喜酱／炒饭／盖饭(普洱本地好店)",
-      "push": 54,
-      "done": 20,
+      "name": "沃尔玛(林源路店)",
+      "push": 117,
+      "done": 92,
       "cancel": 0,
       "overtime": 0,
-      "arrived": 10,
-      "ongoing": 34
+      "arrived": 9,
+      "ongoing": 25
+    },
+    {
+      "name": "只投螺碗柳州螺蛳粉",
+      "push": 116,
+      "done": 92,
+      "cancel": 1,
+      "overtime": 3,
+      "arrived": 4,
+      "ongoing": 23
     }
   ],
-  "merchantCount": 1174,
-  "withDone": 1038,
-  "cardMeals": 7,
-  "scheduleNode": "12:00",
+  "merchantCount": 1321,
+  "withDone": 1263,
+  "cardMeals": 1,
+  "scheduleNode": "13:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261227120317.png",
+      "file": "top8_combined_20261227133300.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261227120317.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261227133300.png"
     }
   ]
 }
