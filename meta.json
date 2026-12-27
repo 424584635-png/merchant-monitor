@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-27 20:32:32",
-  "dydTime": "2026-12-27 20:32:32",
-  "cdydTime": "2026-12-27 20:30:10",
-  "buildTime": "2026-12-27 20:32:33",
+  "dataTime": "2026-12-27 21:03:10",
+  "dydTime": "2026-12-27 21:03:10",
+  "cdydTime": "2026-12-27 21:00:10",
+  "buildTime": "2026-12-27 21:03:11",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-27 今日",
-  "rows": 31163,
-  "fullCount": 31163,
-  "matchRate": 0.32506498090684466,
+  "rows": 31961,
+  "fullCount": 31961,
+  "matchRate": 0.3061543756453177,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 31163,
-    "done": 29509,
-    "cancel": 605,
-    "overtime": 422,
-    "arrived": 71,
-    "create": 91,
-    "ongoing": 1049
+    "push": 31961,
+    "done": 30465,
+    "cancel": 629,
+    "overtime": 411,
+    "arrived": 62,
+    "create": 83,
+    "ongoing": 867
   },
   "topOvertime": [
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 356,
-      "done": 335,
-      "cancel": 4,
-      "overtime": 9,
-      "arrived": 0,
-      "ongoing": 17
-    },
-    {
       "name": "跳脚米线",
-      "push": 95,
-      "done": 91,
-      "cancel": 0,
+      "push": 96,
+      "done": 95,
+      "cancel": 1,
       "overtime": 9,
-      "arrived": 0,
-      "ongoing": 4
-    },
-    {
-      "name": "叙围(普洱店)",
-      "push": 292,
-      "done": 285,
-      "cancel": 7,
-      "overtime": 7,
       "arrived": 0,
       "ongoing": 0
+    },
+    {
+      "name": "快邻达超市(普洱店)",
+      "push": 376,
+      "done": 351,
+      "cancel": 6,
+      "overtime": 8,
+      "arrived": 3,
+      "ongoing": 19
+    },
+    {
+      "name": "邓超",
+      "push": 279,
+      "done": 240,
+      "cancel": 28,
+      "overtime": 8,
+      "arrived": 0,
+      "ongoing": 11
     }
   ],
   "topCancel": [
     {
       "name": "邓超",
-      "push": 268,
-      "done": 225,
-      "cancel": 26,
-      "overtime": 5,
-      "arrived": 1,
-      "ongoing": 17
+      "push": 279,
+      "done": 240,
+      "cancel": 28,
+      "overtime": 8,
+      "arrived": 0,
+      "ongoing": 11
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 309,
-      "done": 282,
+      "push": 327,
+      "done": 292,
       "cancel": 14,
-      "overtime": 3,
-      "arrived": 0,
-      "ongoing": 13
+      "overtime": 6,
+      "arrived": 1,
+      "ongoing": 21
     },
     {
       "name": "京东便利店",
-      "push": 32,
-      "done": 18,
-      "cancel": 12,
-      "overtime": 0,
+      "push": 35,
+      "done": 20,
+      "cancel": 13,
+      "overtime": 1,
       "arrived": 0,
       "ongoing": 2
     }
   ],
   "topOngoing": [
     {
-      "name": "沃尔玛(林源路店)",
-      "push": 299,
-      "done": 276,
-      "cancel": 5,
-      "overtime": 0,
-      "arrived": 7,
-      "ongoing": 18
+      "name": "开心邻里(普洱店)",
+      "push": 327,
+      "done": 292,
+      "cancel": 14,
+      "overtime": 6,
+      "arrived": 1,
+      "ongoing": 21
     },
     {
       "name": "快邻达超市(普洱店)",
-      "push": 356,
-      "done": 335,
-      "cancel": 4,
-      "overtime": 9,
-      "arrived": 0,
-      "ongoing": 17
+      "push": 376,
+      "done": 351,
+      "cancel": 6,
+      "overtime": 8,
+      "arrived": 3,
+      "ongoing": 19
     },
     {
-      "name": "邓超",
-      "push": 268,
-      "done": 225,
-      "cancel": 26,
-      "overtime": 5,
-      "arrived": 1,
-      "ongoing": 17
+      "name": "优购哆超市(普洱店)",
+      "push": 333,
+      "done": 313,
+      "cancel": 6,
+      "overtime": 6,
+      "arrived": 0,
+      "ongoing": 14
     }
   ],
-  "merchantCount": 1652,
-  "withDone": 1590,
-  "cardMeals": 1,
-  "scheduleNode": "20:30",
+  "merchantCount": 1669,
+  "withDone": 1615,
+  "cardMeals": 0,
+  "scheduleNode": "21:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261227203233.png",
+      "file": "top8_combined_20261227210311.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261227203233.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261227210311.png"
     }
   ]
 }
