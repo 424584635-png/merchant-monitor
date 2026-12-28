@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-28 21:02:41",
-  "dydTime": "2026-12-28 21:02:41",
-  "cdydTime": "2026-12-28 21:00:11",
-  "buildTime": "2026-12-28 21:02:42",
+  "dataTime": "2026-12-28 22:03:11",
+  "dydTime": "2026-12-28 22:03:11",
+  "cdydTime": "2026-12-28 22:00:13",
+  "buildTime": "2026-12-28 22:03:14",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-28 今日",
-  "rows": 23854,
-  "fullCount": 23854,
-  "matchRate": 0.3800620441016182,
+  "rows": 25274,
+  "fullCount": 25274,
+  "matchRate": 0.3628630212866978,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 23854,
-    "done": 22806,
-    "cancel": 375,
-    "overtime": 236,
-    "arrived": 67,
-    "create": 55,
-    "ongoing": 673
+    "push": 25274,
+    "done": 24181,
+    "cancel": 404,
+    "overtime": 283,
+    "arrived": 47,
+    "create": 51,
+    "ongoing": 689
   },
   "topOvertime": [
+    {
+      "name": "七里香•黄焖鸡米饭（普洱店）",
+      "push": 140,
+      "done": 135,
+      "cancel": 0,
+      "overtime": 6,
+      "arrived": 0,
+      "ongoing": 5
+    },
     {
       "name": "叙围(普洱店)",
       "push": 223,
       "done": 220,
       "cancel": 3,
-      "overtime": 6,
-      "arrived": 0,
-      "ongoing": 0
-    },
-    {
-      "name": "食库里·轻食健康餐",
-      "push": 94,
-      "done": 92,
-      "cancel": 2,
       "overtime": 5,
       "arrived": 0,
       "ongoing": 0
     },
     {
-      "name": "淘宝便利店(普洱店)",
-      "push": 249,
-      "done": 235,
-      "cancel": 9,
+      "name": "全好佳超市(普洱店)",
+      "push": 187,
+      "done": 173,
+      "cancel": 5,
       "overtime": 4,
-      "arrived": 0,
-      "ongoing": 5
+      "arrived": 1,
+      "ongoing": 9
     }
   ],
   "topCancel": [
     {
       "name": "鑫月",
-      "push": 219,
-      "done": 200,
-      "cancel": 16,
-      "overtime": 1,
+      "push": 231,
+      "done": 211,
+      "cancel": 17,
+      "overtime": 3,
       "arrived": 1,
       "ongoing": 3
     },
     {
       "name": "京东便利店",
-      "push": 18,
+      "push": 19,
       "done": 6,
-      "cancel": 12,
+      "cancel": 13,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 0
     },
     {
       "name": "淘宝便利店(普洱店)",
-      "push": 249,
-      "done": 235,
-      "cancel": 9,
-      "overtime": 4,
+      "push": 278,
+      "done": 257,
+      "cancel": 11,
+      "overtime": 3,
       "arrived": 0,
-      "ongoing": 5
+      "ongoing": 10
     }
   ],
   "topOngoing": [
     {
+      "name": "只投螺碗柳州螺蛳粉",
+      "push": 179,
+      "done": 161,
+      "cancel": 2,
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 16
+    },
+    {
       "name": "快邻达超市(普洱店)",
-      "push": 289,
-      "done": 270,
+      "push": 326,
+      "done": 306,
       "cancel": 5,
-      "overtime": 1,
+      "overtime": 3,
+      "arrived": 0,
+      "ongoing": 15
+    },
+    {
+      "name": "开心邻里(普洱店)",
+      "push": 316,
+      "done": 299,
+      "cancel": 3,
+      "overtime": 3,
       "arrived": 0,
       "ongoing": 14
-    },
-    {
-      "name": "浅草风(普洱广场店)",
-      "push": 249,
-      "done": 236,
-      "cancel": 0,
-      "overtime": 2,
-      "arrived": 3,
-      "ongoing": 13
-    },
-    {
-      "name": "沃尔玛(林源路店)",
-      "push": 169,
-      "done": 156,
-      "cancel": 1,
-      "overtime": 0,
-      "arrived": 2,
-      "ongoing": 12
     }
   ],
-  "merchantCount": 1560,
-  "withDone": 1514,
-  "cardMeals": 0,
-  "scheduleNode": "21:00",
+  "merchantCount": 1602,
+  "withDone": 1553,
+  "cardMeals": 1,
+  "scheduleNode": "22:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261228210242.png",
+      "file": "top8_combined_20261228220314.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261228210242.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261228220314.png"
     }
   ]
 }
