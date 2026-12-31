@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-01 00:54:23",
-  "dydTime": "2027-01-01 00:54:23",
-  "cdydTime": "2027-01-01 00:52:22",
-  "buildTime": "2027-01-01 00:54:24",
+  "dataTime": "2027-01-01 01:04:36",
+  "dydTime": "2027-01-01 01:04:36",
+  "cdydTime": "2027-01-01 01:02:22",
+  "buildTime": "2027-01-01 01:04:37",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-01 今日",
-  "rows": 758,
-  "fullCount": 758,
-  "matchRate": 0.41424802110817943,
+  "rows": 931,
+  "fullCount": 931,
+  "matchRate": 0.39312567132116005,
   "lines": [
     "大网",
     "全城送",
@@ -19,23 +19,41 @@
     "经济保障"
   ],
   "options": [
-    "出餐后调度",
-    "普通模式"
+    "普通模式",
+    "出餐后调度"
   ],
   "global": {
-    "push": 758,
-    "done": 165,
-    "cancel": 39,
-    "overtime": 1,
-    "arrived": 59,
-    "create": 33,
-    "ongoing": 554
+    "push": 931,
+    "done": 284,
+    "cancel": 49,
+    "overtime": 5,
+    "arrived": 69,
+    "create": 43,
+    "ongoing": 598
   },
   "topOvertime": [
     {
-      "name": "德克士·汉堡炸鸡(雅侎汇店)",
-      "push": 4,
+      "name": "袁老奶米线(思澜碑店)",
+      "push": 9,
+      "done": 2,
+      "cancel": 0,
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 7
+    },
+    {
+      "name": "张记石屏包浆豆腐",
+      "push": 6,
       "done": 3,
+      "cancel": 0,
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 3
+    },
+    {
+      "name": "澜沧传统手工米干",
+      "push": 3,
+      "done": 2,
       "cancel": 0,
       "overtime": 1,
       "arrived": 0,
@@ -49,14 +67,14 @@
       "done": 0,
       "cancel": 9,
       "overtime": 0,
-      "arrived": 2,
+      "arrived": 0,
       "ongoing": 2
     },
     {
       "name": "京东便利店",
-      "push": 13,
-      "done": 3,
-      "cancel": 5,
+      "push": 19,
+      "done": 7,
+      "cancel": 7,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 5
@@ -74,43 +92,43 @@
   "topOngoing": [
     {
       "name": "茶百道·现磨咖啡(阳光悦城店)",
-      "push": 20,
+      "push": 22,
       "done": 0,
       "cancel": 0,
       "overtime": 0,
-      "arrived": 1,
-      "ongoing": 20
+      "arrived": 0,
+      "ongoing": 22
     },
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 22,
-      "done": 4,
+      "name": "优购哆超市(普洱店)",
+      "push": 29,
+      "done": 11,
       "cancel": 0,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 18
     },
     {
-      "name": "优购哆超市(普洱店)",
-      "push": 23,
+      "name": "老街小串串烧烤(茶马古镇店)",
+      "push": 22,
       "done": 6,
       "cancel": 0,
       "overtime": 0,
-      "arrived": 0,
-      "ongoing": 17
+      "arrived": 11,
+      "ongoing": 16
     }
   ],
-  "merchantCount": 210,
-  "withDone": 105,
+  "merchantCount": 233,
+  "withDone": 138,
   "cardMeals": 3,
   "scheduleNode": "23:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）+ 长时间未完成明细",
-      "file": "top8_combined_20270101005424.png",
+      "file": "top8_combined_20270101010437.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101005424.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101010437.png"
     }
   ]
 }
