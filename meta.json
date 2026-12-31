@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-31 19:20:00",
-  "dydTime": "2026-12-31 19:20:00",
-  "cdydTime": "2026-12-31 19:17:09",
-  "buildTime": "2026-12-31 19:20:01",
+  "dataTime": "2026-12-31 19:29:41",
+  "dydTime": "2026-12-31 19:29:41",
+  "cdydTime": "2026-12-31 19:27:09",
+  "buildTime": "2026-12-31 19:29:42",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-31 今日",
-  "rows": 25039,
-  "fullCount": 25039,
-  "matchRate": 0.3615959103798075,
+  "rows": 25509,
+  "fullCount": 25509,
+  "matchRate": 0.3504253400760516,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 25039,
-    "done": 22942,
-    "cancel": 507,
-    "overtime": 261,
-    "arrived": 147,
-    "create": 156,
-    "ongoing": 1590
+    "push": 25509,
+    "done": 23459,
+    "cancel": 515,
+    "overtime": 246,
+    "arrived": 117,
+    "create": 150,
+    "ongoing": 1535
   },
   "topOvertime": [
     {
-      "name": "开心邻里(普洱店)",
-      "push": 347,
-      "done": 317,
-      "cancel": 14,
-      "overtime": 6,
-      "arrived": 1,
-      "ongoing": 16
-    },
-    {
       "name": "墨",
-      "push": 352,
-      "done": 295,
-      "cancel": 26,
-      "overtime": 5,
-      "arrived": 3,
-      "ongoing": 31
+      "push": 369,
+      "done": 303,
+      "cancel": 28,
+      "overtime": 8,
+      "arrived": 4,
+      "ongoing": 38
     },
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 335,
-      "done": 298,
-      "cancel": 7,
+      "name": "开心邻里(普洱店)",
+      "push": 354,
+      "done": 322,
+      "cancel": 14,
+      "overtime": 8,
+      "arrived": 1,
+      "ongoing": 18
+    },
+    {
+      "name": "浅草风(普洱广场店)",
+      "push": 292,
+      "done": 273,
+      "cancel": 1,
       "overtime": 4,
-      "arrived": 7,
-      "ongoing": 30
+      "arrived": 2,
+      "ongoing": 18
     }
   ],
   "topCancel": [
     {
       "name": "墨",
-      "push": 352,
-      "done": 295,
-      "cancel": 26,
-      "overtime": 5,
-      "arrived": 3,
-      "ongoing": 31
+      "push": 369,
+      "done": 303,
+      "cancel": 28,
+      "overtime": 8,
+      "arrived": 4,
+      "ongoing": 38
     },
     {
       "name": "京东便利店",
-      "push": 36,
+      "push": 40,
       "done": 15,
       "cancel": 16,
       "overtime": 0,
-      "arrived": 0,
-      "ongoing": 5
+      "arrived": 1,
+      "ongoing": 9
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 347,
-      "done": 317,
+      "push": 354,
+      "done": 322,
       "cancel": 14,
-      "overtime": 6,
+      "overtime": 8,
       "arrived": 1,
-      "ongoing": 16
+      "ongoing": 18
     }
   ],
   "topOngoing": [
     {
       "name": "墨",
-      "push": 352,
-      "done": 295,
-      "cancel": 26,
-      "overtime": 5,
-      "arrived": 3,
-      "ongoing": 31
+      "push": 369,
+      "done": 303,
+      "cancel": 28,
+      "overtime": 8,
+      "arrived": 4,
+      "ongoing": 38
     },
     {
       "name": "快邻达超市(普洱店)",
-      "push": 335,
-      "done": 298,
+      "push": 339,
+      "done": 308,
       "cancel": 7,
-      "overtime": 4,
-      "arrived": 7,
-      "ongoing": 30
+      "overtime": 3,
+      "arrived": 0,
+      "ongoing": 24
     },
     {
-      "name": "叙围(普洱店)",
-      "push": 239,
-      "done": 213,
-      "cancel": 1,
+      "name": "优购哆超市(普洱店)",
+      "push": 307,
+      "done": 275,
+      "cancel": 11,
       "overtime": 1,
-      "arrived": 4,
-      "ongoing": 25
+      "arrived": 1,
+      "ongoing": 21
     }
   ],
-  "merchantCount": 1644,
-  "withDone": 1574,
-  "cardMeals": 3,
+  "merchantCount": 1653,
+  "withDone": 1581,
+  "cardMeals": 2,
   "scheduleNode": "18:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261231192001.png",
+      "file": "top8_combined_20261231192942.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261231192001.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261231192942.png"
     }
   ]
 }
