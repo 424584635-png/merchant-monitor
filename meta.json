@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-01 06:54:42",
-  "dydTime": "2027-01-01 06:54:42",
-  "cdydTime": "2027-01-01 06:52:22",
-  "buildTime": "2027-01-01 06:54:43",
+  "dataTime": "2027-01-01 07:04:43",
+  "dydTime": "2027-01-01 07:04:43",
+  "cdydTime": "2027-01-01 07:02:22",
+  "buildTime": "2027-01-01 07:04:44",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-01 今日",
-  "rows": 2774,
-  "fullCount": 2774,
-  "matchRate": 0.5385724585436193,
+  "rows": 2799,
+  "fullCount": 2799,
+  "matchRate": 0.5805644873168989,
   "lines": [
     "大网",
     "全城送",
@@ -23,13 +23,13 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 2774,
-    "done": 2515,
-    "cancel": 120,
-    "overtime": 159,
+    "push": 2799,
+    "done": 2541,
+    "cancel": 121,
+    "overtime": 179,
     "arrived": 5,
-    "create": 73,
-    "ongoing": 139
+    "create": 69,
+    "ongoing": 137
   },
   "topOvertime": [
     {
@@ -37,27 +37,27 @@
       "push": 70,
       "done": 70,
       "cancel": 0,
-      "overtime": 7,
+      "overtime": 8,
       "arrived": 0,
       "ongoing": 0
     },
     {
       "name": "全好佳超市(普洱店)",
-      "push": 37,
+      "push": 38,
       "done": 36,
       "cancel": 1,
-      "overtime": 6,
+      "overtime": 7,
       "arrived": 0,
-      "ongoing": 0
+      "ongoing": 1
     },
     {
-      "name": "优购哆超市(普洱店)",
-      "push": 101,
-      "done": 95,
-      "cancel": 2,
-      "overtime": 5,
+      "name": "塔斯汀·中国汉堡(城南创基店)",
+      "push": 25,
+      "done": 25,
+      "cancel": 0,
+      "overtime": 7,
       "arrived": 0,
-      "ongoing": 4
+      "ongoing": 0
     }
   ],
   "topCancel": [
@@ -66,7 +66,7 @@
       "push": 27,
       "done": 17,
       "cancel": 10,
-      "overtime": 3,
+      "overtime": 4,
       "arrived": 0,
       "ongoing": 0
     },
@@ -84,51 +84,51 @@
       "push": 16,
       "done": 9,
       "cancel": 7,
-      "overtime": 2,
+      "overtime": 0,
       "arrived": 0,
       "ongoing": 0
     }
   ],
   "topOngoing": [
     {
-      "name": "优购哆超市(普洱店)",
-      "push": 101,
-      "done": 95,
-      "cancel": 2,
-      "overtime": 5,
-      "arrived": 0,
-      "ongoing": 4
-    },
-    {
       "name": "开心邻里(普洱店)",
-      "push": 45,
+      "push": 47,
       "done": 39,
       "cancel": 2,
       "overtime": 3,
       "arrived": 0,
-      "ongoing": 4
+      "ongoing": 6
     },
     {
-      "name": "星马快送超市(普洱店)",
-      "push": 22,
-      "done": 17,
-      "cancel": 1,
+      "name": "优购哆超市(普洱店)",
+      "push": 103,
+      "done": 96,
+      "cancel": 2,
+      "overtime": 5,
+      "arrived": 0,
+      "ongoing": 5
+    },
+    {
+      "name": "DQ·蛋糕·冰淇淋(普洱悦城时光购物公园店)",
+      "push": 4,
+      "done": 0,
+      "cancel": 0,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 4
     }
   ],
-  "merchantCount": 326,
-  "withDone": 276,
+  "merchantCount": 330,
+  "withDone": 280,
   "cardMeals": 0,
   "scheduleNode": "23:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）+ 长时间未完成明细",
-      "file": "top8_combined_20270101065443.png",
+      "file": "top8_combined_20270101070444.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101065443.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101070444.png"
     }
   ]
 }
