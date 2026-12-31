@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-31 12:49:53",
-  "dydTime": "2026-12-31 12:49:53",
-  "cdydTime": "2026-12-31 12:47:07",
-  "buildTime": "2026-12-31 12:49:53",
+  "dataTime": "2026-12-31 13:00:02",
+  "dydTime": "2026-12-31 13:00:02",
+  "cdydTime": "2026-12-31 12:57:07",
+  "buildTime": "2026-12-31 13:00:03",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-31 今日",
-  "rows": 10763,
-  "fullCount": 10763,
-  "matchRate": 0.32918331320263866,
+  "rows": 11138,
+  "fullCount": 11138,
+  "matchRate": 0.3657748249236847,
   "lines": [
     "大网",
     "全城送",
@@ -23,41 +23,41 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 10763,
-    "done": 9164,
-    "cancel": 217,
-    "overtime": 75,
-    "arrived": 97,
-    "create": 160,
-    "ongoing": 1382
+    "push": 11138,
+    "done": 9675,
+    "cancel": 225,
+    "overtime": 107,
+    "arrived": 85,
+    "create": 159,
+    "ongoing": 1238
   },
   "topOvertime": [
     {
       "name": "全好佳超市(普洱店)",
-      "push": 100,
-      "done": 90,
+      "push": 102,
+      "done": 93,
       "cancel": 3,
-      "overtime": 4,
+      "overtime": 5,
       "arrived": 1,
-      "ongoing": 7
+      "ongoing": 6
     },
     {
       "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 210,
-      "done": 194,
+      "push": 214,
+      "done": 202,
       "cancel": 1,
       "overtime": 3,
-      "arrived": 1,
-      "ongoing": 15
+      "arrived": 0,
+      "ongoing": 11
     },
     {
-      "name": "天生祥超市(一号店)",
-      "push": 49,
-      "done": 41,
-      "cancel": 3,
+      "name": "优购哆超市(普洱店)",
+      "push": 148,
+      "done": 131,
+      "cancel": 7,
       "overtime": 2,
       "arrived": 1,
-      "ongoing": 5
+      "ongoing": 10
     }
   ],
   "topCancel": [
@@ -71,64 +71,64 @@
       "ongoing": 1
     },
     {
-      "name": "优购哆超市(普洱店)",
-      "push": 146,
-      "done": 124,
-      "cancel": 7,
-      "overtime": 0,
-      "arrived": 0,
-      "ongoing": 15
+      "name": "墨",
+      "push": 100,
+      "done": 82,
+      "cancel": 8,
+      "overtime": 1,
+      "arrived": 1,
+      "ongoing": 10
     },
     {
-      "name": "墨",
-      "push": 93,
-      "done": 77,
+      "name": "优购哆超市(普洱店)",
+      "push": 148,
+      "done": 131,
       "cancel": 7,
-      "overtime": 1,
-      "arrived": 0,
-      "ongoing": 9
+      "overtime": 2,
+      "arrived": 1,
+      "ongoing": 10
     }
   ],
   "topOngoing": [
     {
       "name": "浅草风(普洱广场店)",
-      "push": 75,
-      "done": 55,
+      "push": 78,
+      "done": 58,
       "cancel": 0,
-      "overtime": 1,
-      "arrived": 3,
+      "overtime": 2,
+      "arrived": 2,
       "ongoing": 20
     },
     {
-      "name": "开心邻里(普洱店)",
-      "push": 117,
-      "done": 96,
-      "cancel": 5,
-      "overtime": 1,
-      "arrived": 1,
+      "name": "叙围(普洱店)",
+      "push": 98,
+      "done": 81,
+      "cancel": 1,
+      "overtime": 0,
+      "arrived": 0,
       "ongoing": 16
     },
     {
-      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
-      "push": 72,
-      "done": 55,
-      "cancel": 1,
-      "overtime": 0,
-      "arrived": 5,
-      "ongoing": 16
+      "name": "只投螺碗柳州螺蛳粉",
+      "push": 60,
+      "done": 45,
+      "cancel": 0,
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 15
     }
   ],
-  "merchantCount": 1282,
-  "withDone": 1183,
-  "cardMeals": 1,
+  "merchantCount": 1291,
+  "withDone": 1213,
+  "cardMeals": 0,
   "scheduleNode": "12:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261231124953.png",
+      "file": "top8_combined_20261231130003.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261231124953.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261231130003.png"
     }
   ]
 }
