@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-01 03:54:22",
-  "dydTime": "2027-01-01 03:54:22",
-  "cdydTime": "2027-01-01 03:52:23",
-  "buildTime": "2027-01-01 03:54:22",
+  "dataTime": "2027-01-01 04:04:26",
+  "dydTime": "2027-01-01 04:04:26",
+  "cdydTime": "2027-01-01 04:02:23",
+  "buildTime": "2027-01-01 04:04:26",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-01 今日",
-  "rows": 2307,
-  "fullCount": 2307,
-  "matchRate": 0.4694408322496749,
+  "rows": 2349,
+  "fullCount": 2349,
+  "matchRate": 0.5483184333759047,
   "lines": [
     "大网",
     "全城送",
@@ -23,41 +23,41 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 2307,
-    "done": 2006,
-    "cancel": 109,
-    "overtime": 126,
-    "arrived": 14,
-    "create": 70,
-    "ongoing": 192
+    "push": 2349,
+    "done": 2053,
+    "cancel": 111,
+    "overtime": 147,
+    "arrived": 11,
+    "create": 69,
+    "ongoing": 185
   },
   "topOvertime": [
     {
       "name": "书亦烧仙草(悦城时光里店)",
-      "push": 63,
-      "done": 61,
+      "push": 64,
+      "done": 62,
       "cancel": 0,
-      "overtime": 5,
+      "overtime": 7,
       "arrived": 0,
       "ongoing": 2
+    },
+    {
+      "name": "快邻达超市(普洱店)",
+      "push": 65,
+      "done": 60,
+      "cancel": 1,
+      "overtime": 6,
+      "arrived": 0,
+      "ongoing": 4
     },
     {
       "name": "古茗(普洱悦城时光里店)",
       "push": 40,
       "done": 38,
       "cancel": 0,
-      "overtime": 4,
+      "overtime": 5,
       "arrived": 0,
       "ongoing": 2
-    },
-    {
-      "name": "傣味鱼·柠檬江鳅",
-      "push": 11,
-      "done": 11,
-      "cancel": 0,
-      "overtime": 4,
-      "arrived": 0,
-      "ongoing": 0
     }
   ],
   "topCancel": [
@@ -91,44 +91,44 @@
   ],
   "topOngoing": [
     {
-      "name": "华莱士·全鸡汉堡(普洱悦城店)",
-      "push": 56,
-      "done": 41,
-      "cancel": 2,
+      "name": "塔斯汀·中国汉堡(悦城时光里店)",
+      "push": 27,
+      "done": 18,
+      "cancel": 0,
       "overtime": 3,
-      "arrived": 1,
-      "ongoing": 13
+      "arrived": 0,
+      "ongoing": 9
     },
     {
-      "name": "HOOTGIRL韩式炸鸡·火鸡面(普洱店)",
-      "push": 47,
-      "done": 39,
-      "cancel": 0,
-      "overtime": 2,
+      "name": "优购哆超市(普洱店)",
+      "push": 87,
+      "done": 78,
+      "cancel": 1,
+      "overtime": 4,
       "arrived": 0,
       "ongoing": 8
     },
     {
-      "name": "优购哆超市(普洱店)",
-      "push": 84,
-      "done": 76,
-      "cancel": 1,
-      "overtime": 1,
+      "name": "华莱士·全鸡汉堡(普洱悦城店)",
+      "push": 56,
+      "done": 46,
+      "cancel": 2,
+      "overtime": 3,
       "arrived": 0,
-      "ongoing": 7
+      "ongoing": 8
     }
   ],
-  "merchantCount": 298,
-  "withDone": 259,
+  "merchantCount": 299,
+  "withDone": 260,
   "cardMeals": 0,
   "scheduleNode": "23:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）+ 长时间未完成明细",
-      "file": "top8_combined_20270101035422.png",
+      "file": "top8_combined_20270101040426.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101035422.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101040426.png"
     }
   ]
 }
