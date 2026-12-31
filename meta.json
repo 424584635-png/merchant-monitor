@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-01 07:04:43",
-  "dydTime": "2027-01-01 07:04:43",
-  "cdydTime": "2027-01-01 07:02:22",
-  "buildTime": "2027-01-01 07:04:44",
+  "dataTime": "2027-01-01 07:14:49",
+  "dydTime": "2027-01-01 07:14:49",
+  "cdydTime": "2027-01-01 07:12:22",
+  "buildTime": "2027-01-01 07:14:50",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-01 今日",
-  "rows": 2799,
-  "fullCount": 2799,
-  "matchRate": 0.5805644873168989,
+  "rows": 2827,
+  "fullCount": 2827,
+  "matchRate": 0.5557127697205518,
   "lines": [
     "大网",
     "全城送",
@@ -23,20 +23,20 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 2799,
-    "done": 2541,
+    "push": 2827,
+    "done": 2569,
     "cancel": 121,
-    "overtime": 179,
+    "overtime": 165,
     "arrived": 5,
-    "create": 69,
+    "create": 67,
     "ongoing": 137
   },
   "topOvertime": [
     {
-      "name": "书亦烧仙草(悦城时光里店)",
-      "push": 70,
-      "done": 70,
-      "cancel": 0,
+      "name": "茶百道·现磨咖啡(阳光悦城店)",
+      "push": 44,
+      "done": 42,
+      "cancel": 2,
       "overtime": 8,
       "arrived": 0,
       "ongoing": 0
@@ -46,18 +46,18 @@
       "push": 38,
       "done": 36,
       "cancel": 1,
-      "overtime": 7,
+      "overtime": 6,
       "arrived": 0,
       "ongoing": 1
     },
     {
-      "name": "塔斯汀·中国汉堡(城南创基店)",
-      "push": 25,
-      "done": 25,
-      "cancel": 0,
-      "overtime": 7,
+      "name": "优购哆超市(普洱店)",
+      "push": 103,
+      "done": 98,
+      "cancel": 2,
+      "overtime": 5,
       "arrived": 0,
-      "ongoing": 0
+      "ongoing": 3
     }
   ],
   "topCancel": [
@@ -66,7 +66,7 @@
       "push": 27,
       "done": 17,
       "cancel": 10,
-      "overtime": 4,
+      "overtime": 5,
       "arrived": 0,
       "ongoing": 0
     },
@@ -93,20 +93,20 @@
     {
       "name": "开心邻里(普洱店)",
       "push": 47,
-      "done": 39,
+      "done": 40,
       "cancel": 2,
       "overtime": 3,
       "arrived": 0,
-      "ongoing": 6
+      "ongoing": 5
     },
     {
-      "name": "优购哆超市(普洱店)",
-      "push": 103,
-      "done": 96,
-      "cancel": 2,
-      "overtime": 5,
+      "name": "稻乡颂肠粉·粥粉面世家(思茅店)",
+      "push": 19,
+      "done": 15,
+      "cancel": 0,
+      "overtime": 0,
       "arrived": 0,
-      "ongoing": 5
+      "ongoing": 4
     },
     {
       "name": "DQ·蛋糕·冰淇淋(普洱悦城时光购物公园店)",
@@ -118,17 +118,17 @@
       "ongoing": 4
     }
   ],
-  "merchantCount": 330,
-  "withDone": 280,
+  "merchantCount": 339,
+  "withDone": 286,
   "cardMeals": 0,
   "scheduleNode": "23:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）+ 长时间未完成明细",
-      "file": "top8_combined_20270101070444.png",
+      "file": "top8_combined_20270101071450.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101070444.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101071450.png"
     }
   ]
 }
