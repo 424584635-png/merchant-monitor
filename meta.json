@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-31 11:30:13",
-  "dydTime": "2026-12-31 11:30:13",
-  "cdydTime": "2026-12-31 11:27:08",
-  "buildTime": "2026-12-31 11:30:13",
+  "dataTime": "2026-12-31 11:39:39",
+  "dydTime": "2026-12-31 11:39:39",
+  "cdydTime": "2026-12-31 11:37:04",
+  "buildTime": "2026-12-31 11:39:39",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-31 今日",
-  "rows": 6456,
-  "fullCount": 6456,
-  "matchRate": 0.33736059479553904,
+  "rows": 7066,
+  "fullCount": 7066,
+  "matchRate": 0.245542032267195,
   "lines": [
     "大网",
     "全城送",
@@ -23,41 +23,41 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 6456,
-    "done": 4553,
-    "cancel": 163,
-    "overtime": 26,
-    "arrived": 134,
-    "create": 191,
-    "ongoing": 1740
+    "push": 7066,
+    "done": 5032,
+    "cancel": 169,
+    "overtime": 20,
+    "arrived": 124,
+    "create": 156,
+    "ongoing": 1865
   },
   "topOvertime": [
     {
-      "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 146,
-      "done": 107,
-      "cancel": 1,
-      "overtime": 2,
-      "arrived": 2,
-      "ongoing": 38
-    },
-    {
-      "name": "墨",
-      "push": 62,
-      "done": 48,
-      "cancel": 5,
+      "name": "全好佳超市(普洱店)",
+      "push": 75,
+      "done": 68,
+      "cancel": 3,
       "overtime": 2,
       "arrived": 0,
-      "ongoing": 9
+      "ongoing": 4
     },
     {
-      "name": "三米粥铺·现熬粥(普洱店)",
-      "push": 24,
-      "done": 22,
+      "name": "杨记普洱酸醋米线(四小总店)",
+      "push": 15,
+      "done": 12,
       "cancel": 0,
       "overtime": 2,
       "arrived": 1,
-      "ongoing": 2
+      "ongoing": 3
+    },
+    {
+      "name": "福苑老街牛肉米干(人民路老店)",
+      "push": 157,
+      "done": 121,
+      "cancel": 1,
+      "overtime": 1,
+      "arrived": 1,
+      "ongoing": 35
     }
   ],
   "topCancel": [
@@ -72,63 +72,63 @@
     },
     {
       "name": "优购哆超市(普洱店)",
-      "push": 115,
-      "done": 102,
+      "push": 116,
+      "done": 104,
       "cancel": 6,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 7
+      "ongoing": 6
     },
     {
       "name": "墨",
-      "push": 62,
-      "done": 48,
+      "push": 67,
+      "done": 52,
       "cancel": 5,
-      "overtime": 2,
+      "overtime": 0,
       "arrived": 0,
-      "ongoing": 9
+      "ongoing": 10
     }
   ],
   "topOngoing": [
     {
       "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 146,
-      "done": 107,
+      "push": 157,
+      "done": 121,
       "cancel": 1,
-      "overtime": 2,
-      "arrived": 2,
-      "ongoing": 38
+      "overtime": 1,
+      "arrived": 1,
+      "ongoing": 35
     },
     {
-      "name": "叙围(普洱店)",
-      "push": 45,
-      "done": 13,
-      "cancel": 1,
+      "name": "云蜀快餐",
+      "push": 30,
+      "done": 0,
+      "cancel": 0,
       "overtime": 0,
-      "arrived": 5,
-      "ongoing": 31
+      "arrived": 8,
+      "ongoing": 30
     },
     {
       "name": "好当家营养自选餐(东区一楼基本食堂店)",
-      "push": 34,
-      "done": 4,
+      "push": 38,
+      "done": 11,
       "cancel": 0,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 30
+      "ongoing": 27
     }
   ],
-  "merchantCount": 1049,
-  "withDone": 834,
-  "cardMeals": 3,
+  "merchantCount": 1098,
+  "withDone": 889,
+  "cardMeals": 5,
   "scheduleNode": "11:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261231113013.png",
+      "file": "top8_combined_20261231113939.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261231113013.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261231113939.png"
     }
   ]
 }
