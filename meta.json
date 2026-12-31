@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-31 18:49:38",
-  "dydTime": "2026-12-31 18:49:38",
-  "cdydTime": "2026-12-31 18:47:09",
-  "buildTime": "2026-12-31 18:49:38",
+  "dataTime": "2026-12-31 18:59:45",
+  "dydTime": "2026-12-31 18:59:45",
+  "cdydTime": "2026-12-31 18:57:09",
+  "buildTime": "2026-12-31 18:59:46",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-31 今日",
-  "rows": 23516,
-  "fullCount": 23516,
-  "matchRate": 0.3922861030787549,
+  "rows": 24016,
+  "fullCount": 24016,
+  "matchRate": 0.37379247168554297,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 23516,
-    "done": 21460,
-    "cancel": 471,
-    "overtime": 245,
-    "arrived": 134,
-    "create": 158,
-    "ongoing": 1585
+    "push": 24016,
+    "done": 21993,
+    "cancel": 481,
+    "overtime": 259,
+    "arrived": 125,
+    "create": 169,
+    "ongoing": 1542
   },
   "topOvertime": [
     {
       "name": "墨",
-      "push": 319,
-      "done": 276,
+      "push": 328,
+      "done": 280,
       "cancel": 24,
       "overtime": 8,
-      "arrived": 2,
-      "ongoing": 19
-    },
-    {
-      "name": "开心邻里(普洱店)",
-      "push": 332,
-      "done": 301,
-      "cancel": 14,
-      "overtime": 7,
-      "arrived": 0,
-      "ongoing": 17
+      "arrived": 1,
+      "ongoing": 24
     },
     {
       "name": "优购哆超市(普洱店)",
-      "push": 283,
-      "done": 250,
-      "cancel": 9,
-      "overtime": 6,
-      "arrived": 6,
-      "ongoing": 24
+      "push": 289,
+      "done": 257,
+      "cancel": 11,
+      "overtime": 5,
+      "arrived": 2,
+      "ongoing": 21
+    },
+    {
+      "name": "开心邻里(普洱店)",
+      "push": 335,
+      "done": 305,
+      "cancel": 14,
+      "overtime": 4,
+      "arrived": 0,
+      "ongoing": 16
     }
   ],
   "topCancel": [
     {
       "name": "墨",
-      "push": 319,
-      "done": 276,
+      "push": 328,
+      "done": 280,
       "cancel": 24,
       "overtime": 8,
-      "arrived": 2,
-      "ongoing": 19
-    },
-    {
-      "name": "开心邻里(普洱店)",
-      "push": 332,
-      "done": 301,
-      "cancel": 14,
-      "overtime": 7,
-      "arrived": 0,
-      "ongoing": 17
+      "arrived": 1,
+      "ongoing": 24
     },
     {
       "name": "京东便利店",
-      "push": 29,
+      "push": 30,
       "done": 15,
-      "cancel": 14,
+      "cancel": 15,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 0
+    },
+    {
+      "name": "开心邻里(普洱店)",
+      "push": 335,
+      "done": 305,
+      "cancel": 14,
+      "overtime": 4,
+      "arrived": 0,
+      "ongoing": 16
     }
   ],
   "topOngoing": [
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 308,
-      "done": 276,
-      "cancel": 7,
+      "name": "叙围(普洱店)",
+      "push": 226,
+      "done": 198,
+      "cancel": 1,
       "overtime": 2,
       "arrived": 4,
-      "ongoing": 25
+      "ongoing": 27
+    },
+    {
+      "name": "墨",
+      "push": 328,
+      "done": 280,
+      "cancel": 24,
+      "overtime": 8,
+      "arrived": 1,
+      "ongoing": 24
     },
     {
       "name": "优购哆超市(普洱店)",
-      "push": 283,
-      "done": 250,
-      "cancel": 9,
-      "overtime": 6,
-      "arrived": 6,
-      "ongoing": 24
-    },
-    {
-      "name": "叙围(普洱店)",
-      "push": 218,
-      "done": 193,
-      "cancel": 1,
-      "overtime": 2,
+      "push": 289,
+      "done": 257,
+      "cancel": 11,
+      "overtime": 5,
       "arrived": 2,
-      "ongoing": 24
+      "ongoing": 21
     }
   ],
-  "merchantCount": 1617,
-  "withDone": 1542,
-  "cardMeals": 2,
+  "merchantCount": 1625,
+  "withDone": 1554,
+  "cardMeals": 0,
   "scheduleNode": "18:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261231184938.png",
+      "file": "top8_combined_20261231185946.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261231184938.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261231185946.png"
     }
   ]
 }
