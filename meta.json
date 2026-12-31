@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-01 06:34:40",
-  "dydTime": "2027-01-01 06:34:40",
-  "cdydTime": "2027-01-01 06:32:22",
-  "buildTime": "2027-01-01 06:34:40",
+  "dataTime": "2027-01-01 06:44:41",
+  "dydTime": "2027-01-01 06:44:41",
+  "cdydTime": "2027-01-01 06:42:22",
+  "buildTime": "2027-01-01 06:44:41",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-01 今日",
-  "rows": 2727,
-  "fullCount": 2727,
-  "matchRate": 0.5108177484415108,
+  "rows": 2750,
+  "fullCount": 2750,
+  "matchRate": 0.5770909090909091,
   "lines": [
     "大网",
     "全城送",
@@ -23,13 +23,13 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 2727,
-    "done": 2471,
-    "cancel": 118,
-    "overtime": 162,
+    "push": 2750,
+    "done": 2488,
+    "cancel": 119,
+    "overtime": 158,
     "arrived": 5,
-    "create": 75,
-    "ongoing": 138
+    "create": 77,
+    "ongoing": 143
   },
   "topOvertime": [
     {
@@ -37,24 +37,24 @@
       "push": 70,
       "done": 70,
       "cancel": 0,
-      "overtime": 8,
-      "arrived": 0,
-      "ongoing": 0
-    },
-    {
-      "name": "优购哆超市(普洱店)",
-      "push": 101,
-      "done": 94,
-      "cancel": 2,
       "overtime": 6,
       "arrived": 0,
-      "ongoing": 5
+      "ongoing": 0
     },
     {
       "name": "茶百道·现磨咖啡(阳光悦城店)",
       "push": 44,
       "done": 42,
       "cancel": 2,
+      "overtime": 6,
+      "arrived": 0,
+      "ongoing": 0
+    },
+    {
+      "name": "傣味鱼·柠檬江鳅",
+      "push": 11,
+      "done": 11,
+      "cancel": 0,
       "overtime": 6,
       "arrived": 0,
       "ongoing": 0
@@ -65,10 +65,10 @@
       "name": "京东便利店",
       "push": 27,
       "done": 17,
-      "cancel": 9,
-      "overtime": 2,
+      "cancel": 10,
+      "overtime": 4,
       "arrived": 0,
-      "ongoing": 1
+      "ongoing": 0
     },
     {
       "name": "淄博烧烤·相约云南（普洱旗舰店）",
@@ -84,7 +84,7 @@
       "push": 16,
       "done": 9,
       "cancel": 7,
-      "overtime": 2,
+      "overtime": 3,
       "arrived": 0,
       "ongoing": 0
     }
@@ -95,40 +95,40 @@
       "push": 101,
       "done": 94,
       "cancel": 2,
-      "overtime": 6,
+      "overtime": 4,
       "arrived": 0,
       "ongoing": 5
     },
     {
-      "name": "猪公子·猪脚饭(珠市街店)",
-      "push": 27,
-      "done": 23,
-      "cancel": 0,
-      "overtime": 1,
+      "name": "开心邻里(普洱店)",
+      "push": 43,
+      "done": 37,
+      "cancel": 2,
+      "overtime": 2,
       "arrived": 0,
       "ongoing": 4
     },
     {
-      "name": "福苑老街牛肉米干(自营总站店)",
-      "push": 4,
-      "done": 0,
+      "name": "稻乡颂肠粉·粥粉面世家(思茅店)",
+      "push": 18,
+      "done": 14,
       "cancel": 0,
       "overtime": 0,
       "arrived": 2,
       "ongoing": 4
     }
   ],
-  "merchantCount": 318,
-  "withDone": 267,
+  "merchantCount": 324,
+  "withDone": 270,
   "cardMeals": 0,
   "scheduleNode": "23:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）+ 长时间未完成明细",
-      "file": "top8_combined_20270101063440.png",
+      "file": "top8_combined_20270101064441.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101063440.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101064441.png"
     }
   ]
 }
