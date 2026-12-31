@@ -1,13 +1,13 @@
 {
-  "dataTime": "2026-12-31 21:19:47",
-  "dydTime": "2026-12-31 21:19:47",
-  "cdydTime": "2026-12-31 21:17:11",
-  "buildTime": "2026-12-31 21:19:49",
+  "dataTime": "2026-12-31 21:29:42",
+  "dydTime": "2026-12-31 21:29:42",
+  "cdydTime": "2026-12-31 21:27:11",
+  "buildTime": "2026-12-31 21:29:43",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2026-12-31 今日",
-  "rows": 29736,
-  "fullCount": 29736,
-  "matchRate": 0.26684826472962064,
+  "rows": 30093,
+  "fullCount": 30093,
+  "matchRate": 0.3162861795101851,
   "lines": [
     "大网",
     "全城送",
@@ -23,39 +23,39 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 29736,
-    "done": 27916,
-    "cancel": 633,
-    "overtime": 300,
-    "arrived": 126,
-    "create": 132,
-    "ongoing": 1187
+    "push": 30093,
+    "done": 28264,
+    "cancel": 646,
+    "overtime": 315,
+    "arrived": 133,
+    "create": 120,
+    "ongoing": 1183
   },
   "topOvertime": [
     {
       "name": "墨",
-      "push": 442,
-      "done": 392,
+      "push": 446,
+      "done": 394,
       "cancel": 33,
-      "overtime": 10,
-      "arrived": 1,
-      "ongoing": 17
+      "overtime": 12,
+      "arrived": 3,
+      "ongoing": 19
     },
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 407,
-      "done": 382,
-      "cancel": 8,
-      "overtime": 8,
-      "arrived": 4,
-      "ongoing": 17
+      "name": "全好佳超市(普洱店)",
+      "push": 249,
+      "done": 233,
+      "cancel": 6,
+      "overtime": 6,
+      "arrived": 0,
+      "ongoing": 10
     },
     {
       "name": "优购哆超市(普洱店)",
-      "push": 364,
-      "done": 335,
+      "push": 368,
+      "done": 339,
       "cancel": 14,
-      "overtime": 7,
+      "overtime": 5,
       "arrived": 0,
       "ongoing": 15
     }
@@ -63,28 +63,28 @@
   "topCancel": [
     {
       "name": "墨",
-      "push": 442,
-      "done": 392,
+      "push": 446,
+      "done": 394,
       "cancel": 33,
-      "overtime": 10,
-      "arrived": 1,
-      "ongoing": 17
+      "overtime": 12,
+      "arrived": 3,
+      "ongoing": 19
     },
     {
       "name": "京东便利店",
-      "push": 74,
-      "done": 36,
-      "cancel": 29,
-      "overtime": 1,
-      "arrived": 0,
-      "ongoing": 9
+      "push": 82,
+      "done": 39,
+      "cancel": 31,
+      "overtime": 0,
+      "arrived": 1,
+      "ongoing": 12
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 410,
-      "done": 382,
+      "push": 412,
+      "done": 384,
       "cancel": 15,
-      "overtime": 6,
+      "overtime": 3,
       "arrived": 0,
       "ongoing": 13
     }
@@ -92,43 +92,43 @@
   "topOngoing": [
     {
       "name": "浅草风(普洱广场店)",
-      "push": 376,
-      "done": 344,
+      "push": 385,
+      "done": 352,
       "cancel": 2,
-      "overtime": 5,
-      "arrived": 9,
-      "ongoing": 30
+      "overtime": 4,
+      "arrived": 5,
+      "ongoing": 31
+    },
+    {
+      "name": "老街小串串烧烤(茶马古镇店)",
+      "push": 54,
+      "done": 28,
+      "cancel": 0,
+      "overtime": 0,
+      "arrived": 5,
+      "ongoing": 26
     },
     {
       "name": "沃尔玛(林源路店)",
-      "push": 257,
-      "done": 226,
+      "push": 258,
+      "done": 230,
       "cancel": 6,
       "overtime": 0,
-      "arrived": 3,
-      "ongoing": 25
-    },
-    {
-      "name": "老丁牛肉串（大世界店）",
-      "push": 58,
-      "done": 39,
-      "cancel": 0,
-      "overtime": 0,
-      "arrived": 3,
-      "ongoing": 19
+      "arrived": 6,
+      "ongoing": 22
     }
   ],
-  "merchantCount": 1738,
-  "withDone": 1679,
-  "cardMeals": 2,
+  "merchantCount": 1742,
+  "withDone": 1687,
+  "cardMeals": 7,
   "scheduleNode": "21:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）",
-      "file": "top8_combined_20261231211949.png",
+      "file": "top8_combined_20261231212943.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261231211949.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20261231212943.png"
     }
   ]
 }
