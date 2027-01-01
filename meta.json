@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-01 10:44:40",
-  "dydTime": "2027-01-01 10:44:40",
-  "cdydTime": "2027-01-01 10:42:23",
-  "buildTime": "2027-01-01 10:44:40",
+  "dataTime": "2027-01-01 10:54:57",
+  "dydTime": "2027-01-01 10:54:57",
+  "cdydTime": "2027-01-01 10:52:23",
+  "buildTime": "2027-01-01 10:54:58",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-01 今日",
-  "rows": 6260,
-  "fullCount": 6260,
-  "matchRate": 0.19920127795527157,
+  "rows": 6665,
+  "fullCount": 6665,
+  "matchRate": 0.3329332333083271,
   "lines": [
     "大网",
     "全城送",
@@ -23,41 +23,41 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 6260,
-    "done": 4944,
-    "cancel": 182,
-    "overtime": 29,
-    "arrived": 62,
-    "create": 170,
-    "ongoing": 1134
+    "push": 6665,
+    "done": 5212,
+    "cancel": 191,
+    "overtime": 60,
+    "arrived": 69,
+    "create": 165,
+    "ongoing": 1262
   },
   "topOvertime": [
     {
       "name": "蟹",
-      "push": 58,
-      "done": 39,
-      "cancel": 9,
-      "overtime": 2,
+      "push": 61,
+      "done": 42,
+      "cancel": 10,
+      "overtime": 3,
       "arrived": 0,
-      "ongoing": 10
+      "ongoing": 9
     },
     {
-      "name": "只投螺碗柳州螺蛳粉",
-      "push": 22,
-      "done": 12,
-      "cancel": 0,
+      "name": "开心邻里(普洱店)",
+      "push": 99,
+      "done": 83,
+      "cancel": 3,
       "overtime": 2,
-      "arrived": 0,
-      "ongoing": 10
+      "arrived": 1,
+      "ongoing": 13
     },
     {
-      "name": "书亦烧仙草(鼎城国际店)",
-      "push": 11,
-      "done": 9,
+      "name": "重庆小面(思茅总店)",
+      "push": 47,
+      "done": 40,
       "cancel": 0,
       "overtime": 2,
-      "arrived": 0,
-      "ongoing": 2
+      "arrived": 1,
+      "ongoing": 7
     }
   ],
   "topCancel": [
@@ -72,12 +72,12 @@
     },
     {
       "name": "蟹",
-      "push": 58,
-      "done": 39,
-      "cancel": 9,
-      "overtime": 2,
+      "push": 61,
+      "done": 42,
+      "cancel": 10,
+      "overtime": 3,
       "arrived": 0,
-      "ongoing": 10
+      "ongoing": 9
     },
     {
       "name": "淄博烧烤·相约云南（普洱旗舰店）",
@@ -92,43 +92,43 @@
   "topOngoing": [
     {
       "name": "霸王茶姬(雅侎之星店)",
-      "push": 32,
-      "done": 0,
+      "push": 35,
+      "done": 5,
       "cancel": 2,
       "overtime": 0,
-      "arrived": 2,
-      "ongoing": 30
-    },
-    {
-      "name": "浅草风(普洱广场店)",
-      "push": 23,
-      "done": 3,
-      "cancel": 0,
-      "overtime": 0,
-      "arrived": 1,
-      "ongoing": 20
+      "arrived": 0,
+      "ongoing": 28
     },
     {
       "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 137,
-      "done": 118,
+      "push": 145,
+      "done": 123,
       "cancel": 0,
       "overtime": 1,
-      "arrived": 1,
+      "arrived": 0,
+      "ongoing": 22
+    },
+    {
+      "name": "沃尔玛(林源路店)",
+      "push": 45,
+      "done": 24,
+      "cancel": 2,
+      "overtime": 0,
+      "arrived": 2,
       "ongoing": 19
     }
   ],
-  "merchantCount": 877,
-  "withDone": 680,
-  "cardMeals": 0,
+  "merchantCount": 924,
+  "withDone": 721,
+  "cardMeals": 1,
   "scheduleNode": "10:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）+ 长时间未完成明细",
-      "file": "top8_combined_20270101104440.png",
+      "file": "top8_combined_20270101105458.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101104440.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101105458.png"
     }
   ]
 }
