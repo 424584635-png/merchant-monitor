@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-01 09:24:21",
-  "dydTime": "2027-01-01 09:24:21",
-  "cdydTime": "2027-01-01 09:22:23",
-  "buildTime": "2027-01-01 09:24:21",
+  "dataTime": "2027-01-01 09:34:38",
+  "dydTime": "2027-01-01 09:34:38",
+  "cdydTime": "2027-01-01 09:32:22",
+  "buildTime": "2027-01-01 09:34:38",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-01 今日",
-  "rows": 4163,
-  "fullCount": 4163,
-  "matchRate": 0.11914484746576988,
+  "rows": 4382,
+  "fullCount": 4382,
+  "matchRate": 0.1378366042902784,
   "lines": [
     "大网",
     "全城送",
@@ -23,41 +23,41 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 4163,
-    "done": 3466,
-    "cancel": 144,
-    "overtime": 33,
-    "arrived": 53,
-    "create": 97,
-    "ongoing": 553
+    "push": 4382,
+    "done": 3612,
+    "cancel": 145,
+    "overtime": 5,
+    "arrived": 46,
+    "create": 125,
+    "ongoing": 625
   },
   "topOvertime": [
     {
-      "name": "茶百道·现磨咖啡(阳光悦城店)",
-      "push": 46,
-      "done": 42,
-      "cancel": 2,
-      "overtime": 2,
-      "arrived": 0,
-      "ongoing": 2
-    },
-    {
-      "name": "鼎城国际用品店",
-      "push": 17,
-      "done": 9,
-      "cancel": 7,
-      "overtime": 2,
-      "arrived": 0,
-      "ongoing": 1
-    },
-    {
-      "name": "咕叽辣咕火鸡面·韩式炸鸡(梅子湖店)",
-      "push": 16,
-      "done": 16,
+      "name": "百姓酸醋米线",
+      "push": 4,
+      "done": 4,
       "cancel": 0,
       "overtime": 2,
       "arrived": 0,
       "ongoing": 0
+    },
+    {
+      "name": "传统现蒸米干",
+      "push": 8,
+      "done": 6,
+      "cancel": 0,
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 2
+    },
+    {
+      "name": "库迪咖啡(普洱1735奥莱店)",
+      "push": 6,
+      "done": 5,
+      "cancel": 0,
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 1
     }
   ],
   "topCancel": [
@@ -66,7 +66,7 @@
       "push": 29,
       "done": 17,
       "cancel": 12,
-      "overtime": 1,
+      "overtime": 0,
       "arrived": 0,
       "ongoing": 0
     },
@@ -82,53 +82,53 @@
     {
       "name": "鼎城国际用品店",
       "push": 17,
-      "done": 9,
+      "done": 10,
       "cancel": 7,
-      "overtime": 2,
+      "overtime": 0,
       "arrived": 0,
-      "ongoing": 1
+      "ongoing": 0
     }
   ],
   "topOngoing": [
     {
       "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 72,
-      "done": 54,
+      "push": 82,
+      "done": 60,
       "cancel": 0,
       "overtime": 0,
-      "arrived": 8,
-      "ongoing": 18
-    },
-    {
-      "name": "优购哆超市(普洱店)",
-      "push": 127,
-      "done": 112,
-      "cancel": 2,
-      "overtime": 1,
-      "arrived": 1,
-      "ongoing": 13
+      "arrived": 0,
+      "ongoing": 22
     },
     {
       "name": "粥员外(普洱店)",
       "push": 56,
-      "done": 42,
+      "done": 43,
       "cancel": 1,
-      "overtime": 1,
-      "arrived": 6,
-      "ongoing": 13
+      "overtime": 0,
+      "arrived": 11,
+      "ongoing": 12
+    },
+    {
+      "name": "优购哆超市(普洱店)",
+      "push": 129,
+      "done": 116,
+      "cancel": 2,
+      "overtime": 0,
+      "arrived": 1,
+      "ongoing": 11
     }
   ],
-  "merchantCount": 583,
-  "withDone": 482,
-  "cardMeals": 2,
+  "merchantCount": 620,
+  "withDone": 502,
+  "cardMeals": 1,
   "scheduleNode": "23:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）+ 长时间未完成明细",
-      "file": "top8_combined_20270101092421.png",
+      "file": "top8_combined_20270101093438.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101092421.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101093438.png"
     }
   ]
 }
