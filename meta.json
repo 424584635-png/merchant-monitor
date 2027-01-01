@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-02 06:07:17",
-  "dydTime": "2027-01-02 06:07:17",
-  "cdydTime": "2027-01-02 06:05:05",
-  "buildTime": "2027-01-02 06:07:17",
+  "dataTime": "2027-01-02 06:17:18",
+  "dydTime": "2027-01-02 06:17:18",
+  "cdydTime": "2027-01-02 06:15:04",
+  "buildTime": "2027-01-02 06:17:19",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-02 今日",
-  "rows": 1785,
-  "fullCount": 1785,
-  "matchRate": 0.5647058823529412,
+  "rows": 1811,
+  "fullCount": 1811,
+  "matchRate": 0.5737161789066814,
   "lines": [
     "大网",
     "全城送",
@@ -23,41 +23,41 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 1785,
-    "done": 1595,
+    "push": 1811,
+    "done": 1620,
     "cancel": 56,
-    "overtime": 31,
-    "arrived": 3,
-    "create": 88,
-    "ongoing": 134
+    "overtime": 28,
+    "arrived": 6,
+    "create": 89,
+    "ongoing": 135
   },
   "topOvertime": [
     {
       "name": "优购哆超市(普洱店)",
-      "push": 59,
-      "done": 51,
+      "push": 62,
+      "done": 53,
       "cancel": 2,
-      "overtime": 3,
+      "overtime": 2,
       "arrived": 0,
-      "ongoing": 6
+      "ongoing": 7
     },
     {
       "name": "全好佳超市(普洱店)",
       "push": 24,
       "done": 20,
       "cancel": 3,
-      "overtime": 3,
+      "overtime": 2,
       "arrived": 0,
       "ongoing": 1
     },
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 50,
-      "done": 46,
-      "cancel": 1,
+      "name": "渔跃派美蛙鱼头火锅(普洱总店)",
+      "push": 14,
+      "done": 14,
+      "cancel": 0,
       "overtime": 2,
       "arrived": 0,
-      "ongoing": 3
+      "ongoing": 0
     }
   ],
   "topCancel": [
@@ -67,68 +67,68 @@
       "done": 31,
       "cancel": 5,
       "overtime": 0,
-      "arrived": 1,
+      "arrived": 0,
       "ongoing": 3
     },
     {
       "name": "老食爽酸醋米线(倒生根店)",
       "push": 44,
-      "done": 39,
+      "done": 40,
       "cancel": 3,
-      "overtime": 0,
+      "overtime": 1,
       "arrived": 0,
-      "ongoing": 2
+      "ongoing": 1
     },
     {
       "name": "全好佳超市(普洱店)",
       "push": 24,
       "done": 20,
       "cancel": 3,
-      "overtime": 3,
+      "overtime": 2,
       "arrived": 0,
       "ongoing": 1
     }
   ],
   "topOngoing": [
     {
-      "name": "优购哆超市(普洱店)",
-      "push": 59,
-      "done": 51,
-      "cancel": 2,
-      "overtime": 3,
-      "arrived": 0,
-      "ongoing": 6
-    },
-    {
       "name": "淘宝便利店(普洱店)",
-      "push": 38,
+      "push": 40,
       "done": 30,
       "cancel": 2,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 6
+      "ongoing": 8
     },
     {
-      "name": "咕叽咕叽火鸡面·韩国炸鸡（鼎城国际店）",
-      "push": 34,
-      "done": 30,
+      "name": "优购哆超市(普洱店)",
+      "push": 62,
+      "done": 53,
+      "cancel": 2,
+      "overtime": 2,
+      "arrived": 0,
+      "ongoing": 7
+    },
+    {
+      "name": "Miiix Coffee(普洱大道店)",
+      "push": 5,
+      "done": 0,
       "cancel": 0,
-      "overtime": 1,
-      "arrived": 1,
-      "ongoing": 4
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 5
     }
   ],
-  "merchantCount": 286,
-  "withDone": 230,
+  "merchantCount": 289,
+  "withDone": 233,
   "cardMeals": 0,
   "scheduleNode": "23:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消近2小时/生成/到店）",
-      "file": "top8_combined_20270102060717.png",
+      "file": "top8_combined_20270102061719.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102060717.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102061719.png"
     }
   ]
 }
