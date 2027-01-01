@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-01 19:14:53",
-  "dydTime": "2027-01-01 19:14:53",
-  "cdydTime": "2027-01-01 19:12:30",
-  "buildTime": "2027-01-01 19:14:56",
+  "dataTime": "2027-01-01 19:24:56",
+  "dydTime": "2027-01-01 19:24:56",
+  "cdydTime": "2027-01-01 19:22:29",
+  "buildTime": "2027-01-01 19:24:59",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-01 今日",
-  "rows": 29616,
-  "fullCount": 29616,
-  "matchRate": 0.3031131820637493,
+  "rows": 30032,
+  "fullCount": 30032,
+  "matchRate": 0.2979155567394779,
   "lines": [
     "大网",
     "全城送",
@@ -23,68 +23,68 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 29616,
-    "done": 27706,
-    "cancel": 572,
-    "overtime": 372,
-    "arrived": 151,
-    "create": 82,
-    "ongoing": 1338
+    "push": 30032,
+    "done": 28088,
+    "cancel": 579,
+    "overtime": 387,
+    "arrived": 128,
+    "create": 83,
+    "ongoing": 1365
   },
   "topOvertime": [
     {
-      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
-      "push": 159,
-      "done": 129,
-      "cancel": 4,
-      "overtime": 7,
-      "arrived": 1,
-      "ongoing": 26
-    },
-    {
-      "name": "书亦烧仙草(悦城时光里店)",
-      "push": 140,
-      "done": 133,
-      "cancel": 1,
-      "overtime": 7,
-      "arrived": 0,
-      "ongoing": 6
-    },
-    {
-      "name": "优购哆超市(普洱店)",
-      "push": 309,
-      "done": 298,
+      "name": "全好佳超市(普洱店)",
+      "push": 210,
+      "done": 198,
       "cancel": 7,
-      "overtime": 6,
+      "overtime": 9,
       "arrived": 0,
-      "ongoing": 4
+      "ongoing": 5
+    },
+    {
+      "name": "快邻达超市(普洱店)",
+      "push": 389,
+      "done": 371,
+      "cancel": 8,
+      "overtime": 8,
+      "arrived": 0,
+      "ongoing": 10
+    },
+    {
+      "name": "老白族凉粉(二十多年老字号)",
+      "push": 281,
+      "done": 269,
+      "cancel": 3,
+      "overtime": 7,
+      "arrived": 0,
+      "ongoing": 9
     }
   ],
   "topCancel": [
     {
       "name": "蟹",
-      "push": 239,
-      "done": 205,
+      "push": 240,
+      "done": 208,
       "cancel": 22,
-      "overtime": 4,
-      "arrived": 2,
-      "ongoing": 12
+      "overtime": 3,
+      "arrived": 0,
+      "ongoing": 10
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 310,
-      "done": 285,
+      "push": 314,
+      "done": 288,
       "cancel": 13,
-      "overtime": 4,
-      "arrived": 1,
-      "ongoing": 12
+      "overtime": 3,
+      "arrived": 2,
+      "ongoing": 13
     },
     {
       "name": "京东便利店",
       "push": 29,
       "done": 17,
       "cancel": 12,
-      "overtime": 2,
+      "overtime": 1,
       "arrived": 0,
       "ongoing": 0
     }
@@ -92,43 +92,43 @@
   "topOngoing": [
     {
       "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
-      "push": 159,
-      "done": 129,
+      "push": 163,
+      "done": 130,
       "cancel": 4,
-      "overtime": 7,
-      "arrived": 1,
-      "ongoing": 26
+      "overtime": 4,
+      "arrived": 4,
+      "ongoing": 29
     },
     {
       "name": "沃尔玛(林源路店)",
-      "push": 249,
-      "done": 219,
+      "push": 252,
+      "done": 221,
       "cancel": 6,
       "overtime": 0,
-      "arrived": 1,
-      "ongoing": 24
+      "arrived": 3,
+      "ongoing": 25
     },
     {
       "name": "叙围(普洱店)",
-      "push": 266,
-      "done": 237,
+      "push": 268,
+      "done": 246,
       "cancel": 7,
-      "overtime": 3,
-      "arrived": 2,
-      "ongoing": 22
+      "overtime": 2,
+      "arrived": 1,
+      "ongoing": 15
     }
   ],
-  "merchantCount": 1573,
-  "withDone": 1530,
-  "cardMeals": 5,
+  "merchantCount": 1582,
+  "withDone": 1533,
+  "cardMeals": 1,
   "scheduleNode": "18:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）+ 长时间未完成明细",
-      "file": "top8_combined_20270101191456.png",
+      "file": "top8_combined_20270101192459.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101191456.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101192459.png"
     }
   ]
 }
