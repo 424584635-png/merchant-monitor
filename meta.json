@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-01 20:24:48",
-  "dydTime": "2027-01-01 20:24:48",
-  "cdydTime": "2027-01-01 20:22:29",
-  "buildTime": "2027-01-01 20:24:51",
+  "dataTime": "2027-01-01 20:34:57",
+  "dydTime": "2027-01-01 20:34:57",
+  "cdydTime": "2027-01-01 20:32:32",
+  "buildTime": "2027-01-01 20:35:00",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-01 今日",
-  "rows": 32268,
-  "fullCount": 32268,
-  "matchRate": 0.28480228089748355,
+  "rows": 32605,
+  "fullCount": 32605,
+  "matchRate": 0.2859377396104892,
   "lines": [
     "大网",
     "全城送",
@@ -23,68 +23,68 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 32268,
-    "done": 30584,
-    "cancel": 611,
-    "overtime": 408,
-    "arrived": 109,
-    "create": 85,
-    "ongoing": 1073
+    "push": 32605,
+    "done": 30952,
+    "cancel": 614,
+    "overtime": 410,
+    "arrived": 113,
+    "create": 78,
+    "ongoing": 1039
   },
   "topOvertime": [
     {
-      "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 356,
-      "done": 353,
-      "cancel": 3,
+      "name": "快邻达超市(普洱店)",
+      "push": 434,
+      "done": 410,
+      "cancel": 9,
+      "overtime": 9,
+      "arrived": 0,
+      "ongoing": 15
+    },
+    {
+      "name": "蟹",
+      "push": 255,
+      "done": 224,
+      "cancel": 23,
+      "overtime": 9,
+      "arrived": 2,
+      "ongoing": 8
+    },
+    {
+      "name": "优购哆超市(普洱店)",
+      "push": 331,
+      "done": 318,
+      "cancel": 7,
       "overtime": 8,
       "arrived": 0,
-      "ongoing": 0
-    },
-    {
-      "name": "淘宝便利店(普洱店)",
-      "push": 277,
-      "done": 258,
-      "cancel": 7,
-      "overtime": 7,
-      "arrived": 0,
-      "ongoing": 12
-    },
-    {
-      "name": "塔斯汀·中国汉堡(城南创基店)",
-      "push": 143,
-      "done": 139,
-      "cancel": 1,
-      "overtime": 7,
-      "arrived": 0,
-      "ongoing": 3
+      "ongoing": 6
     }
   ],
   "topCancel": [
     {
       "name": "蟹",
-      "push": 250,
-      "done": 222,
+      "push": 255,
+      "done": 224,
       "cancel": 23,
-      "overtime": 4,
-      "arrived": 0,
-      "ongoing": 5
+      "overtime": 9,
+      "arrived": 2,
+      "ongoing": 8
     },
     {
       "name": "开心邻里(普洱店)",
       "push": 344,
-      "done": 315,
+      "done": 321,
       "cancel": 14,
-      "overtime": 6,
+      "overtime": 5,
       "arrived": 2,
-      "ongoing": 15
+      "ongoing": 9
     },
     {
       "name": "京东便利店",
       "push": 29,
       "done": 17,
       "cancel": 12,
-      "overtime": 3,
+      "overtime": 2,
       "arrived": 0,
       "ongoing": 0
     }
@@ -92,43 +92,43 @@
   "topOngoing": [
     {
       "name": "浅草风(普洱广场店)",
-      "push": 440,
-      "done": 414,
+      "push": 452,
+      "done": 420,
       "cancel": 4,
-      "overtime": 2,
-      "arrived": 4,
-      "ongoing": 22
-    },
-    {
-      "name": "开心邻里(普洱店)",
-      "push": 344,
-      "done": 315,
-      "cancel": 14,
-      "overtime": 6,
-      "arrived": 2,
-      "ongoing": 15
+      "overtime": 3,
+      "arrived": 10,
+      "ongoing": 28
     },
     {
       "name": "快邻达超市(普洱店)",
-      "push": 430,
-      "done": 408,
+      "push": 434,
+      "done": 410,
       "cancel": 9,
-      "overtime": 5,
+      "overtime": 9,
+      "arrived": 0,
+      "ongoing": 15
+    },
+    {
+      "name": "沃尔玛(林源路店)",
+      "push": 270,
+      "done": 251,
+      "cancel": 6,
+      "overtime": 1,
       "arrived": 0,
       "ongoing": 13
     }
   ],
-  "merchantCount": 1615,
-  "withDone": 1568,
+  "merchantCount": 1622,
+  "withDone": 1571,
   "cardMeals": 1,
-  "scheduleNode": "18:30",
+  "scheduleNode": "20:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）+ 长时间未完成明细",
-      "file": "top8_combined_20270101202451.png",
+      "file": "top8_combined_20270101203500.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101202451.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101203500.png"
     }
   ]
 }
