@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-01 23:35:23",
-  "dydTime": "2027-01-01 23:35:23",
-  "cdydTime": "2027-01-01 23:32:32",
-  "buildTime": "2027-01-01 23:35:24",
+  "dataTime": "2027-01-01 23:45:03",
+  "dydTime": "2027-01-01 23:45:03",
+  "cdydTime": "2027-01-01 23:42:34",
+  "buildTime": "2027-01-01 23:45:05",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-01 今日",
-  "rows": 37689,
-  "fullCount": 37689,
-  "matchRate": 0.24548276685505055,
+  "rows": 37889,
+  "fullCount": 37889,
+  "matchRate": 0.24186439335955026,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 37689,
-    "done": 36301,
-    "cancel": 707,
-    "overtime": 418,
-    "arrived": 54,
-    "create": 102,
-    "ongoing": 681
+    "push": 37889,
+    "done": 36488,
+    "cancel": 712,
+    "overtime": 429,
+    "arrived": 55,
+    "create": 101,
+    "ongoing": 689
   },
   "topOvertime": [
     {
       "name": "快邻达超市(普洱店)",
-      "push": 519,
-      "done": 499,
+      "push": 522,
+      "done": 501,
       "cancel": 12,
-      "overtime": 10,
+      "overtime": 8,
       "arrived": 0,
-      "ongoing": 8
+      "ongoing": 9
     },
     {
-      "name": "全好佳超市(普洱店)",
-      "push": 259,
-      "done": 247,
-      "cancel": 7,
-      "overtime": 10,
+      "name": "开心邻里(普洱店)",
+      "push": 447,
+      "done": 421,
+      "cancel": 15,
+      "overtime": 6,
       "arrived": 1,
-      "ongoing": 5
+      "ongoing": 11
     },
     {
-      "name": "茶百道·现磨咖啡(阳光悦城店)",
-      "push": 230,
-      "done": 214,
-      "cancel": 4,
-      "overtime": 9,
+      "name": "淘宝便利店(普洱店)",
+      "push": 361,
+      "done": 337,
+      "cancel": 9,
+      "overtime": 6,
       "arrived": 0,
-      "ongoing": 12
+      "ongoing": 15
     }
   ],
   "topCancel": [
     {
       "name": "蟹",
-      "push": 285,
-      "done": 255,
+      "push": 287,
+      "done": 258,
       "cancel": 24,
-      "overtime": 7,
+      "overtime": 2,
       "arrived": 0,
-      "ongoing": 6
+      "ongoing": 5
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 443,
-      "done": 416,
+      "push": 447,
+      "done": 421,
       "cancel": 15,
-      "overtime": 5,
-      "arrived": 2,
-      "ongoing": 12
+      "overtime": 6,
+      "arrived": 1,
+      "ongoing": 11
     },
     {
       "name": "快邻达超市(普洱店)",
-      "push": 519,
-      "done": 499,
+      "push": 522,
+      "done": 501,
       "cancel": 12,
-      "overtime": 10,
+      "overtime": 8,
       "arrived": 0,
-      "ongoing": 8
+      "ongoing": 9
     }
   ],
   "topOngoing": [
     {
+      "name": "只投螺碗柳州螺蛳粉",
+      "push": 287,
+      "done": 266,
+      "cancel": 4,
+      "overtime": 4,
+      "arrived": 1,
+      "ongoing": 17
+    },
+    {
       "name": "淘宝便利店(普洱店)",
-      "push": 355,
-      "done": 332,
+      "push": 361,
+      "done": 337,
       "cancel": 9,
+      "overtime": 6,
+      "arrived": 0,
+      "ongoing": 15
+    },
+    {
+      "name": "优购哆超市(普洱店)",
+      "push": 421,
+      "done": 400,
+      "cancel": 7,
       "overtime": 5,
       "arrived": 0,
       "ongoing": 14
-    },
-    {
-      "name": "开心邻里(普洱店)",
-      "push": 443,
-      "done": 416,
-      "cancel": 15,
-      "overtime": 5,
-      "arrived": 2,
-      "ongoing": 12
-    },
-    {
-      "name": "茶百道·现磨咖啡(阳光悦城店)",
-      "push": 230,
-      "done": 214,
-      "cancel": 4,
-      "overtime": 9,
-      "arrived": 0,
-      "ongoing": 12
     }
   ],
   "merchantCount": 1670,
-  "withDone": 1630,
-  "cardMeals": 1,
+  "withDone": 1633,
+  "cardMeals": 0,
   "scheduleNode": "23:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消近2小时/生成/到店）",
-      "file": "top8_combined_20270101233524.png",
+      "file": "top8_combined_20270101234505.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101233524.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101234505.png"
     }
   ]
 }
