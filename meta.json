@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-01 20:04:46",
-  "dydTime": "2027-01-01 20:04:46",
-  "cdydTime": "2027-01-01 20:02:29",
-  "buildTime": "2027-01-01 20:04:50",
+  "dataTime": "2027-01-01 20:14:49",
+  "dydTime": "2027-01-01 20:14:49",
+  "cdydTime": "2027-01-01 20:12:29",
+  "buildTime": "2027-01-01 20:14:51",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-01 今日",
-  "rows": 31592,
-  "fullCount": 31592,
-  "matchRate": 0.2674411243352747,
+  "rows": 31952,
+  "fullCount": 31952,
+  "matchRate": 0.2732849273910866,
   "lines": [
     "大网",
     "全城送",
@@ -23,68 +23,68 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 31592,
-    "done": 29840,
-    "cancel": 601,
-    "overtime": 359,
-    "arrived": 117,
-    "create": 98,
-    "ongoing": 1151
+    "push": 31952,
+    "done": 30193,
+    "cancel": 606,
+    "overtime": 413,
+    "arrived": 112,
+    "create": 85,
+    "ongoing": 1153
   },
   "topOvertime": [
     {
-      "name": "老白族凉粉(二十多年老字号)",
-      "push": 287,
-      "done": 279,
-      "cancel": 3,
+      "name": "浅草风(普洱广场店)",
+      "push": 431,
+      "done": 403,
+      "cancel": 4,
+      "overtime": 8,
+      "arrived": 4,
+      "ongoing": 24
+    },
+    {
+      "name": "快邻达超市(普洱店)",
+      "push": 427,
+      "done": 404,
+      "cancel": 9,
       "overtime": 8,
       "arrived": 0,
-      "ongoing": 5
+      "ongoing": 14
     },
     {
-      "name": "古茗(普洱悦城时光里店)",
-      "push": 160,
-      "done": 150,
-      "cancel": 2,
-      "overtime": 5,
-      "arrived": 1,
-      "ongoing": 8
-    },
-    {
-      "name": "茶百道(普洱学院店)",
-      "push": 82,
-      "done": 74,
-      "cancel": 0,
-      "overtime": 5,
-      "arrived": 2,
-      "ongoing": 8
+      "name": "东北劲水饺馆(普洱思茅老街店)",
+      "push": 102,
+      "done": 97,
+      "cancel": 1,
+      "overtime": 8,
+      "arrived": 0,
+      "ongoing": 4
     }
   ],
   "topCancel": [
     {
       "name": "蟹",
-      "push": 248,
-      "done": 218,
+      "push": 250,
+      "done": 220,
       "cancel": 22,
-      "overtime": 4,
-      "arrived": 0,
+      "overtime": 3,
+      "arrived": 1,
       "ongoing": 8
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 334,
-      "done": 305,
+      "push": 339,
+      "done": 309,
       "cancel": 14,
-      "overtime": 4,
-      "arrived": 4,
-      "ongoing": 15
+      "overtime": 5,
+      "arrived": 0,
+      "ongoing": 16
     },
     {
       "name": "京东便利店",
       "push": 29,
       "done": 17,
       "cancel": 12,
-      "overtime": 2,
+      "overtime": 3,
       "arrived": 0,
       "ongoing": 0
     }
@@ -92,43 +92,43 @@
   "topOngoing": [
     {
       "name": "浅草风(普洱广场店)",
-      "push": 426,
-      "done": 396,
+      "push": 431,
+      "done": 403,
       "cancel": 4,
-      "overtime": 2,
-      "arrived": 6,
-      "ongoing": 26
-    },
-    {
-      "name": "快邻达超市(普洱店)",
-      "push": 424,
-      "done": 390,
-      "cancel": 9,
-      "overtime": 3,
-      "arrived": 0,
-      "ongoing": 25
+      "overtime": 8,
+      "arrived": 4,
+      "ongoing": 24
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 334,
-      "done": 305,
+      "push": 339,
+      "done": 309,
       "cancel": 14,
-      "overtime": 4,
+      "overtime": 5,
+      "arrived": 0,
+      "ongoing": 16
+    },
+    {
+      "name": "淘宝便利店(普洱店)",
+      "push": 275,
+      "done": 253,
+      "cancel": 7,
+      "overtime": 2,
       "arrived": 4,
       "ongoing": 15
     }
   ],
-  "merchantCount": 1604,
-  "withDone": 1558,
-  "cardMeals": 2,
+  "merchantCount": 1608,
+  "withDone": 1562,
+  "cardMeals": 1,
   "scheduleNode": "18:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）+ 长时间未完成明细",
-      "file": "top8_combined_20270101200450.png",
+      "file": "top8_combined_20270101201451.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101200450.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101201451.png"
     }
   ]
 }
