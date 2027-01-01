@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-02 00:46:58",
-  "dydTime": "2027-01-02 00:46:58",
-  "cdydTime": "2027-01-02 00:45:13",
-  "buildTime": "2027-01-02 00:48:14",
+  "dataTime": "2027-01-02 00:57:10",
+  "dydTime": "2027-01-02 00:57:10",
+  "cdydTime": "2027-01-02 00:55:12",
+  "buildTime": "2027-01-02 00:57:15",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-02 今日",
-  "rows": 511,
-  "fullCount": 511,
-  "matchRate": 0.6144814090019569,
+  "rows": 619,
+  "fullCount": 619,
+  "matchRate": 0.5088852988691438,
   "lines": [
     "大网",
     "全城送",
@@ -23,83 +23,94 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 511,
-    "done": 154,
-    "cancel": 11,
-    "overtime": 0,
-    "arrived": 40,
-    "create": 35,
-    "ongoing": 346
+    "push": 619,
+    "done": 268,
+    "cancel": 15,
+    "overtime": 1,
+    "arrived": 23,
+    "create": 40,
+    "ongoing": 336
   },
-  "topOvertime": [],
+  "topOvertime": [
+    {
+      "name": "海氏海诺官方旗舰店(茶城大道店)",
+      "push": 1,
+      "done": 1,
+      "cancel": 0,
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 0
+    }
+  ],
   "topCancel": [
     {
       "name": "全好佳超市(普洱店)",
-      "push": 7,
-      "done": 2,
+      "push": 9,
+      "done": 3,
       "cancel": 2,
       "overtime": 0,
+      "arrived": 0,
+      "ongoing": 4
+    },
+    {
+      "name": "刀马旦老成都板凳面(普洱店)",
+      "push": 14,
+      "done": 4,
+      "cancel": 1,
+      "overtime": 0,
       "arrived": 1,
-      "ongoing": 3
+      "ongoing": 9
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 13,
-      "done": 5,
+      "push": 14,
+      "done": 6,
       "cancel": 1,
       "overtime": 0,
-      "arrived": 2,
+      "arrived": 0,
       "ongoing": 7
-    },
-    {
-      "name": "711便利店(普洱创基尚城店)",
-      "push": 5,
-      "done": 0,
-      "cancel": 1,
-      "overtime": 0,
-      "arrived": 2,
-      "ongoing": 4
     }
   ],
   "topOngoing": [
     {
-      "name": "书亦烧仙草(悦城时光里店)",
-      "push": 15,
-      "done": 2,
+      "name": "茶百道·现磨咖啡(阳光悦城店)",
+      "push": 16,
+      "done": 4,
       "cancel": 0,
       "overtime": 0,
-      "arrived": 1,
-      "ongoing": 13
-    },
-    {
-      "name": "惠邻百佳超市(普洱店)",
-      "push": 14,
-      "done": 2,
-      "cancel": 0,
-      "overtime": 0,
-      "arrived": 0,
+      "arrived": 2,
       "ongoing": 12
     },
     {
-      "name": "优购哆超市(普洱店)",
+      "name": "书亦烧仙草(悦城时光里店)",
       "push": 17,
-      "done": 7,
+      "done": 8,
       "cancel": 0,
       "overtime": 0,
       "arrived": 1,
-      "ongoing": 10
+      "ongoing": 9
+    },
+    {
+      "name": "刀马旦老成都板凳面(普洱店)",
+      "push": 14,
+      "done": 4,
+      "cancel": 1,
+      "overtime": 0,
+      "arrived": 1,
+      "ongoing": 9
     }
   ],
-  "merchantCount": 191,
-  "withDone": 101,
+  "merchantCount": 208,
+  "withDone": 135,
   "cardMeals": 0,
+  "scheduleNode": "23:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消近2小时/生成/到店）",
-      "file": "top8_combined_20270102004814.png",
+      "file": "top8_combined_20270102005715.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102004814.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102005715.png"
     }
   ]
 }
