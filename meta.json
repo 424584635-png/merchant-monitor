@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-02 00:26:44",
-  "dydTime": "2027-01-02 00:26:44",
-  "cdydTime": "2027-01-02 00:25:03",
-  "buildTime": "2027-01-02 00:26:45",
+  "dataTime": "2027-01-02 00:36:52",
+  "dydTime": "2027-01-02 00:36:52",
+  "cdydTime": "2027-01-02 00:35:03",
+  "buildTime": "2027-01-02 00:36:53",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-02 今日",
-  "rows": 286,
-  "fullCount": 286,
-  "matchRate": 0.5874125874125874,
+  "rows": 413,
+  "fullCount": 413,
+  "matchRate": 0.6222760290556901,
   "lines": [
     "大网",
     "全城送",
@@ -23,84 +23,84 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 286,
-    "done": 26,
-    "cancel": 7,
+    "push": 413,
+    "done": 79,
+    "cancel": 9,
     "overtime": 0,
-    "arrived": 22,
-    "create": 18,
-    "ongoing": 253
+    "arrived": 27,
+    "create": 31,
+    "ongoing": 325
   },
   "topOvertime": [],
   "topCancel": [
     {
       "name": "全好佳超市(普洱店)",
-      "push": 4,
+      "push": 6,
+      "done": 1,
+      "cancel": 2,
+      "overtime": 0,
+      "arrived": 1,
+      "ongoing": 3
+    },
+    {
+      "name": "711便利店(普洱创基尚城店)",
+      "push": 5,
       "done": 0,
       "cancel": 1,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 3
+      "ongoing": 4
     },
     {
-      "name": "正宗隆江猪脚饭",
+      "name": "美宜佳(三家村云01349号店)",
       "push": 2,
       "done": 0,
       "cancel": 1,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 1
-    },
-    {
-      "name": "吉友超市",
-      "push": 1,
-      "done": 0,
-      "cancel": 1,
-      "overtime": 0,
-      "arrived": 0,
-      "ongoing": 0
     }
   ],
   "topOngoing": [
     {
-      "name": "优购哆超市(普洱店)",
-      "push": 11,
-      "done": 2,
+      "name": "惠邻百佳超市(普洱店)",
+      "push": 13,
+      "done": 0,
       "cancel": 0,
       "overtime": 0,
       "arrived": 0,
-      "ongoing": 9
+      "ongoing": 13
     },
     {
       "name": "书亦烧仙草(悦城时光里店)",
-      "push": 9,
+      "push": 13,
       "done": 1,
+      "cancel": 0,
+      "overtime": 0,
+      "arrived": 0,
+      "ongoing": 12
+    },
+    {
+      "name": "优购哆超市(普洱店)",
+      "push": 13,
+      "done": 5,
       "cancel": 0,
       "overtime": 0,
       "arrived": 1,
       "ongoing": 8
-    },
-    {
-      "name": "开心邻里(普洱店)",
-      "push": 8,
-      "done": 1,
-      "cancel": 0,
-      "overtime": 0,
-      "arrived": 0,
-      "ongoing": 7
     }
   ],
-  "merchantCount": 150,
-  "withDone": 21,
+  "merchantCount": 176,
+  "withDone": 62,
   "cardMeals": 0,
   "scheduleNode": "23:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消近2小时/生成/到店）",
-      "file": "top8_combined_20270102002645.png",
+      "file": "top8_combined_20270102003653.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102002645.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102003653.png"
     }
   ]
 }
