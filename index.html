@@ -76,7 +76,7 @@ table.hTbl td{padding:6px 9px;border-bottom:1px solid #f0f2f8;white-space:nowrap
 <div id="bootLoading" class="bootload">数据加载中…</div>
 <div class="app">
  <header class="topbar">
-  <div class="brand"><div class="logo">盯</div><div><h1>城代运单 · 思茅区今日分板块经营看板</h1><p>仅今天 <b>2027-01-01</b>　·　数据更新时间 2027-01-01 23:45:05</p></div></div>
+  <div class="brand"><div class="logo">盯</div><div><h1>城代运单 · 思茅区今日分板块经营看板</h1><p>仅今天 <b>2027-01-01</b>　·　数据更新时间 2027-01-01 23:54:30</p></div></div>
   <div class="bar-row">
    <nav class="tabs"><button class="tab active" data-board="b1"><span class="ico">01</span> 大盘汇总</button><button class="tab" data-board="b2"><span class="ico">02</span> 时段维度</button></nav>
    <div class="globals"><span class="gl">全局筛选</span>
@@ -87,8 +87,8 @@ table.hTbl td{padding:6px 9px;border-bottom:1px solid #f0f2f8;white-space:nowrap
   </div>
  <div style="margin:14px 0 0;padding:10px 14px;background:#fff;border:1px solid #dfe7fb;border-left:4px solid #4f6ef7;border-radius:8px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:12px;color:#5b6478">
   <span style="display:inline-flex;align-items:center;gap:8px"><span style="width:8px;height:8px;border-radius:50%;background:#10b981;box-shadow:0 0 0 3px rgba(16,185,129,.18)"></span><b style="color:#1f2937">数据更新时间</b><b style="color:#3c56d8;font-variant-numeric:tabular-nums">2027-01-01 23:45:03</b></span>
-  <span>盯运单明细：2027-01-01 23:45:03</span><span>城代全量运单：2027-01-01 23:42:34</span><span>页面生成：2027-01-01 23:45:05</span>
-  <span style="margin-left:auto;color:#8b95ac">本地自动更新 · GitHub Pages 托管</span></div><script>window.__BUILD_TIME="2027-01-01 23:45:05"</script>
+  <span>盯运单明细：2027-01-01 23:45:03</span><span>城代全量运单：2027-01-01 23:42:34</span><span>页面生成：2027-01-01 23:54:44</span>
+  <span style="margin-left:auto;color:#8b95ac">本地自动更新 · GitHub Pages 托管</span></div><script>window.__BUILD_TIME="2027-01-01 23:54:44"</script>
  </header>
  <section class="lp-sec">
   <div class="panel"><div class="ph"><h3>长时间未完成配送 · 商户汇总（超 <span id="lpMinTxt"></span> 分钟）</h3><div class="tools"><button class="btn" id="exLpSum">导出CSV</button></div></div>
@@ -96,8 +96,8 @@ table.hTbl td{padding:6px 9px;border-bottom:1px solid #f0f2f8;white-space:nowrap
    <div class="tablewrap"><table id="lpSumTbl"><thead><tr><th>商户名称</th><th>物流Id</th><th>超时订单数</th><th>最久等待(分钟)</th></tr></thead><tbody id="lpSumBody"></tbody></table></div>
   </div>
   <div class="panel"><div class="ph"><h3>长时间未完成配送的订单明细（<span id="lpCount"></span> 单）</h3>
-   <div class="tools"><input id="lpq" placeholder="搜索商户名称 / 物流Id / 订单号 / 骑手 / 手机号 / 备注 / 登记人"><button class="btn" id="exLp">导出CSV</button><button class="btn" id="exReg">导出登记</button><button class="btn" id="imRegBtn">导入登记</button><input type="file" id="imReg" accept=".json,application/json" style="display:none"></div></div>
-   <div class="tablewrap"><table id="lpTbl"><thead><tr><th>物流Id</th><th>商户名称</th><th>订单号</th><th>用户下单时间</th><th>配送状态</th><th>运力线</th><th>骑手名字</th><th>骑手Id</th><th>骑手手机号</th><th>备注</th><th>登记人</th></tr></thead><tbody id="lpBody"></tbody></table></div>
+   <div class="tools"><select id="lpBiz" style="border:1px solid #dfe5f0;border-radius:7px;padding:6px 9px;font-size:12px;color:#1c2434;background:#fff;outline:none"><option value="大网" selected>大网</option><option value="">全部业务线</option></select><input id="lpq" placeholder="搜索商户名称 / 物流Id / 订单号 / 骑手 / 手机号 / 备注 / 登记人"><button class="btn" id="exLp">导出CSV</button><button class="btn" id="exReg">导出登记</button><button class="btn" id="imRegBtn">导入登记</button><input type="file" id="imReg" accept=".json,application/json" style="display:none"></div></div>
+   <div class="tablewrap"><table id="lpTbl"><thead><tr><th>物流Id</th><th>商户名称</th><th>业务线</th><th>订单号</th><th>用户下单时间</th><th>配送状态</th><th>运力线</th><th>骑手名字</th><th>骑手Id</th><th>骑手手机号</th><th>备注</th><th>登记人</th></tr></thead><tbody id="lpBody"></tbody></table></div>
   </div>
  </section>
  <section id="b1" class="board active">
@@ -131,7 +131,7 @@ table.hTbl td{padding:6px 9px;border-bottom:1px solid #f0f2f8;white-space:nowrap
  </section>
 </div>
 <div class="overlay" id="overlay" hidden><div class="modal"><div class="mh"><div><h3 id="drillTitle"></h3><p id="drillSub"></p></div><button class="close" id="drillClose">✕</button></div><div class="tablewrap"><table id="drillTbl"><thead><tr id="drillHead"></tr></thead><tbody id="drillBody"></tbody></table></div></div></div>
-<script src="data.js?v=20270101234503"></script><script>
+<script src="data.js?v=20270101235423"></script><script>
 const D=window.__BOARD_DATA;
 const C=[['r','物流Id',0],['n','商户名称',0],['l','业务线',0],['o','发单模式（配送模式）',0],['push','推单',1],['done','完单',1],['ongoing','配送中订单',1],['cancel','取消单',2],['create','生成运单',2],['arrived','配送骑手到店',2],['overtime','超时单',2]];
 const HL={cancel:'cancel',overtime:'overtime',arrived:'arrived',create:'create'};
@@ -278,12 +278,12 @@ const REG_KEY='lp_reg_'+String(D.today||'').replace(/-/g,'');
 function regAll(){try{return JSON.parse(localStorage.getItem('lp_reg_cloud_v1')||'{}')}catch(e){return {}}}
 function getReg(){const a=regAll();return a[REG_KEY]||{};}
 function saveReg(pid,k,v){const a=regAll();const day=a[REG_KEY]=a[REG_KEY]||{};const e=day[pid]=day[pid]||{bz:'',bzT:0,djr:'',djrT:0};if(e[k]===v)return;e[k]=v;e[k+'T']=Date.now();localStorage.setItem('lp_reg_cloud_v1',JSON.stringify(a));queueRegPush();}
-const LP_HEAD=['物流Id','商户名称','订单号','用户下单时间','配送状态','运力线','骑手名字','骑手Id','骑手手机号','备注','登记人'];
+const LP_HEAD=['物流Id','商户名称','业务线','订单号','用户下单时间','配送状态','运力线','骑手名字','骑手Id','骑手手机号','备注','登记人'];
 const escH=v=>String(v==null?'':v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 function lpCells(o,rg,editable){
  let h='';
- const base=[o.r,o.n,o.pid,o.ct,o.st,o.line,o.knightName,o.knightId,o.phone];
- for(let i=0;i<base.length;i++)h+='<td'+(i>=2?' class="n"':'')+'>'+escH(base[i]==null?'-':base[i])+'</td>';
+ const base=[o.r,o.n,o.biz||'-',o.pid,o.ct,o.st,o.line,o.knightName,o.knightId,o.phone];
+ for(let i=0;i<base.length;i++)h+='<td'+(i>=3?' class="n"':'')+'>'+escH(base[i]==null?'-':base[i])+'</td>';
  if(editable){
   h+='<td><input class="regin" data-pid="'+escH(o.pid)+'" data-k="bz" value="'+escH((rg&&rg.bz)||'')+'" placeholder="填写备注"></td>';
   const DJRS=['黄鑫','余犇','袁加林'];
@@ -299,18 +299,19 @@ function lpCells(o,rg,editable){
  return h;
 }
 function lpMatch(o,rg,q){
- return !q||[o.r,o.n,o.pid,o.knightName,o.knightId,o.phone,o.line,o.st,(rg&&rg.bz)||'',(rg&&rg.djr)||''].some(v=>String(v||'').toLowerCase().includes(q));
+ return !q||[o.r,o.n,(o.biz||'大网'),o.pid,o.knightName,o.knightId,o.phone,o.line,o.st,(rg&&rg.bz)||'',(rg&&rg.djr)||''].some(v=>String(v||'').toLowerCase().includes(q));
 }
 function renderLongPending(){
  const q=($('lpq').value||'').trim().toLowerCase();
+ const biz=$('lpBiz').value||'';
  const reg=getReg();
- const rows=(D.longPending||[]).filter(o=>lpMatch(o,reg[o.pid],q)).sort((a,b)=>b.wait-a.wait);
+ const rows=(D.longPending||[]).filter(o=>(!biz||(o.biz||'大网')===biz)&&lpMatch(o,reg[o.pid],q)).sort((a,b)=>b.wait-a.wait);
  window._lpRows=rows;
  $('lpCount').textContent=rows.length;
- $('lpBody').innerHTML=rows.length?rows.map(o=>'<tr>'+lpCells(o,reg[o.pid],true)+'</tr>').join(''):'<tr><td colspan="11" class="hint">当前筛选下无长时间未完成订单</td></tr>';
+ $('lpBody').innerHTML=rows.length?rows.map(o=>'<tr>'+lpCells(o,reg[o.pid],true)+'</tr>').join(''):'<tr><td colspan="12" class="hint">当前筛选下无长时间未完成订单</td></tr>';
 }
 function lpTableHtml(rows,reg){
- const body=rows.length?rows.map(o=>'<tr>'+lpCells(o,reg[o.pid],false)+'</tr>').join(''):'<tr><td colspan="11" class="hint">该轮无订单</td></tr>';
+ const body=rows.length?rows.map(o=>'<tr>'+lpCells(o,reg[o.pid],false)+'</tr>').join(''):'<tr><td colspan="12" class="hint">该轮无订单</td></tr>';
  return '<div class="tablewrap"><table class="hTbl"><thead><tr>'+LP_HEAD.map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+body+'</tbody></table></div>';
 }
 function renderLpHistory(){
@@ -353,19 +354,27 @@ document.addEventListener('change',e=>{
  const pid=el.dataset.pid,k=el.dataset.k,v=el.value||'-';
  document.querySelectorAll('.hreg').forEach(x=>{if(x.dataset.pid===pid&&x.dataset.k===k)x.textContent=v;});
 });
-// ---- 商户汇总：多少商户存在超 N 分钟订单、每商户单数与最久等待 ----
+// ---- 商户汇总：多少商户存在超 N 分钟订单、每商户单数与最久等待（随业务线筛选联动） ----
 function renderLpSummary(){
  $('lpMinTxt').textContent=D.lpMin;
- const rows=D.longPending||[];
+ const biz=$('lpBiz').value||'';
+ const rows=(D.longPending||[]).filter(o=>!biz||(o.biz||'大网')===biz);
  const by=new Map();
  rows.forEach(function(o){const m=by.get(o.r)||{r:o.r,n:o.n,cnt:0,max:0};m.cnt++;if(o.wait>m.max)m.max=o.wait;by.set(o.r,m);});
  const arr=[...by.values()].sort(function(a,b){return b.cnt-a.cnt||b.max-a.max;});
  window._lpSumRows=arr;
- $('lpSumStrip').innerHTML='当前共 <b>'+arr.length+'</b> 个商户存在超 '+D.lpMin+' 分钟未完成订单 · 合计 <b>'+rows.length+'</b> 单';
+ $('lpSumStrip').innerHTML=(biz?'业务线「'+biz+'」：':'')+'当前共 <b>'+arr.length+'</b> 个商户存在超 '+D.lpMin+' 分钟未完成订单 · 合计 <b>'+rows.length+'</b> 单';
  $('lpSumBody').innerHTML=arr.length?arr.map(function(m){return '<tr><td>'+escH(m.n)+'</td><td class="n">'+escH(m.r)+'</td><td class="n"><b>'+m.cnt+'</b></td><td class="n">'+m.max+'</td></tr>';}).join(''):'<tr><td colspan="4" class="hint">当前无长时间未完成订单</td></tr>';
 }
 $('lpq').addEventListener('input',renderLongPending);
 $('lphq').addEventListener('input',renderLpHistory);
+$('lpBiz').addEventListener('change',function(){renderLongPending();renderLpSummary();});
+// 业务线下拉按当天实际出现的业务线动态生成（大网置顶，默认选中大网）
+(function(){
+ const sel=$('lpBiz');const cur=sel.value||'大网';
+ const bizes=[...new Set((D.longPending||[]).map(function(o){return o.biz||'大网';}))].sort(function(a,b){return a==='大网'?-1:(b==='大网'?1:a.localeCompare(b,'zh'));});
+ sel.innerHTML=bizes.map(function(x){return '<option value="'+escH(x)+'"'+(x===cur?' selected':'')+'>'+escH(x)+'</option>';}).join('')+'<option value=""'+(cur===''?' selected':'')+' style="color:#8b95ac">全部业务线</option>';
+})();
 $('exLpSum').addEventListener('click',function(){
  dlCsv('长时间未完成_商户汇总_'+TS()+'.csv',['商户名称','物流Id','超时订单数','最久等待(分钟)'],(window._lpSumRows||[]).map(function(m){return [m.n,m.r,m.cnt,m.max];}));
 });
@@ -382,7 +391,7 @@ $('exBarCancel').addEventListener('click',function(){
 });
 $('exLp').addEventListener('click',function(){
  const reg=getReg();const rows=window._lpRows||[];
- dlCsv('长时间未完成订单明细_'+TS()+'.csv',LP_HEAD,rows.map(function(o){const rg=reg[o.pid]||{};return [o.r,o.n,o.pid,o.ct,o.st,o.line,o.knightName,o.knightId,o.phone,rg.bz||'',rg.djr||'']; }));
+ dlCsv('长时间未完成订单明细_'+TS()+'.csv',LP_HEAD,rows.map(function(o){const rg=reg[o.pid]||{};return [o.r,o.n,o.biz||'-',o.pid,o.ct,o.st,o.line,o.knightName,o.knightId,o.phone,rg.bz||'',rg.djr||'']; }));
 });
 $('exHeat').addEventListener('click',function(){
  dlCsv('时段指标热力总览_'+TS()+'.csv',['时段'].concat(D.fields.map(function(f){return f.label;})),AGG.slots.map(function(s){return [s].concat(D.fields.map(function(f){return AGG.slotData[s].summary[f.k];}));}));
@@ -393,7 +402,7 @@ $('exSlot').addEventListener('click',function(){
 });
 $('exHist').addEventListener('click',function(){
  const reg=getReg();const rows=[];
- (D.lpHistory||[]).forEach(function(h){(h.rows||[]).forEach(function(o){const rg=reg[o.pid]||{};rows.push([h.t,o.r,o.n,o.pid,o.ct,o.st,o.line,o.knightName,o.knightId,o.phone,rg.bz||'',rg.djr||'']);});});
+ (D.lpHistory||[]).forEach(function(h){(h.rows||[]).forEach(function(o){const rg=reg[o.pid]||{};rows.push([h.t,o.r,o.n,o.biz||'-',o.pid,o.ct,o.st,o.line,o.knightName,o.knightId,o.phone,rg.bz||'',rg.djr||'']);});});
  dlCsv('长时间未完成_播报历史_'+TS()+'.csv',['播报时间'].concat(LP_HEAD),rows);
 });
 // ---- 登记信息导出 / 导入（JSON，共享存储下的备用通道） ----
