@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-01 22:45:04",
-  "dydTime": "2027-01-01 22:45:04",
-  "cdydTime": "2027-01-01 22:42:31",
-  "buildTime": "2027-01-01 22:50:10",
+  "dataTime": "2027-01-01 22:55:13",
+  "dydTime": "2027-01-01 22:55:13",
+  "cdydTime": "2027-01-01 22:52:30",
+  "buildTime": "2027-01-01 22:55:15",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-01 今日",
-  "rows": 36564,
-  "fullCount": 36564,
-  "matchRate": 0.2501367465266382,
+  "rows": 36812,
+  "fullCount": 36812,
+  "matchRate": 0.24671302836031728,
   "lines": [
     "大网",
     "全城送",
@@ -23,111 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 36564,
-    "done": 35056,
-    "cancel": 683,
-    "overtime": 427,
-    "arrived": 66,
-    "create": 94,
-    "ongoing": 825
+    "push": 36812,
+    "done": 35336,
+    "cancel": 690,
+    "overtime": 418,
+    "arrived": 68,
+    "create": 95,
+    "ongoing": 786
   },
   "topOvertime": [
     {
-      "name": "优购哆超市(普洱店)",
-      "push": 395,
-      "done": 372,
+      "name": "全好佳超市(普洱店)",
+      "push": 252,
+      "done": 240,
       "cancel": 7,
       "overtime": 8,
-      "arrived": 0,
+      "arrived": 1,
+      "ongoing": 5
+    },
+    {
+      "name": "开心邻里(普洱店)",
+      "push": 423,
+      "done": 393,
+      "cancel": 14,
+      "overtime": 7,
+      "arrived": 1,
       "ongoing": 16
     },
     {
-      "name": "蟹",
-      "push": 279,
-      "done": 251,
-      "cancel": 24,
-      "overtime": 7,
-      "arrived": 0,
-      "ongoing": 4
-    },
-    {
-      "name": "全好佳超市(普洱店)",
-      "push": 249,
-      "done": 239,
+      "name": "优购哆超市(普洱店)",
+      "push": 401,
+      "done": 376,
       "cancel": 7,
       "overtime": 7,
       "arrived": 0,
-      "ongoing": 3
+      "ongoing": 18
     }
   ],
   "topCancel": [
     {
       "name": "蟹",
-      "push": 279,
-      "done": 251,
+      "push": 281,
+      "done": 253,
       "cancel": 24,
-      "overtime": 7,
+      "overtime": 6,
       "arrived": 0,
       "ongoing": 4
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 418,
-      "done": 384,
+      "push": 423,
+      "done": 393,
       "cancel": 14,
-      "overtime": 4,
+      "overtime": 7,
       "arrived": 1,
-      "ongoing": 20
+      "ongoing": 16
     },
     {
-      "name": "京东便利店",
-      "push": 29,
-      "done": 17,
+      "name": "快邻达超市(普洱店)",
+      "push": 504,
+      "done": 484,
       "cancel": 12,
-      "overtime": 3,
+      "overtime": 4,
       "arrived": 0,
-      "ongoing": 0
+      "ongoing": 8
     }
   ],
   "topOngoing": [
     {
-      "name": "开心邻里(普洱店)",
-      "push": 418,
-      "done": 384,
-      "cancel": 14,
-      "overtime": 4,
-      "arrived": 1,
+      "name": "德克士振兴店",
+      "push": 200,
+      "done": 179,
+      "cancel": 1,
+      "overtime": 0,
+      "arrived": 8,
       "ongoing": 20
     },
     {
       "name": "优购哆超市(普洱店)",
-      "push": 395,
-      "done": 372,
+      "push": 401,
+      "done": 376,
       "cancel": 7,
-      "overtime": 8,
+      "overtime": 7,
       "arrived": 0,
-      "ongoing": 16
+      "ongoing": 18
     },
     {
-      "name": "封二烧烤",
-      "push": 87,
-      "done": 71,
-      "cancel": 0,
-      "overtime": 1,
-      "arrived": 0,
+      "name": "开心邻里(普洱店)",
+      "push": 423,
+      "done": 393,
+      "cancel": 14,
+      "overtime": 7,
+      "arrived": 1,
       "ongoing": 16
     }
   ],
-  "merchantCount": 1662,
-  "withDone": 1622,
-  "cardMeals": 0,
+  "merchantCount": 1663,
+  "withDone": 1626,
+  "cardMeals": 1,
+  "scheduleNode": "22:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）+ 长时间未完成明细",
-      "file": "top8_combined_20270101225010.png",
+      "file": "top8_combined_20270101225515.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101225010.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101225515.png"
     }
   ]
 }
