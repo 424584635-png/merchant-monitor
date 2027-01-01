@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-01 19:55:11",
-  "dydTime": "2027-01-01 19:55:11",
-  "cdydTime": "2027-01-01 19:52:29",
-  "buildTime": "2027-01-01 19:55:14",
+  "dataTime": "2027-01-01 20:04:46",
+  "dydTime": "2027-01-01 20:04:46",
+  "cdydTime": "2027-01-01 20:02:29",
+  "buildTime": "2027-01-01 20:04:50",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-01 今日",
-  "rows": 31192,
-  "fullCount": 31192,
-  "matchRate": 0.2969992305719415,
+  "rows": 31592,
+  "fullCount": 31592,
+  "matchRate": 0.2674411243352747,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 31192,
-    "done": 29433,
-    "cancel": 595,
-    "overtime": 407,
-    "arrived": 108,
-    "create": 83,
-    "ongoing": 1164
+    "push": 31592,
+    "done": 29840,
+    "cancel": 601,
+    "overtime": 359,
+    "arrived": 117,
+    "create": 98,
+    "ongoing": 1151
   },
   "topOvertime": [
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 416,
-      "done": 383,
-      "cancel": 9,
-      "overtime": 9,
-      "arrived": 3,
-      "ongoing": 24
+      "name": "老白族凉粉(二十多年老字号)",
+      "push": 287,
+      "done": 279,
+      "cancel": 3,
+      "overtime": 8,
+      "arrived": 0,
+      "ongoing": 5
     },
     {
-      "name": "茶百道(普洱学院店)",
-      "push": 80,
-      "done": 72,
-      "cancel": 0,
-      "overtime": 8,
+      "name": "古茗(普洱悦城时光里店)",
+      "push": 160,
+      "done": 150,
+      "cancel": 2,
+      "overtime": 5,
       "arrived": 1,
       "ongoing": 8
     },
     {
-      "name": "优购哆超市(普洱店)",
-      "push": 323,
-      "done": 310,
-      "cancel": 7,
-      "overtime": 7,
-      "arrived": 0,
-      "ongoing": 6
+      "name": "茶百道(普洱学院店)",
+      "push": 82,
+      "done": 74,
+      "cancel": 0,
+      "overtime": 5,
+      "arrived": 2,
+      "ongoing": 8
     }
   ],
   "topCancel": [
     {
       "name": "蟹",
-      "push": 246,
-      "done": 217,
+      "push": 248,
+      "done": 218,
       "cancel": 22,
-      "overtime": 2,
+      "overtime": 4,
       "arrived": 0,
-      "ongoing": 7
+      "ongoing": 8
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 326,
-      "done": 303,
+      "push": 334,
+      "done": 305,
       "cancel": 14,
-      "overtime": 6,
-      "arrived": 0,
-      "ongoing": 9
+      "overtime": 4,
+      "arrived": 4,
+      "ongoing": 15
     },
     {
       "name": "京东便利店",
       "push": 29,
       "done": 17,
       "cancel": 12,
-      "overtime": 4,
+      "overtime": 2,
       "arrived": 0,
       "ongoing": 0
     }
   ],
   "topOngoing": [
     {
-      "name": "快邻达超市(普洱店)",
-      "push": 416,
-      "done": 383,
-      "cancel": 9,
-      "overtime": 9,
-      "arrived": 3,
-      "ongoing": 24
-    },
-    {
       "name": "浅草风(普洱广场店)",
-      "push": 416,
-      "done": 388,
+      "push": 426,
+      "done": 396,
       "cancel": 4,
-      "overtime": 4,
-      "arrived": 3,
-      "ongoing": 24
+      "overtime": 2,
+      "arrived": 6,
+      "ongoing": 26
     },
     {
-      "name": "淘宝便利店(普洱店)",
-      "push": 265,
-      "done": 241,
-      "cancel": 7,
+      "name": "快邻达超市(普洱店)",
+      "push": 424,
+      "done": 390,
+      "cancel": 9,
+      "overtime": 3,
+      "arrived": 0,
+      "ongoing": 25
+    },
+    {
+      "name": "开心邻里(普洱店)",
+      "push": 334,
+      "done": 305,
+      "cancel": 14,
       "overtime": 4,
-      "arrived": 1,
-      "ongoing": 17
+      "arrived": 4,
+      "ongoing": 15
     }
   ],
-  "merchantCount": 1598,
-  "withDone": 1555,
-  "cardMeals": 1,
+  "merchantCount": 1604,
+  "withDone": 1558,
+  "cardMeals": 2,
   "scheduleNode": "18:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）+ 长时间未完成明细",
-      "file": "top8_combined_20270101195514.png",
+      "file": "top8_combined_20270101200450.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101195514.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101200450.png"
     }
   ]
 }
