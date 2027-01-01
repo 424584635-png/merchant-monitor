@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-01 10:04:35",
-  "dydTime": "2027-01-01 10:04:35",
-  "cdydTime": "2027-01-01 10:02:23",
-  "buildTime": "2027-01-01 10:04:36",
+  "dataTime": "2027-01-01 10:14:50",
+  "dydTime": "2027-01-01 10:14:50",
+  "cdydTime": "2027-01-01 10:12:23",
+  "buildTime": "2027-01-01 10:14:51",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-01 今日",
-  "rows": 5062,
-  "fullCount": 5062,
-  "matchRate": 0.23152903990517582,
+  "rows": 5321,
+  "fullCount": 5321,
+  "matchRate": 0.22476978011651946,
   "lines": [
     "大网",
     "全城送",
@@ -23,41 +23,41 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 5062,
-    "done": 4141,
-    "cancel": 159,
-    "overtime": 29,
-    "arrived": 39,
-    "create": 158,
-    "ongoing": 762
+    "push": 5321,
+    "done": 4341,
+    "cancel": 161,
+    "overtime": 32,
+    "arrived": 49,
+    "create": 178,
+    "ongoing": 819
   },
   "topOvertime": [
     {
       "name": "开心邻里(普洱店)",
-      "push": 81,
-      "done": 69,
+      "push": 87,
+      "done": 72,
       "cancel": 3,
       "overtime": 2,
       "arrived": 0,
-      "ongoing": 9
+      "ongoing": 12
     },
     {
-      "name": "邱记油蒸包子（茶城大道店）",
-      "push": 12,
-      "done": 11,
-      "cancel": 0,
+      "name": "蟹",
+      "push": 44,
+      "done": 33,
+      "cancel": 6,
       "overtime": 2,
       "arrived": 0,
-      "ongoing": 1
+      "ongoing": 5
     },
     {
       "name": "百姓酸醋米线",
       "push": 7,
-      "done": 4,
+      "done": 5,
       "cancel": 0,
       "overtime": 2,
-      "arrived": 0,
-      "ongoing": 3
+      "arrived": 1,
+      "ongoing": 2
     }
   ],
   "topCancel": [
@@ -92,43 +92,43 @@
   "topOngoing": [
     {
       "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 111,
-      "done": 82,
+      "push": 117,
+      "done": 89,
       "cancel": 0,
       "overtime": 1,
       "arrived": 0,
-      "ongoing": 29
+      "ongoing": 28
     },
     {
-      "name": "淘宝便利店(普洱店)",
-      "push": 88,
-      "done": 69,
-      "cancel": 3,
+      "name": "霸王茶姬(雅侎之星店)",
+      "push": 16,
+      "done": 0,
+      "cancel": 0,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 16
     },
     {
-      "name": "霸王茶姬(雅侎之星店)",
-      "push": 13,
-      "done": 0,
+      "name": "霸王茶姬(普洱创基店)",
+      "push": 20,
+      "done": 7,
       "cancel": 0,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 13
     }
   ],
-  "merchantCount": 712,
-  "withDone": 570,
+  "merchantCount": 750,
+  "withDone": 590,
   "cardMeals": 0,
   "scheduleNode": "23:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）+ 长时间未完成明细",
-      "file": "top8_combined_20270101100436.png",
+      "file": "top8_combined_20270101101451.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101100436.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101101451.png"
     }
   ]
 }
