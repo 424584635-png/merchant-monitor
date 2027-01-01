@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-01 22:55:13",
-  "dydTime": "2027-01-01 22:55:13",
-  "cdydTime": "2027-01-01 22:52:30",
-  "buildTime": "2027-01-01 22:55:15",
+  "dataTime": "2027-01-01 23:05:22",
+  "dydTime": "2027-01-01 23:05:22",
+  "cdydTime": "2027-01-01 23:02:37",
+  "buildTime": "2027-01-01 23:05:24",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-01 今日",
-  "rows": 36812,
-  "fullCount": 36812,
-  "matchRate": 0.24671302836031728,
+  "rows": 37065,
+  "fullCount": 37065,
+  "matchRate": 0.2509105625252934,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 36812,
-    "done": 35336,
-    "cancel": 690,
-    "overtime": 418,
-    "arrived": 68,
-    "create": 95,
-    "ongoing": 786
+    "push": 37065,
+    "done": 35579,
+    "cancel": 698,
+    "overtime": 435,
+    "arrived": 71,
+    "create": 91,
+    "ongoing": 788
   },
   "topOvertime": [
     {
-      "name": "全好佳超市(普洱店)",
-      "push": 252,
-      "done": 240,
-      "cancel": 7,
+      "name": "快邻达超市(普洱店)",
+      "push": 511,
+      "done": 485,
+      "cancel": 12,
       "overtime": 8,
       "arrived": 1,
-      "ongoing": 5
-    },
-    {
-      "name": "开心邻里(普洱店)",
-      "push": 423,
-      "done": 393,
-      "cancel": 14,
-      "overtime": 7,
-      "arrived": 1,
-      "ongoing": 16
+      "ongoing": 14
     },
     {
       "name": "优购哆超市(普洱店)",
-      "push": 401,
-      "done": 376,
+      "push": 405,
+      "done": 384,
       "cancel": 7,
       "overtime": 7,
       "arrived": 0,
-      "ongoing": 18
+      "ongoing": 14
+    },
+    {
+      "name": "朱小小螺蛳粉(普洱店)",
+      "push": 171,
+      "done": 158,
+      "cancel": 2,
+      "overtime": 7,
+      "arrived": 0,
+      "ongoing": 11
     }
   ],
   "topCancel": [
     {
       "name": "蟹",
-      "push": 281,
-      "done": 253,
+      "push": 282,
+      "done": 254,
       "cancel": 24,
-      "overtime": 6,
+      "overtime": 4,
       "arrived": 0,
       "ongoing": 4
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 423,
-      "done": 393,
+      "push": 433,
+      "done": 400,
       "cancel": 14,
-      "overtime": 7,
-      "arrived": 1,
-      "ongoing": 16
+      "overtime": 6,
+      "arrived": 2,
+      "ongoing": 19
     },
     {
       "name": "快邻达超市(普洱店)",
-      "push": 504,
-      "done": 484,
+      "push": 511,
+      "done": 485,
       "cancel": 12,
-      "overtime": 4,
-      "arrived": 0,
-      "ongoing": 8
+      "overtime": 8,
+      "arrived": 1,
+      "ongoing": 14
     }
   ],
   "topOngoing": [
     {
+      "name": "开心邻里(普洱店)",
+      "push": 433,
+      "done": 400,
+      "cancel": 14,
+      "overtime": 6,
+      "arrived": 2,
+      "ongoing": 19
+    },
+    {
       "name": "德克士振兴店",
       "push": 200,
-      "done": 179,
+      "done": 183,
       "cancel": 1,
-      "overtime": 0,
-      "arrived": 8,
-      "ongoing": 20
-    },
-    {
-      "name": "优购哆超市(普洱店)",
-      "push": 401,
-      "done": 376,
-      "cancel": 7,
-      "overtime": 7,
-      "arrived": 0,
-      "ongoing": 18
-    },
-    {
-      "name": "开心邻里(普洱店)",
-      "push": 423,
-      "done": 393,
-      "cancel": 14,
-      "overtime": 7,
-      "arrived": 1,
+      "overtime": 2,
+      "arrived": 9,
       "ongoing": 16
+    },
+    {
+      "name": "快邻达超市(普洱店)",
+      "push": 511,
+      "done": 485,
+      "cancel": 12,
+      "overtime": 8,
+      "arrived": 1,
+      "ongoing": 14
     }
   ],
-  "merchantCount": 1663,
-  "withDone": 1626,
+  "merchantCount": 1666,
+  "withDone": 1627,
   "cardMeals": 1,
   "scheduleNode": "22:00",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消/生成/配送中/到店）+ 长时间未完成明细",
-      "file": "top8_combined_20270101225515.png",
+      "file": "top8_combined_20270101230524.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101225515.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270101230524.png"
     }
   ]
 }
