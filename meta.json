@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-02 13:27:52",
-  "dydTime": "2027-01-02 13:27:52",
-  "cdydTime": "2027-01-02 13:25:14",
-  "buildTime": "2027-01-02 13:27:57",
+  "dataTime": "2027-01-02 13:38:01",
+  "dydTime": "2027-01-02 13:38:01",
+  "cdydTime": "2027-01-02 13:35:08",
+  "buildTime": "2027-01-02 13:38:09",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-02 今日",
-  "rows": 14084,
-  "fullCount": 14084,
-  "matchRate": 0.588327179778472,
+  "rows": 14484,
+  "fullCount": 14484,
+  "matchRate": 0.5800883733775201,
   "lines": [
     "大网",
     "全城送",
@@ -23,13 +23,13 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 14084,
-    "done": 12453,
-    "cancel": 223,
-    "overtime": 261,
-    "arrived": 128,
-    "create": 102,
-    "ongoing": 1408
+    "push": 14484,
+    "done": 12900,
+    "cancel": 231,
+    "overtime": 239,
+    "arrived": 117,
+    "create": 104,
+    "ongoing": 1353
   },
   "topOvertime": [
     {
@@ -37,98 +37,98 @@
       "push": 134,
       "done": 132,
       "cancel": 0,
-      "overtime": 24,
+      "overtime": 18,
       "arrived": 0,
       "ongoing": 2
     },
     {
-      "name": "佤老表佤香鸡",
-      "push": 55,
-      "done": 52,
-      "cancel": 0,
-      "overtime": 8,
+      "name": "福苑老街牛肉米干(人民路老店)",
+      "push": 292,
+      "done": 279,
+      "cancel": 3,
+      "overtime": 6,
       "arrived": 0,
-      "ongoing": 3
+      "ongoing": 10
     },
     {
       "name": "淘宝便利店(普洱店)",
-      "push": 122,
-      "done": 111,
-      "cancel": 3,
-      "overtime": 5,
-      "arrived": 0,
-      "ongoing": 8
+      "push": 127,
+      "done": 112,
+      "cancel": 4,
+      "overtime": 6,
+      "arrived": 1,
+      "ongoing": 11
     }
   ],
   "topCancel": [
     {
       "name": "杨",
       "push": 89,
-      "done": 66,
-      "cancel": 10,
-      "overtime": 1,
+      "done": 72,
+      "cancel": 11,
+      "overtime": 0,
       "arrived": 0,
-      "ongoing": 13
+      "ongoing": 6
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 175,
-      "done": 152,
-      "cancel": 7,
+      "push": 183,
+      "done": 155,
+      "cancel": 8,
       "overtime": 1,
-      "arrived": 1,
-      "ongoing": 16
+      "arrived": 0,
+      "ongoing": 20
     },
     {
       "name": "全好佳超市(普洱店)",
-      "push": 104,
-      "done": 87,
+      "push": 106,
+      "done": 91,
       "cancel": 5,
       "overtime": 2,
-      "arrived": 3,
-      "ongoing": 12
+      "arrived": 1,
+      "ongoing": 10
     }
   ],
   "topOngoing": [
     {
       "name": "浅草风(普洱广场店)",
-      "push": 126,
-      "done": 87,
+      "push": 132,
+      "done": 94,
       "cancel": 2,
-      "overtime": 0,
-      "arrived": 13,
-      "ongoing": 37
-    },
-    {
-      "name": "沃尔玛(林源路店)",
-      "push": 109,
-      "done": 90,
-      "cancel": 2,
-      "overtime": 0,
-      "arrived": 2,
-      "ongoing": 17
+      "overtime": 1,
+      "arrived": 10,
+      "ongoing": 36
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 175,
-      "done": 152,
-      "cancel": 7,
+      "push": 183,
+      "done": 155,
+      "cancel": 8,
       "overtime": 1,
+      "arrived": 0,
+      "ongoing": 20
+    },
+    {
+      "name": "喜茶(普洱雅侎之星店)",
+      "push": 70,
+      "done": 52,
+      "cancel": 1,
+      "overtime": 2,
       "arrived": 1,
-      "ongoing": 16
+      "ongoing": 17
     }
   ],
-  "merchantCount": 1297,
-  "withDone": 1251,
-  "cardMeals": 3,
-  "scheduleNode": "12:00",
+  "merchantCount": 1307,
+  "withDone": 1263,
+  "cardMeals": 2,
+  "scheduleNode": "13:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消近2小时/生成/到店）",
-      "file": "top8_combined_20270102132757.png",
+      "file": "top8_combined_20270102133809.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102132757.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102133809.png"
     }
   ]
 }
