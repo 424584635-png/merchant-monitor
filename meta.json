@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-02 16:17:31",
-  "dydTime": "2027-01-02 16:17:31",
-  "cdydTime": "2027-01-02 16:15:08",
-  "buildTime": "2027-01-02 16:17:34",
+  "dataTime": "2027-01-02 16:27:44",
+  "dydTime": "2027-01-02 16:27:44",
+  "cdydTime": "2027-01-02 16:25:08",
+  "buildTime": "2027-01-02 16:27:47",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-02 今日",
-  "rows": 19979,
-  "fullCount": 19979,
-  "matchRate": 0.4221432504129336,
+  "rows": 20272,
+  "fullCount": 20272,
+  "matchRate": 0.439966456195738,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 19979,
-    "done": 18691,
-    "cancel": 316,
-    "overtime": 255,
-    "arrived": 91,
-    "create": 128,
-    "ongoing": 972
+    "push": 20272,
+    "done": 19006,
+    "cancel": 324,
+    "overtime": 242,
+    "arrived": 72,
+    "create": 126,
+    "ongoing": 942
   },
   "topOvertime": [
     {
       "name": "瓦香鸡米饭(普洱学院东区食堂店)",
-      "push": 146,
-      "done": 139,
+      "push": 150,
+      "done": 141,
       "cancel": 0,
       "overtime": 13,
+      "arrived": 0,
+      "ongoing": 9
+    },
+    {
+      "name": "老挝糯米饭(普洱本地好店）",
+      "push": 167,
+      "done": 160,
+      "cancel": 0,
+      "overtime": 7,
       "arrived": 0,
       "ongoing": 7
     },
     {
-      "name": "优购哆超市(普洱店)",
-      "push": 212,
-      "done": 195,
-      "cancel": 4,
-      "overtime": 8,
-      "arrived": 0,
-      "ongoing": 13
-    },
-    {
-      "name": "淘宝便利店(普洱店)",
-      "push": 178,
-      "done": 162,
-      "cancel": 6,
-      "overtime": 6,
+      "name": "开心邻里(普洱店)",
+      "push": 259,
+      "done": 241,
+      "cancel": 9,
+      "overtime": 5,
       "arrived": 1,
-      "ongoing": 10
+      "ongoing": 9
     }
   ],
   "topCancel": [
     {
       "name": "杨",
-      "push": 131,
-      "done": 113,
-      "cancel": 13,
-      "overtime": 2,
-      "arrived": 1,
+      "push": 134,
+      "done": 115,
+      "cancel": 14,
+      "overtime": 3,
+      "arrived": 0,
       "ongoing": 5
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 256,
-      "done": 234,
+      "push": 259,
+      "done": 241,
       "cancel": 9,
-      "overtime": 3,
-      "arrived": 3,
-      "ongoing": 13
+      "overtime": 5,
+      "arrived": 1,
+      "ongoing": 9
     },
     {
       "name": "全好佳超市(普洱店)",
-      "push": 161,
-      "done": 143,
+      "push": 163,
+      "done": 146,
       "cancel": 7,
-      "overtime": 3,
-      "arrived": 0,
-      "ongoing": 11
+      "overtime": 2,
+      "arrived": 1,
+      "ongoing": 10
     }
   ],
   "topOngoing": [
     {
-      "name": "浅草风(普洱广场店)",
-      "push": 257,
-      "done": 227,
-      "cancel": 4,
-      "overtime": 1,
-      "arrived": 4,
-      "ongoing": 26
-    },
-    {
       "name": "沃尔玛(林源路店)",
-      "push": 175,
-      "done": 147,
+      "push": 181,
+      "done": 150,
       "cancel": 2,
       "overtime": 0,
-      "arrived": 2,
-      "ongoing": 26
+      "arrived": 7,
+      "ongoing": 29
     },
     {
-      "name": "老白族凉粉(二十多年老字号)",
-      "push": 114,
-      "done": 97,
-      "cancel": 0,
+      "name": "浅草风(普洱广场店)",
+      "push": 260,
+      "done": 239,
+      "cancel": 4,
       "overtime": 1,
-      "arrived": 0,
+      "arrived": 1,
       "ongoing": 17
+    },
+    {
+      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
+      "push": 69,
+      "done": 58,
+      "cancel": 0,
+      "overtime": 0,
+      "arrived": 1,
+      "ongoing": 11
     }
   ],
-  "merchantCount": 1433,
-  "withDone": 1386,
-  "cardMeals": 0,
+  "merchantCount": 1435,
+  "withDone": 1390,
+  "cardMeals": 1,
   "scheduleNode": "15:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消近2小时/生成/到店）",
-      "file": "top8_combined_20270102161734.png",
+      "file": "top8_combined_20270102162747.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102161734.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102162747.png"
     }
   ]
 }
