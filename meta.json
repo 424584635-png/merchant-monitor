@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-02 19:47:44",
-  "dydTime": "2027-01-02 19:47:44",
-  "cdydTime": "2027-01-02 19:45:10",
-  "buildTime": "2027-01-02 19:47:48",
+  "dataTime": "2027-01-02 19:57:46",
+  "dydTime": "2027-01-02 19:57:46",
+  "cdydTime": "2027-01-02 19:55:09",
+  "buildTime": "2027-01-02 19:57:49",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-02 今日",
-  "rows": 29112,
-  "fullCount": 29112,
-  "matchRate": 0.31852844187963725,
+  "rows": 29453,
+  "fullCount": 29453,
+  "matchRate": 0.3091705428988558,
   "lines": [
     "大网",
     "全城送",
@@ -23,57 +23,57 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 29112,
-    "done": 27508,
-    "cancel": 441,
-    "overtime": 235,
-    "arrived": 101,
-    "create": 91,
-    "ongoing": 1163
+    "push": 29453,
+    "done": 27908,
+    "cancel": 446,
+    "overtime": 245,
+    "arrived": 113,
+    "create": 85,
+    "ongoing": 1099
   },
   "topOvertime": [
     {
-      "name": "茶百道(普洱学院店)",
-      "push": 81,
-      "done": 75,
-      "cancel": 2,
+      "name": "快邻达超市(普洱店)",
+      "push": 340,
+      "done": 324,
+      "cancel": 4,
+      "overtime": 6,
+      "arrived": 4,
+      "ongoing": 12
+    },
+    {
+      "name": "优购哆超市(普洱店)",
+      "push": 293,
+      "done": 275,
+      "cancel": 7,
       "overtime": 6,
       "arrived": 0,
-      "ongoing": 4
+      "ongoing": 11
     },
     {
-      "name": "叙围(普洱店)",
-      "push": 245,
-      "done": 231,
-      "cancel": 5,
-      "overtime": 5,
-      "arrived": 2,
-      "ongoing": 9
-    },
-    {
-      "name": "淘宝便利店(普洱店)",
-      "push": 227,
-      "done": 218,
-      "cancel": 7,
-      "overtime": 5,
-      "arrived": 0,
-      "ongoing": 2
+      "name": "全好佳超市(普洱店)",
+      "push": 220,
+      "done": 205,
+      "cancel": 8,
+      "overtime": 6,
+      "arrived": 1,
+      "ongoing": 7
     }
   ],
   "topCancel": [
     {
       "name": "杨",
-      "push": 239,
-      "done": 204,
+      "push": 241,
+      "done": 208,
       "cancel": 24,
-      "overtime": 1,
+      "overtime": 4,
       "arrived": 0,
-      "ongoing": 11
+      "ongoing": 9
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 327,
-      "done": 307,
+      "push": 330,
+      "done": 310,
       "cancel": 10,
       "overtime": 3,
       "arrived": 1,
@@ -81,54 +81,54 @@
     },
     {
       "name": "全好佳超市(普洱店)",
-      "push": 217,
-      "done": 201,
+      "push": 220,
+      "done": 205,
       "cancel": 8,
-      "overtime": 3,
-      "arrived": 3,
-      "ongoing": 8
+      "overtime": 6,
+      "arrived": 1,
+      "ongoing": 7
     }
   ],
   "topOngoing": [
     {
       "name": "沃尔玛(林源路店)",
-      "push": 271,
-      "done": 244,
+      "push": 277,
+      "done": 247,
       "cancel": 5,
       "overtime": 0,
-      "arrived": 3,
-      "ongoing": 22
+      "arrived": 2,
+      "ongoing": 25
+    },
+    {
+      "name": "只投螺碗柳州螺蛳粉",
+      "push": 213,
+      "done": 192,
+      "cancel": 4,
+      "overtime": 2,
+      "arrived": 0,
+      "ongoing": 17
     },
     {
       "name": "浅草风(普洱广场店)",
-      "push": 398,
-      "done": 378,
+      "push": 403,
+      "done": 385,
       "cancel": 4,
-      "overtime": 1,
+      "overtime": 0,
       "arrived": 2,
-      "ongoing": 16
-    },
-    {
-      "name": "厨禾喜酱／炒饭／盖饭(普洱本地好店)",
-      "push": 171,
-      "done": 153,
-      "cancel": 3,
-      "overtime": 3,
-      "arrived": 1,
-      "ongoing": 15
+      "ongoing": 14
     }
   ],
-  "merchantCount": 1581,
-  "withDone": 1533,
-  "cardMeals": 0,
+  "merchantCount": 1589,
+  "withDone": 1536,
+  "cardMeals": 1,
   "scheduleNode": "18:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消近2小时/生成/到店）",
-      "file": "top8_combined_20270102194748.png",
+      "file": "top8_combined_20270102195749.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102194748.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102195749.png"
     }
   ]
 }
