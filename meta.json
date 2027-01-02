@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-02 17:37:36",
-  "dydTime": "2027-01-02 17:37:36",
-  "cdydTime": "2027-01-02 17:35:08",
-  "buildTime": "2027-01-02 17:37:40",
+  "dataTime": "2027-01-02 17:47:50",
+  "dydTime": "2027-01-02 17:47:50",
+  "cdydTime": "2027-01-02 17:45:08",
+  "buildTime": "2027-01-02 17:47:56",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-02 今日",
-  "rows": 23177,
-  "fullCount": 23177,
-  "matchRate": 0.3814126073262286,
+  "rows": 23693,
+  "fullCount": 23693,
+  "matchRate": 0.37618705946904146,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 23177,
-    "done": 21500,
-    "cancel": 353,
-    "overtime": 218,
-    "arrived": 119,
-    "create": 97,
-    "ongoing": 1324
+    "push": 23693,
+    "done": 21914,
+    "cancel": 360,
+    "overtime": 253,
+    "arrived": 118,
+    "create": 101,
+    "ongoing": 1419
   },
   "topOvertime": [
     {
       "name": "瓦香鸡米饭(普洱学院东区食堂店)",
-      "push": 182,
-      "done": 166,
+      "push": 186,
+      "done": 173,
       "cancel": 1,
-      "overtime": 8,
+      "overtime": 12,
       "arrived": 0,
-      "ongoing": 15
-    },
-    {
-      "name": "优购哆超市(普洱店)",
-      "push": 239,
-      "done": 228,
-      "cancel": 6,
-      "overtime": 5,
-      "arrived": 0,
-      "ongoing": 5
+      "ongoing": 12
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 289,
-      "done": 271,
-      "cancel": 9,
-      "overtime": 4,
+      "push": 294,
+      "done": 275,
+      "cancel": 10,
+      "overtime": 6,
       "arrived": 1,
       "ongoing": 9
+    },
+    {
+      "name": "优购哆超市(普洱店)",
+      "push": 242,
+      "done": 230,
+      "cancel": 6,
+      "overtime": 6,
+      "arrived": 0,
+      "ongoing": 6
     }
   ],
   "topCancel": [
     {
       "name": "杨",
-      "push": 170,
-      "done": 137,
+      "push": 179,
+      "done": 141,
       "cancel": 18,
       "overtime": 4,
       "arrived": 0,
-      "ongoing": 15
+      "ongoing": 20
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 289,
-      "done": 271,
-      "cancel": 9,
-      "overtime": 4,
+      "push": 294,
+      "done": 275,
+      "cancel": 10,
+      "overtime": 6,
       "arrived": 1,
       "ongoing": 9
     },
     {
       "name": "淘宝便利店(普洱店)",
-      "push": 193,
-      "done": 183,
+      "push": 198,
+      "done": 184,
       "cancel": 7,
-      "overtime": 2,
+      "overtime": 3,
       "arrived": 0,
-      "ongoing": 3
+      "ongoing": 7
     }
   ],
   "topOngoing": [
     {
       "name": "沃尔玛(林源路店)",
-      "push": 213,
-      "done": 183,
+      "push": 223,
+      "done": 193,
       "cancel": 3,
       "overtime": 0,
-      "arrived": 0,
+      "arrived": 3,
       "ongoing": 27
     },
     {
-      "name": "塔斯汀·中国汉堡(普洱市大荒地美食城店)",
-      "push": 98,
-      "done": 77,
-      "cancel": 1,
+      "name": "浅草风(普洱广场店)",
+      "push": 311,
+      "done": 284,
+      "cancel": 4,
       "overtime": 1,
-      "arrived": 5,
-      "ongoing": 20
+      "arrived": 10,
+      "ongoing": 23
     },
     {
-      "name": "浅草风(普洱广场店)",
-      "push": 302,
-      "done": 280,
-      "cancel": 4,
-      "overtime": 0,
-      "arrived": 5,
-      "ongoing": 18
+      "name": "杨",
+      "push": 179,
+      "done": 141,
+      "cancel": 18,
+      "overtime": 4,
+      "arrived": 0,
+      "ongoing": 20
     }
   ],
-  "merchantCount": 1482,
-  "withDone": 1439,
-  "cardMeals": 5,
+  "merchantCount": 1487,
+  "withDone": 1443,
+  "cardMeals": 1,
   "scheduleNode": "17:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消近2小时/生成/到店）",
-      "file": "top8_combined_20270102173740.png",
+      "file": "top8_combined_20270102174756.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102173740.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102174756.png"
     }
   ]
 }
