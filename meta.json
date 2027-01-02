@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-02 18:47:51",
-  "dydTime": "2027-01-02 18:47:51",
-  "cdydTime": "2027-01-02 18:45:12",
-  "buildTime": "2027-01-02 18:47:54",
+  "dataTime": "2027-01-02 18:57:48",
+  "dydTime": "2027-01-02 18:57:48",
+  "cdydTime": "2027-01-02 18:55:13",
+  "buildTime": "2027-01-02 18:57:52",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-02 今日",
-  "rows": 26553,
-  "fullCount": 26553,
-  "matchRate": 0.3405264941814484,
+  "rows": 27020,
+  "fullCount": 27020,
+  "matchRate": 0.3333456698741673,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 26553,
-    "done": 24748,
-    "cancel": 400,
-    "overtime": 234,
-    "arrived": 117,
-    "create": 99,
-    "ongoing": 1405
+    "push": 27020,
+    "done": 25251,
+    "cancel": 402,
+    "overtime": 230,
+    "arrived": 125,
+    "create": 87,
+    "ongoing": 1367
   },
   "topOvertime": [
     {
+      "name": "快邻达超市(普洱店)",
+      "push": 308,
+      "done": 298,
+      "cancel": 3,
+      "overtime": 5,
+      "arrived": 0,
+      "ongoing": 7
+    },
+    {
       "name": "优购哆超市(普洱店)",
-      "push": 262,
-      "done": 249,
+      "push": 271,
+      "done": 250,
       "cancel": 7,
-      "overtime": 6,
-      "arrived": 0,
-      "ongoing": 6
+      "overtime": 5,
+      "arrived": 2,
+      "ongoing": 14
     },
     {
-      "name": "全好佳超市(普洱店)",
-      "push": 197,
-      "done": 181,
-      "cancel": 8,
-      "overtime": 4,
-      "arrived": 0,
-      "ongoing": 8
-    },
-    {
-      "name": "厨禾喜酱／炒饭／盖饭(普洱本地好店)",
-      "push": 145,
-      "done": 134,
+      "name": "瓦香鸡米饭(普洱学院东区食堂店)",
+      "push": 216,
+      "done": 201,
       "cancel": 2,
-      "overtime": 4,
-      "arrived": 1,
-      "ongoing": 9
+      "overtime": 5,
+      "arrived": 0,
+      "ongoing": 13
     }
   ],
   "topCancel": [
     {
       "name": "杨",
-      "push": 206,
-      "done": 170,
+      "push": 210,
+      "done": 173,
       "cancel": 22,
-      "overtime": 3,
-      "arrived": 2,
-      "ongoing": 14
+      "overtime": 4,
+      "arrived": 1,
+      "ongoing": 15
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 304,
-      "done": 289,
+      "push": 305,
+      "done": 291,
       "cancel": 10,
-      "overtime": 1,
+      "overtime": 4,
       "arrived": 0,
-      "ongoing": 5
+      "ongoing": 4
     },
     {
       "name": "全好佳超市(普洱店)",
-      "push": 197,
-      "done": 181,
+      "push": 201,
+      "done": 186,
       "cancel": 8,
-      "overtime": 4,
+      "overtime": 3,
       "arrived": 0,
-      "ongoing": 8
+      "ongoing": 7
     }
   ],
   "topOngoing": [
     {
-      "name": "浅草风(普洱广场店)",
-      "push": 356,
-      "done": 324,
-      "cancel": 4,
-      "overtime": 1,
+      "name": "叙围(普洱店)",
+      "push": 219,
+      "done": 188,
+      "cancel": 5,
+      "overtime": 3,
       "arrived": 6,
-      "ongoing": 28
+      "ongoing": 26
+    },
+    {
+      "name": "浅草风(普洱广场店)",
+      "push": 361,
+      "done": 333,
+      "cancel": 4,
+      "overtime": 0,
+      "arrived": 11,
+      "ongoing": 24
     },
     {
       "name": "沃尔玛(林源路店)",
-      "push": 245,
-      "done": 221,
+      "push": 248,
+      "done": 224,
       "cancel": 4,
       "overtime": 0,
-      "arrived": 1,
-      "ongoing": 20
-    },
-    {
-      "name": "叙围(普洱店)",
-      "push": 210,
-      "done": 185,
-      "cancel": 5,
-      "overtime": 3,
-      "arrived": 3,
+      "arrived": 2,
       "ongoing": 20
     }
   ],
-  "merchantCount": 1531,
-  "withDone": 1486,
+  "merchantCount": 1539,
+  "withDone": 1494,
   "cardMeals": 3,
   "scheduleNode": "18:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消近2小时/生成/到店）",
-      "file": "top8_combined_20270102184754.png",
+      "file": "top8_combined_20270102185752.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102184754.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102185752.png"
     }
   ]
 }
