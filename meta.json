@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-02 15:47:56",
-  "dydTime": "2027-01-02 15:47:56",
-  "cdydTime": "2027-01-02 15:45:07",
-  "buildTime": "2027-01-02 15:48:00",
+  "dataTime": "2027-01-02 15:57:21",
+  "dydTime": "2027-01-02 15:57:21",
+  "cdydTime": "2027-01-02 15:55:07",
+  "buildTime": "2027-01-02 15:57:24",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-02 今日",
-  "rows": 19015,
-  "fullCount": 19015,
-  "matchRate": 0.444228240862477,
+  "rows": 19315,
+  "fullCount": 19315,
+  "matchRate": 0.4260419363189231,
   "lines": [
     "大网",
     "全城送",
@@ -23,112 +23,112 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 19015,
-    "done": 17721,
-    "cancel": 303,
-    "overtime": 256,
-    "arrived": 77,
-    "create": 142,
-    "ongoing": 991
+    "push": 19315,
+    "done": 18042,
+    "cancel": 307,
+    "overtime": 255,
+    "arrived": 71,
+    "create": 127,
+    "ongoing": 966
   },
   "topOvertime": [
     {
       "name": "瓦香鸡米饭(普洱学院东区食堂店)",
-      "push": 143,
-      "done": 132,
+      "push": 145,
+      "done": 137,
       "cancel": 0,
       "overtime": 11,
       "arrived": 0,
-      "ongoing": 11
+      "ongoing": 8
     },
     {
       "name": "老挝糯米饭(普洱本地好店）",
-      "push": 157,
-      "done": 143,
+      "push": 160,
+      "done": 150,
       "cancel": 0,
       "overtime": 7,
-      "arrived": 0,
-      "ongoing": 14
+      "arrived": 2,
+      "ongoing": 10
     },
     {
       "name": "快邻达超市(普洱店)",
-      "push": 234,
-      "done": 217,
+      "push": 236,
+      "done": 223,
       "cancel": 3,
-      "overtime": 5,
+      "overtime": 6,
       "arrived": 0,
-      "ongoing": 14
+      "ongoing": 10
     }
   ],
   "topCancel": [
     {
       "name": "杨",
-      "push": 124,
-      "done": 107,
+      "push": 127,
+      "done": 109,
       "cancel": 13,
       "overtime": 2,
-      "arrived": 0,
-      "ongoing": 4
+      "arrived": 1,
+      "ongoing": 5
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 241,
-      "done": 218,
+      "push": 246,
+      "done": 225,
       "cancel": 8,
-      "overtime": 3,
+      "overtime": 2,
       "arrived": 0,
-      "ongoing": 15
+      "ongoing": 13
     },
     {
       "name": "全好佳超市(普洱店)",
-      "push": 149,
-      "done": 133,
+      "push": 151,
+      "done": 134,
       "cancel": 7,
       "overtime": 3,
-      "arrived": 1,
-      "ongoing": 9
+      "arrived": 3,
+      "ongoing": 10
     }
   ],
   "topOngoing": [
     {
       "name": "浅草风(普洱广场店)",
-      "push": 235,
-      "done": 204,
-      "cancel": 3,
-      "overtime": 0,
-      "arrived": 5,
-      "ongoing": 28
+      "push": 244,
+      "done": 208,
+      "cancel": 4,
+      "overtime": 2,
+      "arrived": 6,
+      "ongoing": 32
     },
     {
       "name": "老白族凉粉(二十多年老字号)",
-      "push": 97,
-      "done": 76,
+      "push": 105,
+      "done": 85,
       "cancel": 0,
-      "overtime": 1,
-      "arrived": 1,
-      "ongoing": 21
+      "overtime": 2,
+      "arrived": 3,
+      "ongoing": 20
     },
     {
-      "name": "开心邻里(普洱店)",
-      "push": 241,
-      "done": 218,
-      "cancel": 8,
-      "overtime": 3,
-      "arrived": 0,
-      "ongoing": 15
+      "name": "茶百道·现磨咖啡(阳光悦城店)",
+      "push": 138,
+      "done": 119,
+      "cancel": 1,
+      "overtime": 2,
+      "arrived": 1,
+      "ongoing": 18
     }
   ],
-  "merchantCount": 1412,
-  "withDone": 1369,
-  "cardMeals": 1,
+  "merchantCount": 1415,
+  "withDone": 1375,
+  "cardMeals": 2,
   "scheduleNode": "15:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消近2小时/生成/到店）",
-      "file": "top8_combined_20270102154800.png",
+      "file": "top8_combined_20270102155724.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102154800.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102155724.png"
     }
   ]
 }
