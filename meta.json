@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-02 09:17:40",
-  "dydTime": "2027-01-02 09:17:40",
-  "cdydTime": "2027-01-02 09:15:05",
-  "buildTime": "2027-01-02 09:17:42",
+  "dataTime": "2027-01-02 09:27:04",
+  "dydTime": "2027-01-02 09:27:04",
+  "cdydTime": "2027-01-02 09:25:04",
+  "buildTime": "2027-01-02 09:27:08",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-02 今日",
-  "rows": 2949,
-  "fullCount": 2949,
-  "matchRate": 0.3608002712783995,
+  "rows": 3128,
+  "fullCount": 3128,
+  "matchRate": 0.15792838874680307,
   "lines": [
     "大网",
     "全城送",
@@ -23,48 +23,48 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 2949,
-    "done": 2466,
-    "cancel": 74,
-    "overtime": 26,
-    "arrived": 30,
-    "create": 102,
-    "ongoing": 409
+    "push": 3128,
+    "done": 2584,
+    "cancel": 75,
+    "overtime": 7,
+    "arrived": 40,
+    "create": 108,
+    "ongoing": 469
   },
   "topOvertime": [
     {
       "name": "优购哆超市(普洱店)",
-      "push": 78,
-      "done": 69,
+      "push": 80,
+      "done": 70,
       "cancel": 2,
-      "overtime": 2,
-      "arrived": 0,
-      "ongoing": 7
+      "overtime": 1,
+      "arrived": 1,
+      "ongoing": 8
     },
     {
-      "name": "全有便利店（鼎城国际店）",
-      "push": 6,
-      "done": 5,
+      "name": "重庆面馆",
+      "push": 30,
+      "done": 27,
       "cancel": 0,
-      "overtime": 2,
-      "arrived": 0,
-      "ongoing": 1
-    },
-    {
-      "name": "快邻达超市(普洱店)",
-      "push": 68,
-      "done": 63,
-      "cancel": 1,
       "overtime": 1,
       "arrived": 0,
-      "ongoing": 4
+      "ongoing": 3
+    },
+    {
+      "name": "HOOTGIRL韩式炸鸡·火鸡面(普洱店)",
+      "push": 20,
+      "done": 19,
+      "cancel": 0,
+      "overtime": 1,
+      "arrived": 0,
+      "ongoing": 1
     }
   ],
   "topCancel": [
     {
       "name": "开心邻里(普洱店)",
-      "push": 64,
-      "done": 48,
+      "push": 69,
+      "done": 53,
       "cancel": 5,
       "overtime": 0,
       "arrived": 0,
@@ -72,19 +72,19 @@
     },
     {
       "name": "全好佳超市(普洱店)",
-      "push": 33,
-      "done": 26,
+      "push": 36,
+      "done": 28,
       "cancel": 4,
-      "overtime": 1,
+      "overtime": 0,
       "arrived": 0,
-      "ongoing": 3
+      "ongoing": 4
     },
     {
       "name": "老食爽酸醋米线(倒生根店)",
-      "push": 54,
-      "done": 48,
+      "push": 55,
+      "done": 49,
       "cancel": 3,
-      "overtime": 1,
+      "overtime": 0,
       "arrived": 0,
       "ongoing": 3
     }
@@ -92,43 +92,43 @@
   "topOngoing": [
     {
       "name": "福苑老街牛肉米干(人民路老店)",
-      "push": 62,
-      "done": 42,
-      "cancel": 0,
-      "overtime": 0,
-      "arrived": 5,
-      "ongoing": 20
-    },
-    {
-      "name": "老挝糯米饭(普洱本地好店）",
-      "push": 19,
-      "done": 7,
+      "push": 72,
+      "done": 54,
       "cancel": 0,
       "overtime": 0,
       "arrived": 1,
-      "ongoing": 12
+      "ongoing": 18
+    },
+    {
+      "name": "老挝糯米饭(普洱本地好店）",
+      "push": 20,
+      "done": 7,
+      "cancel": 0,
+      "overtime": 0,
+      "arrived": 2,
+      "ongoing": 13
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 64,
-      "done": 48,
+      "push": 69,
+      "done": 53,
       "cancel": 5,
       "overtime": 0,
       "arrived": 0,
       "ongoing": 11
     }
   ],
-  "merchantCount": 509,
-  "withDone": 411,
-  "cardMeals": 1,
+  "merchantCount": 532,
+  "withDone": 435,
+  "cardMeals": 0,
   "scheduleNode": "23:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消近2小时/生成/到店）",
-      "file": "top8_combined_20270102091742.png",
+      "file": "top8_combined_20270102092708.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102091742.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102092708.png"
     }
   ]
 }
