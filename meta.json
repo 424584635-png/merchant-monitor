@@ -2,7 +2,7 @@
   "dataTime": "2027-01-02 10:47:37",
   "dydTime": "2027-01-02 10:47:37",
   "cdydTime": "2027-01-02 10:45:06",
-  "buildTime": "2027-01-02 10:47:51",
+  "buildTime": "2027-01-02 10:51:29",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-02 今日",
   "rows": 5044,
@@ -121,14 +121,13 @@
   "merchantCount": 813,
   "withDone": 634,
   "cardMeals": 0,
-  "scheduleNode": "10:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消近2小时/生成/到店）",
-      "file": "top8_combined_20270102104751.png",
+      "file": "top8_combined_20270102105129.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102104751.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102105129.png"
     }
   ]
 }
