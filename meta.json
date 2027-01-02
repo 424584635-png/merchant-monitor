@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-02 17:57:56",
-  "dydTime": "2027-01-02 17:57:56",
-  "cdydTime": "2027-01-02 17:55:08",
-  "buildTime": "2027-01-02 17:58:01",
+  "dataTime": "2027-01-02 18:08:01",
+  "dydTime": "2027-01-02 18:08:01",
+  "cdydTime": "2027-01-02 18:05:08",
+  "buildTime": "2027-01-02 18:08:06",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-02 今日",
-  "rows": 24177,
-  "fullCount": 24177,
-  "matchRate": 0.3739504487736278,
+  "rows": 24635,
+  "fullCount": 24635,
+  "matchRate": 0.37897300588593463,
   "lines": [
     "大网",
     "全城送",
@@ -23,68 +23,68 @@
     "出餐后调度"
   ],
   "global": {
-    "push": 24177,
-    "done": 22324,
-    "cancel": 365,
-    "overtime": 242,
-    "arrived": 112,
-    "create": 93,
-    "ongoing": 1488
+    "push": 24635,
+    "done": 22774,
+    "cancel": 370,
+    "overtime": 244,
+    "arrived": 146,
+    "create": 94,
+    "ongoing": 1491
   },
   "topOvertime": [
     {
-      "name": "瓦香鸡米饭(普洱学院东区食堂店)",
-      "push": 190,
-      "done": 174,
-      "cancel": 1,
-      "overtime": 7,
+      "name": "优购哆超市(普洱店)",
+      "push": 251,
+      "done": 234,
+      "cancel": 6,
+      "overtime": 6,
       "arrived": 0,
-      "ongoing": 15
+      "ongoing": 11
     },
     {
-      "name": "只投螺碗柳州螺蛳粉",
-      "push": 166,
-      "done": 148,
-      "cancel": 3,
-      "overtime": 6,
-      "arrived": 1,
-      "ongoing": 15
+      "name": "瓦香鸡米饭(普洱学院东区食堂店)",
+      "push": 198,
+      "done": 177,
+      "cancel": 1,
+      "overtime": 5,
+      "arrived": 0,
+      "ongoing": 20
     },
     {
-      "name": "跳脚米线",
-      "push": 59,
-      "done": 52,
-      "cancel": 0,
-      "overtime": 6,
-      "arrived": 5,
-      "ongoing": 7
+      "name": "开心邻里(普洱店)",
+      "push": 299,
+      "done": 277,
+      "cancel": 10,
+      "overtime": 4,
+      "arrived": 0,
+      "ongoing": 12
     }
   ],
   "topCancel": [
     {
       "name": "杨",
-      "push": 183,
-      "done": 147,
+      "push": 192,
+      "done": 153,
       "cancel": 18,
-      "overtime": 4,
+      "overtime": 3,
       "arrived": 2,
-      "ongoing": 18
+      "ongoing": 21
     },
     {
       "name": "开心邻里(普洱店)",
-      "push": 298,
+      "push": 299,
       "done": 277,
       "cancel": 10,
-      "overtime": 5,
-      "arrived": 1,
-      "ongoing": 11
+      "overtime": 4,
+      "arrived": 0,
+      "ongoing": 12
     },
     {
       "name": "淘宝便利店(普洱店)",
-      "push": 201,
-      "done": 186,
+      "push": 203,
+      "done": 188,
       "cancel": 7,
-      "overtime": 5,
+      "overtime": 4,
       "arrived": 0,
       "ongoing": 8
     }
@@ -92,43 +92,43 @@
   "topOngoing": [
     {
       "name": "沃尔玛(林源路店)",
-      "push": 226,
-      "done": 198,
+      "push": 230,
+      "done": 204,
       "cancel": 4,
       "overtime": 0,
-      "arrived": 0,
-      "ongoing": 24
+      "arrived": 2,
+      "ongoing": 22
     },
     {
       "name": "浅草风(普洱广场店)",
-      "push": 316,
-      "done": 291,
+      "push": 325,
+      "done": 300,
       "cancel": 4,
-      "overtime": 0,
-      "arrived": 3,
+      "overtime": 1,
+      "arrived": 2,
       "ongoing": 21
     },
     {
-      "name": "叙围(普洱店)",
-      "push": 180,
-      "done": 156,
-      "cancel": 5,
-      "overtime": 4,
-      "arrived": 0,
-      "ongoing": 19
+      "name": "杨",
+      "push": 192,
+      "done": 153,
+      "cancel": 18,
+      "overtime": 3,
+      "arrived": 2,
+      "ongoing": 21
     }
   ],
-  "merchantCount": 1492,
-  "withDone": 1450,
-  "cardMeals": 2,
+  "merchantCount": 1497,
+  "withDone": 1454,
+  "cardMeals": 4,
   "scheduleNode": "17:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消近2小时/生成/到店）",
-      "file": "top8_combined_20270102175801.png",
+      "file": "top8_combined_20270102180806.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102175801.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102180806.png"
     }
   ]
 }
