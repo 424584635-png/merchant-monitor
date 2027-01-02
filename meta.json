@@ -1,13 +1,13 @@
 {
-  "dataTime": "2027-01-02 20:55:12",
-  "dydTime": "2027-01-02 20:47:46",
+  "dataTime": "2027-01-02 20:57:58",
+  "dydTime": "2027-01-02 20:57:58",
   "cdydTime": "2027-01-02 20:55:12",
-  "buildTime": "2027-01-02 20:56:48",
+  "buildTime": "2027-01-02 20:58:02",
   "siteUrl": "https://424584635-png.github.io/merchant-monitor/",
   "scope": "2027-01-02 今日",
   "rows": 31453,
   "fullCount": 31453,
-  "matchRate": 0.3067433949066862,
+  "matchRate": 0.284742313928719,
   "lines": [
     "大网",
     "全城送",
@@ -26,7 +26,7 @@
     "push": 31453,
     "done": 30023,
     "cancel": 476,
-    "overtime": 265,
+    "overtime": 256,
     "arrived": 107,
     "create": 75,
     "ongoing": 954
@@ -37,27 +37,27 @@
       "push": 228,
       "done": 224,
       "cancel": 2,
-      "overtime": 10,
+      "overtime": 14,
       "arrived": 0,
       "ongoing": 2
     },
     {
-      "name": "只投螺碗柳州螺蛳粉",
-      "push": 232,
-      "done": 216,
-      "cancel": 4,
-      "overtime": 7,
+      "name": "开心邻里(普洱店)",
+      "push": 361,
+      "done": 339,
+      "cancel": 10,
+      "overtime": 5,
       "arrived": 1,
       "ongoing": 12
     },
     {
-      "name": "跳脚米线",
-      "push": 79,
-      "done": 74,
-      "cancel": 0,
-      "overtime": 7,
+      "name": "茶百道(普洱学院店)",
+      "push": 84,
+      "done": 82,
+      "cancel": 2,
+      "overtime": 5,
       "arrived": 0,
-      "ongoing": 5
+      "ongoing": 0
     }
   ],
   "topCancel": [
@@ -66,7 +66,7 @@
       "push": 262,
       "done": 226,
       "cancel": 28,
-      "overtime": 4,
+      "overtime": 3,
       "arrived": 2,
       "ongoing": 8
     },
@@ -75,7 +75,7 @@
       "push": 361,
       "done": 339,
       "cancel": 10,
-      "overtime": 4,
+      "overtime": 5,
       "arrived": 1,
       "ongoing": 12
     },
@@ -113,7 +113,7 @@
       "push": 375,
       "done": 356,
       "cancel": 4,
-      "overtime": 1,
+      "overtime": 2,
       "arrived": 0,
       "ongoing": 15
     }
@@ -121,13 +121,14 @@
   "merchantCount": 1625,
   "withDone": 1576,
   "cardMeals": 1,
+  "scheduleNode": "20:30",
   "images": [
     {
       "key": "combined",
       "title": "大网 Top8 商户明细（取消近2小时/生成/到店）",
-      "file": "top8_combined_20270102205648.png",
+      "file": "top8_combined_20270102205802.png",
       "count": 8,
-      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102205648.png"
+      "url": "https://424584635-png.github.io/merchant-monitor/shots/top8_combined_20270102205802.png"
     }
   ]
 }
